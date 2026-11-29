@@ -129,7 +129,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | Clash Verge / Clash Meta / FlClash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml | 341 |
 | ⭐ Clash Meta 完整配置（分流+去广告+DNS+自动更新节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta.yaml | 同 all.yaml |
 | 🧩 扩展脚本 / 覆写（可套在任意订阅上：去广告+DNS 防泄漏+绕过局域网+精准国内直连省流量） | https://passionsu-su.github.io/free-nodes/script/override.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
-| 🧩 极简覆写（仅 china-direct-domain 直连，🐟 漏网之鱼默认直连，可切到 🚀 节点选择） | https://passionsu-su.github.io/free-nodes/script/china-direct.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
+| 🧩 极简覆写（仅 china-direct-domain 直连，🐟 漏网之鱼默认直连，可切到 ♻️ 自动选择或 🚀 节点选择） | https://passionsu-su.github.io/free-nodes/script/china-direct.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
 | ⚡ Clash Meta 提速版（无去广告，IPv6+嗅探+负载均衡） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta-speed.yaml | 同 all.yaml |
 | ⭐ 旧版 Clash for Windows 0.20.x 完整配置（Premium 内核） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cfw.yaml | 仅 ss/vmess/trojan/http |
 | ⭐ Shadowrocket 完整配置（iOS，导入为配置文件） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/meta.conf | Shadowrocket |
