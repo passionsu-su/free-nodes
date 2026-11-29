@@ -1,6 +1,6 @@
 name: Weekly GitHub hosts push
 
-# 每周从 GitHub520 抓取最新 hosts，通过 WxPusher 推送给机主
+# 每周从 GitHub520 抓取最新 hosts，通过 WxPusher 极简推送（SPT）推送给机主
 on:
   schedule:
     - cron: '0 1 * * 1' # 每周一 01:00 UTC = 北京时间 09:00
@@ -30,20 +30,18 @@ jobs:
           echo "---- hosts preview ----"
           cat hosts.txt
 
-      - name: Push hosts via WxPusher
+      - name: Push hosts via WxPusher (SPT)
         env:
-          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
-          WXPUSHER_UID: ${{ secrets.WXPUSHER_UID }}
+          WXPUSHER_SPT: ${{ secrets.WXPUSHER_SPT }}
         run: |
           python3 - <<'PYEOF'
           import json, os, sys, urllib.request
           from datetime import datetime, timezone, timedelta
 
-          token = os.environ.get("WXPUSHER_APP_TOKEN", "").strip()
-          uid = os.environ.get("WXPUSHER_UID", "").strip()
-          if not token or not uid:
-              print("::error::Repo secrets WXPUSHER_APP_TOKEN / WXPUSHER_UID are not set. "
-                    "Add them under Settings > Secrets and variables > Actions.")
+          spt = os.environ.get("WXPUSHER_SPT", "").strip()
+          if not spt:
+              print("::error::Repo secret WXPUSHER_SPT is not set. "
+                    "Add it under Settings > Secrets and variables > Actions.")
               sys.exit(1)
 
           with open("hosts.txt", encoding="utf-8") as f:
@@ -51,15 +49,14 @@ jobs:
 
           date = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
           payload = {
-              "appToken": token,
               "content": hosts,
               "summary": f"GitHub hosts 每周更新 {date}",
               "contentType": 1,
-              "uids": [uid],
+              "spt": spt,
               "url": "https://raw.hellogithub.com/hosts",
           }
           req = urllib.request.Request(
-              "https://wxpusher.zjiecode.com/api/send/message",
+              "https://wxpusher.zjiecode.com/api/send/message/simple-push",
               data=json.dumps(payload).encode("utf-8"),
               headers={"Content-Type": "application/json"},
           )
