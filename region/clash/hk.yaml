@@ -4,22 +4,23 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇭🇰 香港 | HKG #3 | 863ms'
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  port: 28014
-  server: 143.20.71.68
-  type: ss
-- type: ss
-  name: '[free18] 🇺🇸_美国 (71) | 1008ms'
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  cipher: chacha20-ietf-poly1305
+- type: vless
+  name: '[free18] 🇭🇰_香港 (3) | 919ms'
+  server: kuruish.org
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
-  tls: false
+  tls: true
+  servername: kuruish.org
+  sni: kuruish.org
   skip-cert-verify: true
-- name: '[ermaozi] @ConfigV2RayNG 🇭🇰 | 2780ms'
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1258ms'
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+- name: '[ermaozi] 🇭🇰233189 | ⚡️Telegram = t.me/L... | 2275ms'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -29,13 +30,18 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '[Pawdroid] 北美地区+V2CROSS.COM | 3980ms'
-  type: hysteria2
-  server: 23.141.172.229
-  port: 50541
-  password: ePPsH1bMFD
-  sni: is1-ssl.mzstatic.com
-  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1621... | 3139ms'
+  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
+  port: 8388
+  server: 209.248.57.105
+  type: ss
+- name: '[zhuhaiuk] HK - zhuhai.uk | 3332ms'
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -43,18 +49,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 863ms'
-  - '[free18] 🇺🇸_美国 (71) | 1008ms'
-  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 2780ms'
-  - '[Pawdroid] 北美地区+V2CROSS.COM | 3980ms'
+  - '[free18] 🇭🇰_香港 (3) | 919ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1258ms'
+  - '[ermaozi] 🇭🇰233189 | ⚡️Telegram = t.me/L... | 2275ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1621... | 3139ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 3332ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 863ms'
-  - '[free18] 🇺🇸_美国 (71) | 1008ms'
-  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 2780ms'
-  - '[Pawdroid] 北美地区+V2CROSS.COM | 3980ms'
+  - '[free18] 🇭🇰_香港 (3) | 919ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1258ms'
+  - '[ermaozi] 🇭🇰233189 | ⚡️Telegram = t.me/L... | 2275ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1621... | 3139ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 3332ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

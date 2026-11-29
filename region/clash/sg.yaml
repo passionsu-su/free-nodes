@@ -4,58 +4,42 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇸🇬SG-149.88.106.73-0190 | 47.633MB | 663ms'
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 664ms'
+  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #13 | 688ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 695ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #7 | 664ms'
+  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #12 | 728ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 666ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇸🇬SG-149.88.106.73-0187 | 23.119MB | 739ms'
+  server: 149.88.106.73
   port: 19999
-  server: 149.88.107.47
   type: ss
-- name: '[freeSub] A🟢🇸🇬res_dokng.com_903162eb | 1111ms'
-  password: ''
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[zhuhaiuk] SG - zhuhai.uk | 1355ms'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[zhuhaiuk] SG - zhuhai.uk | 1324ms'
   type: socks5
   server: 66.80.2.252
   port: 62000
   username: usereb7d
   password: c0a34a
-- name: '[zhuhaiuk] SG - zhuhai.uk 02 | 1481ms'
-  type: http
-  server: 154.26.139.24
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_185196af | 1647ms'
   port: 443
-  tls: true
+  server: 154.26.139.24
   skip-cert-verify: true
-- name: '[freeSub] D🔴🇸🇬hos_dokng.com_731ac5ff | 2217ms'
-  password: '8888'
-  port: 1080
-  server: 47.236.168.243
-  type: socks5
-  username: '8888'
+  tls: true
+  type: http
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -63,26 +47,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0190 | 47.633MB | 663ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 664ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #7 | 664ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 666ms'
-  - '[freeSub] A🟢🇸🇬res_dokng.com_903162eb | 1111ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1355ms'
-  - '[zhuhaiuk] SG - zhuhai.uk 02 | 1481ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_731ac5ff | 2217ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #13 | 688ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 695ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #12 | 728ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0187 | 23.119MB | 739ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1324ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_185196af | 1647ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0190 | 47.633MB | 663ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 664ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #7 | 664ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 666ms'
-  - '[freeSub] A🟢🇸🇬res_dokng.com_903162eb | 1111ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1355ms'
-  - '[zhuhaiuk] SG - zhuhai.uk 02 | 1481ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_731ac5ff | 2217ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #13 | 688ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 695ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #12 | 728ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0187 | 23.119MB | 739ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1324ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_185196af | 1647ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
