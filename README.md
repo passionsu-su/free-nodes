@@ -129,6 +129,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | Clash Verge / Clash Meta / FlClash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml | 341 |
 | ⭐ Clash Meta 完整配置（分流+去广告+DNS+自动更新节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta.yaml | 同 all.yaml |
 | 🧩 扩展脚本 / 覆写（可套在任意订阅上：去广告+DNS 防泄漏+绕过局域网+精准国内直连省流量） | https://passionsu-su.github.io/free-nodes/script/override.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
+| 🧩 极简覆写（仅 china-direct-domain 直连，🐟 漏网之鱼默认直连，可切到 🚀 节点选择） | https://passionsu-su.github.io/free-nodes/script/china-direct.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
 | ⚡ Clash Meta 提速版（无去广告，IPv6+嗅探+负载均衡） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta-speed.yaml | 同 all.yaml |
 | ⭐ 旧版 Clash for Windows 0.20.x 完整配置（Premium 内核） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cfw.yaml | 仅 ss/vmess/trojan/http |
 | ⭐ Shadowrocket 完整配置（iOS，导入为配置文件） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/meta.conf | Shadowrocket |
@@ -139,7 +140,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 
 已过滤 fp=unsafe、内网/假节点；全部节点经 mihomo 内核真连接测试，只保留能用的（测试发起于海外服务器，不代表国内一定可连）。
 
-**扩展脚本用法**：Clash Verge Rev → 订阅右键「编辑扩展脚本」/ 全局扩展脚本，粘贴 override.js 内容；Clash Party → 覆写 → 添加远程覆写，填上面链接（类型 JavaScript），再在订阅里启用；FlClash → 工具 → 脚本，导入链接。脚本会替换原订阅的分组、规则和 DNS，只保留节点。
+**扩展脚本用法**：Clash Verge Rev → 订阅右键「编辑扩展脚本」/ 全局扩展脚本，粘贴 override.js（或 china-direct.js）内容；Clash Party → 覆写 → 添加远程覆写，填上面链接（类型 JavaScript），再在订阅里启用；FlClash → 工具 → 脚本，导入链接。脚本会替换原订阅的分组、规则和 DNS，只保留节点。
 
 clash/meta.yaml 是固定的完整配置：节点通过 proxy-provider 每 6 小时自动拉取 clash/all.yaml，内含地区自动测速分组、AI/YouTube/Netflix/Telegram 等分流、去广告（微信广告专项 + anti-AD + 217heidai adblockfilters + Sukka reject，🛑 广告拦截 分组可切 DIRECT 关闭）、Fake-IP + DoH 防泄漏 DNS、微信/QQ 直连。导入后在 App 里开启订阅自动更新即可。
 
