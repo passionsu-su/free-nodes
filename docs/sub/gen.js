@@ -41,6 +41,15 @@
       p: { behavior: "domain", format: "mrs", url: CDN + "/passionsu-su/v2ray-adblock@geosite/ads.mrs" } },
   ];
 
+  // ---------- v2ray-adblock 全部上游（每个源单独一份 .mrs，由 passionsu-su/v2ray-adblock 每 12 小时生成）----------
+  // 分两个分支发布（jsDelivr 单包 50MB 限制），index.json 里 b 字段标明在 up-a 还是 up-b
+  const UP_BASE = b => CDN + "/passionsu-su/v2ray-adblock@up-" + (b === "b" ? "b" : "a") + "/";
+  const UP_INDEX = UP_BASE("a") + "index.json";
+  // 页面会在线读取 index.json 更新此列表；这里是离线兜底 [id, 名称, 域名数]
+  let UPSTREAM = [["217heidai-dns-full", "217heidai DNS Full", 241646, "a"], ["217heidai-dns-lite", "217heidai DNS Lite", 8480, "b"], ["anti-ad-adguard", "anti-AD AdGuard", 99900, "b"], ["anti-ad-easylist", "anti-AD EasyList", 94225, "b"], ["hagezi-pro", "HaGeZi Pro", 230523, "b"], ["oisd-big", "OISD Big", 219557, "a"], ["adguard-dns-filter", "AdGuard DNS filter", 195575, "b"], ["adguard-chinese-filter", "AdGuard Chinese filter", 5803, "a"], ["adguard-base-filter", "AdGuard Base filter", 13926, "a"], ["stevenblack-hosts", "StevenBlack hosts", 43537, "a"], ["blackmatrix7-advertising-adguard", "blackmatrix7 Advertising AdGuard", 289003, "a"], ["cats-team-adrules-dns", "Cats-Team AdRules DNS", 216591, "b"], ["cats-team-adrules-abp", "Cats-Team AdRules ABP", 199068, "a"], ["cats-team-adrules-surge", "Cats-Team AdRules Surge", 216591, "b"], ["goodbyeads-dns", "GOODBYEADS DNS", 116743, "a"], ["goodbyeads-abp", "GOODBYEADS ABP", 117987, "b"], ["neo-dev-host", "NEO DEV HOST", 248124, "a"], ["1hosts-lite", "1Hosts Lite", 102241, "b"], ["hblock-hosts", "hBlock hosts", 421434, "b"], ["yhosts", "yhosts", 5995, "a"], ["awavenue-ads-rule", "AWAvenue Ads Rule", 918, "a"], ["reiji007-dns-lite", "REIJI007 DNS Lite", 582999, "a"], ["dandelionsprout-anti-malware", "DandelionSprout Anti-Malware", 11487, "b"], ["nocoin", "NoCoin", 58, "b"], ["easylist-china-easylist", "EasyList China + EasyList", 52500, "b"], ["cjx-annoyance-list", "CJX Annoyance List", 115, "b"], ["adblock-plus-rule", "乘风 Adblock Plus Rule", 129, "b"], ["loyalsoldier-reject-list", "Loyalsoldier reject list", 205156, "b"], ["loyalsoldier-surge-reject", "Loyalsoldier Surge reject", 205156, "b"], ["sukka-non-ip-reject", "Sukka non-IP reject", 160, "a"], ["sukka-domainset-reject", "Sukka domainset reject", 1112, "a"], ["sukka-shadowrocket-domainset", "Sukka Shadowrocket domainset", 146310, "a"], ["sukka-shadowrocket-non-ip-reject", "Sukka Shadowrocket non-IP reject", 160, "b"], ["acl4ssr-banad", "ACL4SSR BanAD", 565, "b"], ["acl4ssr-banprogramad", "ACL4SSR BanProgramAD", 973, "b"], ["acl4ssr-baneasylistchina", "ACL4SSR BanEasyListChina", 5571, "b"], ["surfboard-adblock", "Surfboard AdBlock", 20668, "b"], ["xkww3n-rules-reject", "xkww3n Rules reject", 878, "b"], ["neodevpro-clash", "neodevpro Clash", 248124, "b"], ["metacubex-category-ads-all-text", "MetaCubeX category-ads-all text", 159, "a"], ["217heidai-full-adguard-abp", "217heidai Full AdGuard/ABP", 722, "a"], ["217heidai-surge-full", "217heidai Surge Full", 241646, "a"], ["anti-ad-surge-domain-set", "anti-AD Surge Domain Set", 100537, "b"], ["anti-ad-surge-rules", "anti-AD Surge Rules", 100537, "a"]].map(([id, name, domains, b]) => ({ id, name, domains, b }));
+  const setUpstream = list => { if (Array.isArray(list) && list.length) UPSTREAM = list.map(x => ({ id: x.id, name: x.name, domains: x.domains, b: x.b })); return UPSTREAM; };
+  const upSize = n => n > 100000 ? "大" : n > 20000 ? "中" : "小";
+
   // ---------- 国内直连规则源（可选）----------
   const DIRECT_SOURCES = [
     { id: "cn", name: "MetaCubeX geosite cn", size: "中", def: true, p: geo("geosite", "cn") },
@@ -99,7 +108,7 @@
     regions: ["hk", "tw", "jp", "sg", "us"],
     services: SERVICES.filter(s => s.def).map(s => s.id),
     ads: AD_SOURCES.filter(s => s.def).map(s => s.id), customAds: [],
-    direct: DIRECT_SOURCES.filter(s => s.def).map(s => s.id), customDirect: [],
+    upstream: [], direct: DIRECT_SOURCES.filter(s => s.def).map(s => s.id), customDirect: [],
     blockQuic: true, final: "proxy", customRules: "",
   };
 
@@ -152,7 +161,9 @@
     });
     const ADG = "🛑 广告拦截", FISH = "🐟 漏网之鱼";
     const ads = AD_SOURCES.filter(s => o.ads.includes(s.id));
-    const cAds = (o.customAds || []).filter(c => c && c.url).map(customProvider);
+    const cAds = (o.upstream || []).map(id => UPSTREAM.find(x => x.id === id)).filter(Boolean)
+      .map(x => ({ id: "up-" + x.id, behavior: "domain", format: "mrs", url: UP_BASE(x.b) + x.id + ".mrs" }))
+      .concat((o.customAds || []).filter(c => c && c.url).map(customProvider));
     if (ads.length || cAds.length) groups.push({ name: ADG, type: "select", proxies: ["REJECT", "DIRECT"] });
     groups.push({ name: FISH, type: "select", proxies: o.final === "direct" ? ["DIRECT", PROXY, AUTO] : [PROXY, AUTO, "DIRECT"] });
     regions.forEach(r => groups.push(ug(r.name, { filter: r.re })));
@@ -257,6 +268,6 @@
       "  if (keep[\"proxy-providers\"]) out[\"proxy-providers\"] = keep[\"proxy-providers\"];\n  return out;\n}\n";
   }
 
-  const api = { PRESET_SUBS, AD_SOURCES, DIRECT_SOURCES, SERVICES, REGIONS, DEFAULTS, build, yaml, toYAML, overrideJS };
+  const api = { PRESET_SUBS, AD_SOURCES, get UPSTREAM() { return UPSTREAM; }, setUpstream, upSize, UP_INDEX, DIRECT_SOURCES, SERVICES, REGIONS, DEFAULTS, build, yaml, toYAML, overrideJS };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.FNGen = api;
 })(typeof window !== "undefined" ? window : this);

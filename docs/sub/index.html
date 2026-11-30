@@ -80,6 +80,11 @@ pre{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10p
     <h2>🛑 去广告规则源</h2>
     <p class="hint">命中后进「🛑 广告拦截」组（可在客户端切 DIRECT 临时关闭）。标「大」的规则集占内存多，手机上建议只选一两个。</p>
     <div class="grid" id="ads"></div>
+    <details id="upBox" style="margin:10px 0 6px"><summary style="cursor:pointer;font-size:14px"><b>v2ray-adblock 全部上游</b>（<span id="upCount">0</span> 个源，每个单独引用；已选 <span id="upSel">0</span>）</summary>
+      <p class="hint" style="margin-top:8px">来自 passionsu-su/v2ray-adblock，AdGuard / hosts / Surge 等格式已统一转成 mihomo .mrs，每 12 小时更新。源之间重叠很多，全选会非常占内存，建议挑 2～4 个。</p>
+      <div class="row"><button class="x" id="upAll">全选</button><button class="x" id="upNone">全不选</button><button class="x" id="upSmall">只选中小型</button></div>
+      <div class="grid" id="upstream"></div>
+    </details>
     <div class="list" id="customAds"></div>
     <button class="ghost" data-add="customAds">＋ 添加自定义去广告规则集</button>
   </section>
@@ -141,11 +146,17 @@ function lists(){
 const esc=s=>String(s||"").replace(/[&"<>]/g,c=>({"&":"&amp;",'"':"&quot;","<":"&lt;",">":"&gt;"}[c]));
 function fill(){
   checks("#presetSubs",G.PRESET_SUBS,"subs"); checks("#regions",G.REGIONS,"regions"); checks("#services",G.SERVICES,"services");
-  checks("#ads",G.AD_SOURCES,"ads"); checks("#direct",G.DIRECT_SOURCES,"direct"); lists();
+  checks("#ads",G.AD_SOURCES,"ads"); checks("#direct",G.DIRECT_SOURCES,"direct"); upRender(); lists();
   for(const id of ["allowLan","dnsLeak","sniffer","blockQuic","tun","ipv6"]) $("#"+id).checked=!!S[id];
   for(const id of ["dnsMode","final","mixedPort","logLevel","controller","secret","customRules","interval"]) $("#"+id).value=S[id];
 }
+function upRender(){
+  const L=G.UPSTREAM; S.upstream=(S.upstream||[]).filter(id=>L.some(x=>x.id===id));
+  $("#upstream").innerHTML=L.map(i=>`<label class="ck"><input type="checkbox" data-k="upstream" value="${i.id}" ${S.upstream.includes(i.id)?"checked":""}><span>${esc(i.name)} <span class="tag ${G.upSize(i.domains)==="大"?"big":""}">${(i.domains/10000).toFixed(i.domains<10000?2:1)} 万</span></span></label>`).join("");
+  $("#upCount").textContent=L.length; $("#upSel").textContent=S.upstream.length;
+}
 function render(){
+  if($("#upSel")) $("#upSel").textContent=(S.upstream||[]).length;
   localStorage.setItem(KEY,JSON.stringify(S));
   let txt; try{ const cfg=G.build(S); txt= tab==="yaml"? G.yaml(cfg,S) : G.overrideJS(S);
     const subs=Object.keys(cfg["proxy-providers"]||{}).length;
@@ -173,7 +184,11 @@ $("#copy").onclick=()=>copy($("#preview").textContent).then(()=>toast("已复制
 $("#download").onclick=()=>{ const b=new Blob([$("#preview").textContent],{type:"text/plain;charset=utf-8"}); const a=document.createElement("a");
   a.href=URL.createObjectURL(b); a.download= tab==="yaml"?"free-nodes-config.yaml":"free-nodes-override.js"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); };
 $("#share").onclick=()=>{ const u=location.origin+location.pathname+"#"+btoa(unescape(encodeURIComponent(JSON.stringify(S)))); copy(u).then(()=>toast("分享链接已复制（含你填的订阅地址，注意保密）")); };
-$("#reset").onclick=()=>{ if(confirm("恢复默认设置？")){ S=JSON.parse(JSON.stringify(G.DEFAULTS)); history.replaceState(null,"",location.pathname); fill(); render(); } };
+$("#reset").onclick=()=>{ if(confirm("恢复默认设置？")){ S=JSON.parse(JSON.stringify(G.DEFAULTS)); history.replaceState(null,"",location.pathname); fill(); render();
+$("#upAll").onclick=()=>{S.upstream=G.UPSTREAM.map(x=>x.id);upRender();render();};
+$("#upNone").onclick=()=>{S.upstream=[];upRender();render();};
+$("#upSmall").onclick=()=>{S.upstream=G.UPSTREAM.filter(x=>G.upSize(x.domains)!=="大").map(x=>x.id);upRender();render();};
+fetch(G.UP_INDEX,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{ if(j&&j.sources&&j.sources.length){ G.setUpstream(j.sources); upRender(); render(); } }).catch(()=>{}); } };
 fill(); render();
 })();
 </script>
