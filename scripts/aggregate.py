@@ -431,7 +431,7 @@ def build_yaml(nodes):
         # Empty regional feeds remain valid importable configs instead of
         # creating url-test/select groups with no usable members.
         groups=[{"name":"AUTO","type":"select","proxies":["DIRECT"]},{"name":"PROXY","type":"select","proxies":["DIRECT"]}]
-    return {"mixed-port":7890,"allow-lan":False,"mode":"rule","log-level":"info","ipv6":False,"proxies":nodes,"proxy-groups":groups,
+    return {"mixed-port":7890,"allow-lan":True,"mode":"rule","log-level":"info","ipv6":False,"proxies":nodes,"proxy-groups":groups,
             "rules":list(CHINA_DIRECT_RULES)}
 def write_yaml(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True); path.write_text(yaml.safe_dump(obj,allow_unicode=True,sort_keys=False),encoding="utf-8")

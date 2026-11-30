@@ -11,6 +11,8 @@ function main(config) {
   const real = proxies.filter(n => !info.test(n));
   const nodes = real.length ? real : proxies.length ? proxies : ["DIRECT"];
 
+  config["allow-lan"] = true;
+
   config["rule-providers"] = {
     "china-direct": {
       type: "http",

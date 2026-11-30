@@ -17,7 +17,7 @@ const TEST_URL = "https://www.gstatic.com/generate_204";
 
 // ---------- 通用设置 ----------
 const BASE = {
-  "allow-lan": false,
+  "allow-lan": true,
   mode: "rule",
   "log-level": "warning",
   ipv6: false,

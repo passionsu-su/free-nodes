@@ -144,7 +144,7 @@ for src in ('clash/fast.yaml', 'clash/cn.yaml', 'clash/all.yaml'):
         seen.add(p['name']); cps.append({k: v for k, v in p.items() if k not in CFW_DROP})
 if not cps: raise SystemExit('clash/cfw.yaml: no convertible nodes')
 names = [p['name'] for p in cps]
-cfw = {'mixed-port': 7890, 'allow-lan': False, 'mode': 'rule', 'log-level': 'info', 'ipv6': False,
+cfw = {'mixed-port': 7890, 'allow-lan': True, 'mode': 'rule', 'log-level': 'info', 'ipv6': False,
        'external-controller': '127.0.0.1:9090',
        'dns': {'enable': True, 'ipv6': False, 'listen': '0.0.0.0:53', 'enhanced-mode': 'fake-ip', 'fake-ip-range': '198.18.0.1/16',
                'fake-ip-filter': ['*.lan', '*.local', 'localhost.ptlogin2.qq.com', '+.msftconnecttest.com', '+.msftncsi.com', 'time.windows.com', '+.ntp.org'],
