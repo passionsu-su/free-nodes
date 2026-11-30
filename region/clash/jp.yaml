@@ -4,20 +4,17 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- cipher: aes-128-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-5141... | 476ms'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-9223... | 478ms'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
 - type: ss
   name: '[free18] 🇯🇵_日本 (6) | 478ms'
+  server: 149.22.87.241
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: '[free18] 🇯🇵_日本 (5) | 480ms'
   server: 149.22.87.240
   port: 443
   password: shadowsocks
@@ -25,20 +22,22 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 492ms'
-  server: 168.138.205.100
-  port: 53758
-  type: ss
+- type: ss
+  name: '[free18] 🇯🇵_日本 (4) | 481ms'
+  server: 149.22.87.204
+  port: 443
+  password: shadowsocks
   cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 494ms'
-  server: jpa.123069.xyz
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '[freeSub] C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_74edabdd | 486ms'
+  port: 18461
+  server: 168.110.21.56
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - type: vmess
-  name: '[free18] 🇯🇵_日本 (3) | 668ms'
+  name: '[free18] 🇯🇵_日本 (3) | 666ms'
   server: 168.138.43.75
   port: 80
   uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
@@ -50,70 +49,60 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-- type: vless
-  name: '[free18] 🇯🇵_日本 | 821ms'
-  server: 107.191.53.86
-  port: 4798
-  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
-  udp: true
-  tls: true
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-- name: '[zhuhaiuk] JP - zhuhai.uk | 994ms'
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 704ms'
+  server: jpa.123069.xyz
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 785ms'
+  server: 168.138.205.100
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 1038ms'
   type: socks5
   server: 103.248.150.50
   port: 42000
   username: paZFN3JA
   password: EGJDy5Kg
-- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 1029ms'
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 | 1040ms'
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: true
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 2165ms'
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1164ms'
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
-- client-fingerprint: unsafe
-  encryption: none
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] vless-JP-1... #3 | 3436ms'
-  network: ws
+- type: vless
+  name: '[free18] 🇯🇵_日本 | 1651ms'
+  server: 107.148.2.39
   port: 443
-  server: 104.18.153.10
-  servername: jp3.yohototo.top
+  uuid: fc103ea8-750e-4fd5-8263-4cbf985537b1
+  flow: xtls-rprx-vision
+  udp: true
   tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+- name: '[freeSub] D🔴🇺🇸hos_dokng.com_f9f823e2 | 2139ms'
+  password: zgt16161688
+  port: 10001
+  server: 168.110.21.56
+  type: socks5
+  username: zgt
+- name: '[zhuhaiuk] JP - zhuhai.uk | 2317ms'
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: '[freeSub] D🔴🇯🇵hos[🤖💬🔮📺]_dokng.com_9d3ee5ab | 3955ms'
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -121,34 +110,36 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-5141... | 476ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-9223... | 478ms'
   - '[free18] 🇯🇵_日本 (6) | 478ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 492ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 494ms'
-  - '[free18] 🇯🇵_日本 (3) | 668ms'
-  - '[free18] 🇯🇵_日本 | 821ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 994ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1029ms'
-  - '[free18] 🇸🇬_新加坡 | 1040ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 2165ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] vless-JP-1... #3 | 3436ms'
+  - '[free18] 🇯🇵_日本 (5) | 480ms'
+  - '[free18] 🇯🇵_日本 (4) | 481ms'
+  - '[freeSub] C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_74edabdd | 486ms'
+  - '[free18] 🇯🇵_日本 (3) | 666ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 704ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 785ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1038ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1164ms'
+  - '[free18] 🇯🇵_日本 | 1651ms'
+  - '[freeSub] D🔴🇺🇸hos_dokng.com_f9f823e2 | 2139ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 2317ms'
+  - '[freeSub] D🔴🇯🇵hos[🤖💬🔮📺]_dokng.com_9d3ee5ab | 3955ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-5141... | 476ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-9223... | 478ms'
   - '[free18] 🇯🇵_日本 (6) | 478ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 492ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 494ms'
-  - '[free18] 🇯🇵_日本 (3) | 668ms'
-  - '[free18] 🇯🇵_日本 | 821ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 994ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1029ms'
-  - '[free18] 🇸🇬_新加坡 | 1040ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 2165ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] vless-JP-1... #3 | 3436ms'
+  - '[free18] 🇯🇵_日本 (5) | 480ms'
+  - '[free18] 🇯🇵_日本 (4) | 481ms'
+  - '[freeSub] C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_74edabdd | 486ms'
+  - '[free18] 🇯🇵_日本 (3) | 666ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0185 | 3.892MB | 704ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0186 | 0.878MB | 785ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1038ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1164ms'
+  - '[free18] 🇯🇵_日本 | 1651ms'
+  - '[freeSub] D🔴🇺🇸hos_dokng.com_f9f823e2 | 2139ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 2317ms'
+  - '[freeSub] D🔴🇯🇵hos[🤖💬🔮📺]_dokng.com_9d3ee5ab | 3955ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

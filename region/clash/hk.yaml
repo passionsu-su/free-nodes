@@ -4,33 +4,22 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 820ms'
-  server: 8.210.92.38
-  port: 443
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0220 | 0.0MB | 1407ms'
-  server: 156.245.232.239
-  port: 35043
+- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
+  server: 47.244.120.197
+  port: 44867
   type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   alterId: 0
   cipher: auto
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
-- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 1837ms'
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+  udp: true
+- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
   server: 8.217.1.203
   port: 8443
   type: vless
@@ -44,7 +33,30 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 1840ms'
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+- type: vmess
+  name: '[free18] 🇭🇰_香港 (6) | 1602ms'
+  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  sni: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -54,16 +66,36 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '[ermaozi] 🇯🇵 日本 | JPN 3 | 3907ms'
-  server: dlyqv8kg.jhm.qwer123.net
-  port: 36610
-  type: ss
-  cipher: aes-128-gcm
-  password: 78f30e05-8bbb-4460-a7e1-df58039d4282
-  plugin: obfs
-  plugin-opts:
-    mode: http
-    host: f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com
+- type: vmess
+  name: '[free18] 🇭🇰_香港 (5) | 2364ms'
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  sni: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
 proxy-groups:
 - name: AUTO
@@ -72,20 +104,24 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 820ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0220 | 0.0MB | 1407ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 1837ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 1840ms'
-  - '[ermaozi] 🇯🇵 日本 | JPN 3 | 3907ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
+  - '[free18] 🇭🇰_香港 (6) | 1602ms'
+  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
+  - '[free18] 🇭🇰_香港 (5) | 2364ms'
+  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 820ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0220 | 0.0MB | 1407ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 1837ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 1840ms'
-  - '[ermaozi] 🇯🇵 日本 | JPN 3 | 3907ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
+  - '[free18] 🇭🇰_香港 (6) | 1602ms'
+  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
+  - '[free18] 🇭🇰_香港 (5) | 2364ms'
+  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
