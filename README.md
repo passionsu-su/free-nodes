@@ -128,6 +128,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | --- | --- | --- |
 | Clash Verge / Clash Meta / FlClash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml | 416 |
 | ⭐ Clash Meta 完整配置（分流+去广告+DNS+自动更新节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta.yaml | 同 all.yaml |
+| ⚡ 订阅生成器（仿 SubBoost：多订阅聚合、分流策略组、DNS 防泄漏、去广告/直连规则源自选与自定义，输出 YAML 或覆写脚本） | https://passionsu-su.github.io/free-nodes/sub/ | 浏览器打开，mihomo 内核客户端使用 |
 | 🧩 扩展脚本 / 覆写（可套在任意订阅上：去广告+DNS 防泄漏+绕过局域网+精准国内直连省流量） | https://passionsu-su.github.io/free-nodes/script/override.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
 | 🧩 极简覆写（仅 china-direct-domain 直连，🐟 漏网之鱼默认直连，可切到 ♻️ 自动选择或 🚀 节点选择） | https://passionsu-su.github.io/free-nodes/script/china-direct.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
 | ⚡ Clash Meta 提速版（无去广告，IPv6+嗅探+负载均衡） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta-speed.yaml | 同 all.yaml |

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>订阅生成器 · free-nodes</title>
+<meta name="description" content="mihomo / Clash Meta 配置可视化生成：多订阅聚合、精准分流、DNS 防泄漏、自选去广告规则源。纯前端，数据不出浏览器。" />
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--sub:#5b6270;--line:#e3e6eb;--acc:#2f6bff;--acc2:#e9f0ff;--ok:#12a150;--warn:#c27a00;--r:14px;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#171a20;--text:#e8eaee;--sub:#9aa1ad;--line:#2a2f38;--acc:#6b95ff;--acc2:#1d2740}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+header{padding:28px 18px 8px;max-width:1240px;margin:0 auto}
+header h1{margin:0 0 4px;font-size:24px}header p{margin:0;color:var(--sub)}
+header nav{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px}a{color:var(--acc);text-decoration:none}
+main{max-width:1240px;margin:0 auto;padding:12px 18px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;margin-bottom:14px}
+.card h2{margin:0 0 4px;font-size:16px;display:flex;align-items:center;gap:8px}.card .hint{margin:0 0 10px;color:var(--sub);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 12px}
+label.ck{display:flex;gap:8px;align-items:flex-start;padding:5px 2px;cursor:pointer;font-size:14px}
+label.ck input{margin-top:3px;accent-color:var(--acc)}
+.tag{font-size:11px;padding:1px 6px;border-radius:99px;background:var(--acc2);color:var(--acc);margin-left:4px;white-space:nowrap}
+.tag.big{background:#fff1dc;color:var(--warn)}@media (prefers-color-scheme:dark){.tag.big{background:#3a2a10}}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.row>label{font-size:14px;color:var(--sub);min-width:96px}
+input[type=text],input[type=number],select,textarea{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:7px 9px;font:inherit;font-size:14px;min-width:0}
+input[type=text]{flex:1}textarea{width:100%;font-family:var(--mono);font-size:12.5px;min-height:90px;resize:vertical}
+.list .item{display:grid;grid-template-columns:1fr 2fr auto auto auto;gap:6px;margin:6px 0}
+.list.subs .item{grid-template-columns:1fr 2.4fr auto}
+@media (max-width:560px){.list .item,.list.subs .item{grid-template-columns:1fr 1fr}.list .item input.u{grid-column:1/-1;order:-1}}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:9px;padding:7px 12px;cursor:pointer}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}button.ghost{border-style:dashed;color:var(--acc)}
+button.x{padding:6px 10px;color:var(--sub)}
+.out{position:sticky;top:12px}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button[aria-selected=true]{background:var(--acc2);border-color:var(--acc);color:var(--acc)}
+pre{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;max-height:68vh;overflow:auto;font:12px/1.5 var(--mono);white-space:pre}
+.stat{font-size:13px;color:var(--sub);margin:8px 0 0}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#111;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;opacity:0;transition:.2s;pointer-events:none}.toast.on{opacity:.92}
+.how{font-size:13px;color:var(--sub)}.how b{color:var(--text)}.how ol{padding-left:18px;margin:6px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚡ 订阅生成器</h1>
+  <p>mihomo（Clash Meta）配置可视化生成：多订阅聚合、精准分流、DNS 防泄漏、自选去广告规则源。纯前端运行，订阅链接和设置都不出你的浏览器。</p>
+  <nav><a href="../">← 免费节点订阅</a><a href="https://github.com/passionsu-su/free-nodes" target="_blank" rel="noopener">GitHub</a><a href="#how">怎么用</a></nav>
+</header>
+<main>
+<div id="form">
+  <section class="card">
+    <h2>📦 订阅来源</h2>
+    <p class="hint">以 proxy-provider 方式引用，客户端按间隔自动更新节点。可同时勾选多个并添加机场订阅（多订阅时节点名会加前缀区分）。</p>
+    <div class="grid" id="presetSubs"></div>
+    <div class="list subs" id="customSubs"></div>
+    <div class="row"><button class="ghost" data-add="customSubs">＋ 添加订阅链接</button>
+      <label style="min-width:auto;margin-left:auto">更新间隔</label>
+      <select id="interval"><option value="1800">30 分钟</option><option value="3600">1 小时</option><option value="21600">6 小时</option><option value="86400">1 天</option></select></div>
+  </section>
+
+  <section class="card">
+    <h2>⚙️ 基础与 DNS</h2>
+    <div class="grid">
+      <label class="ck"><input type="checkbox" id="allowLan">允许局域网连接（allow-lan）</label>
+      <label class="ck"><input type="checkbox" id="dnsLeak">DNS 防泄漏（境外查询经代理）</label>
+      <label class="ck"><input type="checkbox" id="sniffer">域名嗅探</label>
+      <label class="ck"><input type="checkbox" id="blockQuic">YouTube 屏蔽 QUIC（更稳）</label>
+      <label class="ck"><input type="checkbox" id="tun">启用 TUN（全局接管）</label>
+      <label class="ck"><input type="checkbox" id="ipv6">IPv6</label>
+    </div>
+    <div class="row"><label>DNS 模式</label><select id="dnsMode"><option value="fake-ip">fake-ip（推荐）</option><option value="redir-host">redir-host</option></select>
+      <label style="min-width:auto">漏网之鱼</label><select id="final"><option value="proxy">走代理</option><option value="direct">直连</option></select></div>
+    <div class="row"><label>混合端口</label><input type="number" id="mixedPort" style="width:96px">
+      <label style="min-width:auto">日志</label><select id="logLevel"><option>silent</option><option>error</option><option>warning</option><option>info</option><option>debug</option></select></div>
+    <div class="row"><label>控制面板</label><input type="text" id="controller" placeholder="127.0.0.1:9090"><input type="text" id="secret" placeholder="面板密码（可空）"></div>
+  </section>
+
+  <section class="card"><h2>🌏 地区自动测速组</h2><p class="hint">按节点名匹配地区，自动选延迟最低的。</p><div class="grid" id="regions"></div></section>
+  <section class="card"><h2>🧭 分流策略组</h2><p class="hint">每个勾选项生成一个可切换的策略组（MetaCubeX 规则集）。微软、苹果、Steam 的国内部分自动直连。</p><div class="grid" id="services"></div></section>
+
+  <section class="card">
+    <h2>🛑 去广告规则源</h2>
+    <p class="hint">命中后进「🛑 广告拦截」组（可在客户端切 DIRECT 临时关闭）。标「大」的规则集占内存多，手机上建议只选一两个。</p>
+    <div class="grid" id="ads"></div>
+    <div class="list" id="customAds"></div>
+    <button class="ghost" data-add="customAds">＋ 添加自定义去广告规则集</button>
+  </section>
+
+  <section class="card">
+    <h2>🇨🇳 国内直连规则源</h2>
+    <p class="hint">越全越省代理流量；最后还有 geolocation-!cn 走代理兜底。</p>
+    <div class="grid" id="direct"></div>
+    <div class="list" id="customDirect"></div>
+    <button class="ghost" data-add="customDirect">＋ 添加自定义直连规则集</button>
+  </section>
+
+  <section class="card">
+    <h2>✍️ 自定义规则</h2>
+    <p class="hint">一行一条，放在最前面优先匹配。例：DOMAIN-SUFFIX,example.com,DIRECT　·　DOMAIN-KEYWORD,openai,🤖 AI 服务</p>
+    <textarea id="customRules" placeholder="DOMAIN-SUFFIX,example.com,DIRECT"></textarea>
+  </section>
+</div>
+
+<div class="out">
+  <section class="card">
+    <div class="tabs" role="tablist"><button role="tab" data-tab="yaml" aria-selected="true">配置文件 YAML</button><button role="tab" data-tab="js" aria-selected="false">覆写脚本 JS</button></div>
+    <div class="row"><button class="pri" id="copy">复制</button><button id="download">下载</button><button id="share">复制设置分享链接</button><button class="x" id="reset">恢复默认</button></div>
+    <pre id="preview"></pre>
+    <p class="stat" id="stat"></p>
+  </section>
+  <section class="card how" id="how">
+    <h2>📖 怎么用</h2>
+    <p><b>配置文件（含订阅）</b>：下载 config.yaml 后在客户端「导入本地配置」。节点通过 proxy-provider 自动更新，规则集也会自动更新，一般不用再动它。</p>
+    <ol><li>Clash Verge Rev / Clash Party：订阅页 → 新建 → 本地文件，选中下载的 yaml。</li><li>FlClash：配置 → 添加 → 文件。</li><li>OpenClash / 路由器：上传为配置文件（规则集多，128MB 路由器只选小规则）。</li></ol>
+    <p><b>覆写脚本（套在你已有的订阅上）</b>：保留原订阅节点，替换分组、规则和 DNS。Clash Verge Rev：订阅右键「编辑扩展脚本」粘贴；Clash Party：覆写 → 新建 JavaScript 粘贴；FlClash：工具 → 脚本。</p>
+    <p>页面是静态的，无法像 SubBoost 那样为每人生成在线订阅地址；设置会保存在本浏览器，「分享链接」可在其他设备恢复同一套设置。仅支持 mihomo 内核，不支持旧版 Clash Premium。</p>
+  </section>
+</div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="gen.js"></script>
+<script>
+(function(){
+const G=window.FNGen, $=s=>document.querySelector(s), KEY="fn-subgen-v1";
+let S=load(), tab="yaml";
+const clone=o=>JSON.parse(JSON.stringify(o));
+function load(){
+  try{ if(location.hash.length>3){ const o=JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(1))))); return clone(Object.assign({},G.DEFAULTS,o)); } }catch(e){}
+  try{ const o=JSON.parse(localStorage.getItem(KEY)||"null"); if(o) return clone(Object.assign({},G.DEFAULTS,o)); }catch(e){}
+  return JSON.parse(JSON.stringify(G.DEFAULTS));
+}
+const size=t=>t?`<span class="tag ${t==="大"?"big":""}">${t}</span>`:"";
+function checks(el,items,key){
+  $(el).innerHTML=items.map(i=>`<label class="ck"><input type="checkbox" data-k="${key}" value="${i.id}" ${S[key].includes(i.id)?"checked":""}><span>${i.name}${size(i.size)}</span></label>`).join("");
+}
+function lists(){
+  $("#customSubs").innerHTML=S.customSubs.map((c,i)=>`<div class="item"><input type="text" placeholder="名称" data-l="customSubs" data-i="${i}" data-f="name" value="${esc(c.name)}"><input class="u" type="text" placeholder="订阅链接（Clash/mihomo 格式）" data-l="customSubs" data-i="${i}" data-f="url" value="${esc(c.url)}"><button class="x" data-del="customSubs" data-i="${i}">✕</button></div>`).join("");
+  for(const k of ["customAds","customDirect"]) $("#"+k).innerHTML=S[k].map((c,i)=>`<div class="item"><input type="text" placeholder="名称" data-l="${k}" data-i="${i}" data-f="name" value="${esc(c.name)}"><input class="u" type="text" placeholder="规则集 URL（.mrs / .yaml / .txt）" data-l="${k}" data-i="${i}" data-f="url" value="${esc(c.url)}">
+  <select data-l="${k}" data-i="${i}" data-f="behavior">${["domain","classical","ipcidr"].map(b=>`<option ${c.behavior===b?"selected":""}>${b}</option>`).join("")}</select>
+  <select data-l="${k}" data-i="${i}" data-f="format"><option value="">自动格式</option>${["mrs","yaml","text"].map(b=>`<option ${c.format===b?"selected":""}>${b}</option>`).join("")}</select>
+  <button class="x" data-del="${k}" data-i="${i}">✕</button></div>`).join("");
+}
+const esc=s=>String(s||"").replace(/[&"<>]/g,c=>({"&":"&amp;",'"':"&quot;","<":"&lt;",">":"&gt;"}[c]));
+function fill(){
+  checks("#presetSubs",G.PRESET_SUBS,"subs"); checks("#regions",G.REGIONS,"regions"); checks("#services",G.SERVICES,"services");
+  checks("#ads",G.AD_SOURCES,"ads"); checks("#direct",G.DIRECT_SOURCES,"direct"); lists();
+  for(const id of ["allowLan","dnsLeak","sniffer","blockQuic","tun","ipv6"]) $("#"+id).checked=!!S[id];
+  for(const id of ["dnsMode","final","mixedPort","logLevel","controller","secret","customRules","interval"]) $("#"+id).value=S[id];
+}
+function render(){
+  localStorage.setItem(KEY,JSON.stringify(S));
+  let txt; try{ const cfg=G.build(S); txt= tab==="yaml"? G.yaml(cfg,S) : G.overrideJS(S);
+    const subs=Object.keys(cfg["proxy-providers"]||{}).length;
+    $("#stat").textContent=`${subs} 个订阅 · ${cfg["proxy-groups"].length} 个策略组 · ${Object.keys(cfg["rule-providers"]).length} 个规则集 · ${cfg.rules.length} 条规则`+(tab==="yaml"&&!subs?" · ⚠️ 没有订阅，配置里将没有节点":"");
+  }catch(e){ txt="生成失败："+e.message; }
+  $("#preview").textContent=txt;
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.k){ const a=new Set(S[t.dataset.k]); t.checked?a.add(t.value):a.delete(t.value); S[t.dataset.k]=[...a]; }
+  else if(t.dataset.l){ S[t.dataset.l][+t.dataset.i][t.dataset.f]=t.value.trim(); }
+  else if(t.id){ S[t.id]= t.type==="checkbox"? t.checked : t.type==="number"? +t.value : t.id==="interval"? +t.value : t.value; }
+  render();
+});
+document.addEventListener("input",e=>{ const t=e.target; if(t.id==="customRules"){S.customRules=t.value;render();} else if(t.dataset.l){S[t.dataset.l][+t.dataset.i][t.dataset.f]=t.value.trim();render();} });
+document.addEventListener("click",e=>{
+  const t=e.target;
+  if(t.dataset.add){ S[t.dataset.add].push(t.dataset.add==="customSubs"?{name:"",url:""}:{name:"",url:"",behavior:"domain",format:""}); lists(); render(); }
+  if(t.dataset.del){ S[t.dataset.del].splice(+t.dataset.i,1); lists(); render(); }
+  if(t.dataset.tab){ tab=t.dataset.tab; document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",b===t)); render(); }
+});
+const toast=m=>{const el=$("#toast");el.textContent=m;el.classList.add("on");setTimeout(()=>el.classList.remove("on"),1600)};
+async function copy(s){ try{ await navigator.clipboard.writeText(s); }catch(e){ const a=document.createElement("textarea");a.value=s;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove(); } }
+$("#copy").onclick=()=>copy($("#preview").textContent).then(()=>toast("已复制"));
+$("#download").onclick=()=>{ const b=new Blob([$("#preview").textContent],{type:"text/plain;charset=utf-8"}); const a=document.createElement("a");
+  a.href=URL.createObjectURL(b); a.download= tab==="yaml"?"free-nodes-config.yaml":"free-nodes-override.js"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); };
+$("#share").onclick=()=>{ const u=location.origin+location.pathname+"#"+btoa(unescape(encodeURIComponent(JSON.stringify(S)))); copy(u).then(()=>toast("分享链接已复制（含你填的订阅地址，注意保密）")); };
+$("#reset").onclick=()=>{ if(confirm("恢复默认设置？")){ S=JSON.parse(JSON.stringify(G.DEFAULTS)); history.replaceState(null,"",location.pathname); fill(); render(); } };
+fill(); render();
+})();
+</script>
+</body>
+</html>
