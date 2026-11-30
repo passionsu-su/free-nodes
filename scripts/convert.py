@@ -147,7 +147,7 @@ names = [p['name'] for p in cps]
 cfw = {'mixed-port': 7890, 'allow-lan': True, 'mode': 'rule', 'log-level': 'info', 'ipv6': False,
        'external-controller': '127.0.0.1:9090',
        'dns': {'enable': True, 'ipv6': False, 'listen': '0.0.0.0:53', 'enhanced-mode': 'fake-ip', 'fake-ip-range': '198.18.0.1/16',
-               'fake-ip-filter': ['*.lan', '*.local', 'localhost.ptlogin2.qq.com', '+.msftconnecttest.com', '+.msftncsi.com', 'time.windows.com', '+.ntp.org'],
+               'fake-ip-filter': ['*.lan', '*.local', 'localhost.ptlogin2.qq.com', '+.msftconnecttest.com', '+.msftncsi.com', 'time.windows.com', '+.ntp.org', '+.ntp.aliyun.com', 'time.android.com', '+.pool.ntp.org'],
                'default-nameserver': ['223.5.5.5', '119.29.29.29'],
                'nameserver': ['https://223.5.5.5/dns-query', 'https://doh.pub/dns-query']},
        'proxies': cps,

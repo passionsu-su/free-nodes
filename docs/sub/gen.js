@@ -201,7 +201,7 @@
       "default-nameserver": ["223.5.5.5", "119.29.29.29"], "use-hosts": true };
     if (fakeip) Object.assign(dns, { "fake-ip-range": "198.18.0.1/16", "fake-ip-filter-mode": "rule", "fake-ip-filter": [
       "RULE-SET,private,real-ip", "DOMAIN-SUFFIX,lan,real-ip", "DOMAIN-SUFFIX,local,real-ip", "DOMAIN-SUFFIX,home.arpa,real-ip",
-      "DOMAIN-SUFFIX,msftconnecttest.com,real-ip", "DOMAIN-SUFFIX,msftncsi.com,real-ip", "DOMAIN-SUFFIX,ntp.org,real-ip",
+      "DOMAIN-SUFFIX,msftconnecttest.com,real-ip", "DOMAIN-SUFFIX,msftncsi.com,real-ip", "DOMAIN-SUFFIX,ntp.org,real-ip", "DOMAIN-SUFFIX,ntp.aliyun.com,real-ip", "DOMAIN,time.android.com,real-ip", "DOMAIN-SUFFIX,pool.ntp.org,real-ip",
       "DOMAIN-SUFFIX,time.windows.com,real-ip", "DOMAIN-SUFFIX,push.apple.com,real-ip", "DOMAIN,localhost.ptlogin2.qq.com,real-ip",
       "DOMAIN-SUFFIX,stun.l.google.com,real-ip", "MATCH,fake-ip"] });
     if (o.dnsLeak) Object.assign(dns, { "respect-rules": true, "proxy-server-nameserver": CN_DOH, "direct-nameserver": CN_DOH,
