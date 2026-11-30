@@ -115,7 +115,7 @@ pre{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10p
     <h2>📖 怎么用</h2>
     <p><b>配置文件（含订阅）</b>：下载 config.yaml 后在客户端「导入本地配置」。节点通过 proxy-provider 自动更新，规则集也会自动更新，一般不用再动它。</p>
     <ol><li>Clash Verge Rev / Clash Party：订阅页 → 新建 → 本地文件，选中下载的 yaml。</li><li>FlClash：配置 → 添加 → 文件。</li><li>OpenClash / 路由器：上传为配置文件（规则集多，128MB 路由器只选小规则）。</li></ol>
-    <p><b>覆写脚本（套在你已有的订阅上）</b>：保留原订阅节点，替换分组、规则和 DNS。Clash Verge Rev：订阅右键「编辑扩展脚本」粘贴；Clash Party：覆写 → 新建 JavaScript 粘贴；FlClash：工具 → 脚本。</p>
+    <p><b>覆写脚本（套在你已有的订阅上）</b>：保留原订阅节点，替换分组、规则和 DNS。Clash Verge Rev：订阅右键「编辑扩展脚本」粘贴；Clash Party：覆写 → 新建 JavaScript 粘贴；FlClash：工具 → 脚本。<br>⚠️ 要粘贴脚本内容，不要把本页地址或分享链接当作远程脚本 URL 填入，否则会报 <code>unexpected token: &lt;</code>（客户端拿到的是网页 HTML）。</p>
     <p>页面是静态的，无法像 SubBoost 那样为每人生成在线订阅地址；设置会保存在本浏览器，「分享链接」可在其他设备恢复同一套设置。仅支持 mihomo 内核，不支持旧版 Clash Premium。</p>
   </section>
 </div>
