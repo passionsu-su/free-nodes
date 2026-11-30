@@ -4,21 +4,6 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
-  server: 47.244.120.197
-  port: 44867
-  type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-  udp: true
 - name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
   server: 8.217.1.203
   port: 8443
@@ -33,41 +18,14 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1269ms'
   type: http
   server: 119.28.24.235
   port: 3128
   tls: true
   skip-cert-verify: true
 - type: vmess
-  name: '[free18] 🇭🇰_香港 (6) | 1602ms'
-  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
-  port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
-  sni: bYWXdhIRqKJj8XAZ.v.3dns.vip
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
-- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: false
-  sni: nas.aizhzo.com
-  tls: false
-  type: hysteria2
-- type: vmess
-  name: '[free18] 🇭🇰_香港 (5) | 2364ms'
+  name: '[free18] 🇭🇰_香港 (5) | 1527ms'
   server: 47.86.90.31
   port: 443
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
@@ -83,7 +41,24 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
+- type: vmess
+  name: '[free18] 🇭🇰_香港 (6) | 1897ms'
+  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  sni: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+- name: '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2109ms'
   server: 8.210.92.38
   port: 443
   type: vless
@@ -97,6 +72,18 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: '[roosterkid] 🏳[openproxylist.com] vmess- | 3310ms'
+  type: vmess
+  server: 47.244.120.197
+  port: 23026
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -104,24 +91,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
   - '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
-  - '[free18] 🇭🇰_香港 (6) | 1602ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
-  - '[free18] 🇭🇰_香港 (5) | 2364ms'
-  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1269ms'
+  - '[free18] 🇭🇰_香港 (5) | 1527ms'
+  - '[free18] 🇭🇰_香港 (6) | 1897ms'
+  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2109ms'
+  - '[roosterkid] 🏳[openproxylist.com] vmess- | 3310ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 813ms'
   - '[ermaozi] 🇭🇰 香港 | HKG 2 | 856ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1240ms'
-  - '[free18] 🇭🇰_香港 (6) | 1602ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 2221ms'
-  - '[free18] 🇭🇰_香港 (5) | 2364ms'
-  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2949ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1269ms'
+  - '[free18] 🇭🇰_香港 (5) | 1527ms'
+  - '[free18] 🇭🇰_香港 (6) | 1897ms'
+  - '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG | 2109ms'
+  - '[roosterkid] 🏳[openproxylist.com] vmess- | 3310ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
