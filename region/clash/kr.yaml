@@ -5,7 +5,7 @@ log-level: info
 ipv6: false
 proxies:
 - type: vmess
-  name: '[free18] 🇰🇷_韩国 (2) | 620ms'
+  name: '[free18] 韩国 (2) | 535ms'
   server: 140.238.2.250
   port: 443
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
@@ -14,18 +14,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: '[Eternity] 🇰🇷KR-211.178.105.134-0175 | 0.0MB | 650ms'
-  server: 211.178.105.134
-  port: 6123
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: '[ermaozi] 🇰🇷KR_1|4.1MB/s | 901ms'
+- name: '[ermaozi] 🇰🇷KR_1|1.3MB/s | 835ms'
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 904ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 989ms'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: T2clM0QlM0Q6T2clM0QlM0Q=
+- name: '[ermaozi] 🏳[www.v2nodes.com] vless- #5 | 1029ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -34,36 +33,18 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[Eternity] 🇰🇷KR-218.237.185.234-0169 | 1.119MB | 982ms'
-  server: p141.panda001.net
-  port: 4652
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1159ms'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: VkRKamJFMHdVV3hOTUZFMk9nPT06
-- type: vmess
-  name: '[free18] 🇰🇷_韩国 | 1758ms'
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 2128ms'
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1185ms'
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
+- name: '[Eternity] 🇰🇷KR-211.178.105.134-0277 | 0.937MB | 2144ms'
+  server: 211.178.105.134
+  port: 6123
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -71,26 +52,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇰🇷_韩国 (2) | 620ms'
-  - '[Eternity] 🇰🇷KR-211.178.105.134-0175 | 0.0MB | 650ms'
-  - '[ermaozi] 🇰🇷KR_1|4.1MB/s | 901ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 904ms'
-  - '[Eternity] 🇰🇷KR-218.237.185.234-0169 | 1.119MB | 982ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1159ms'
-  - '[free18] 🇰🇷_韩国 | 1758ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 2128ms'
+  - '[free18] 韩国 (2) | 535ms'
+  - '[ermaozi] 🇰🇷KR_1|1.3MB/s | 835ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 989ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #5 | 1029ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1185ms'
+  - '[Eternity] 🇰🇷KR-211.178.105.134-0277 | 0.937MB | 2144ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇰🇷_韩国 (2) | 620ms'
-  - '[Eternity] 🇰🇷KR-211.178.105.134-0175 | 0.0MB | 650ms'
-  - '[ermaozi] 🇰🇷KR_1|4.1MB/s | 901ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 904ms'
-  - '[Eternity] 🇰🇷KR-218.237.185.234-0169 | 1.119MB | 982ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1159ms'
-  - '[free18] 🇰🇷_韩国 | 1758ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 2128ms'
+  - '[free18] 韩国 (2) | 535ms'
+  - '[ermaozi] 🇰🇷KR_1|1.3MB/s | 835ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 989ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #5 | 1029ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1185ms'
+  - '[Eternity] 🇰🇷KR-211.178.105.134-0277 | 0.937MB | 2144ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

@@ -4,21 +4,18 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 728ms'
-  server: 8.210.92.38
-  port: 443
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  network: tcp
+- type: vless
+  name: '[free18] 台湾 (8) | 658ms'
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   udp: true
-- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 735ms'
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 746ms'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -28,38 +25,13 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 918ms'
-  server: 47.86.90.31
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1156ms'
+  type: http
+  server: 202.85.53.25
   port: 443
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
   tls: true
   skip-cert-verify: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇭🇰 香港 | HKG #3 | 1287ms'
-  network: ws
-  port: 44867
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
-- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 2477ms'
+- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 1440ms'
   server: 8.217.1.203
   port: 8443
   type: vless
@@ -74,22 +46,37 @@ proxies:
   network: tcp
   udp: true
 - type: vmess
-  name: '[free18] 🇭🇰_香港 (6) | 2548ms'
-  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  name: '[free18] 香港 (9) | 1615ms'
+  server: 47.86.90.31
   port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   cipher: auto
   alterId: 0
   udp: true
   tls: true
-  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
-  sni: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  sni: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
   network: ws
   ws-opts:
     path: /ws-vmess
     headers:
-      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇭🇰 香港 | HKG #1 | 3421ms'
+  network: ws
+  port: 44867
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -97,22 +84,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 728ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 735ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 918ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1287ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 2477ms'
-  - '[free18] 🇭🇰_香港 (6) | 2548ms'
+  - '[free18] 台湾 (8) | 658ms'
+  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 746ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1156ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1440ms'
+  - '[free18] 香港 (9) | 1615ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 3421ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 728ms'
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 735ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 918ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1287ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 2477ms'
-  - '[free18] 🇭🇰_香港 (6) | 2548ms'
+  - '[free18] 台湾 (8) | 658ms'
+  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 746ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1156ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1440ms'
+  - '[free18] 香港 (9) | 1615ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 3421ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
