@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 974ms'
+- name: '[ermaozi] @ConfigV2RayNG 🇭🇰 | 617ms'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -14,13 +14,52 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '[zhuhaiuk] HK - zhuhai.uk | 1378ms'
-  type: http
-  server: 119.28.24.235
-  port: 3128
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 619ms'
+  server: 8.217.1.203
+  port: 8443
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[ermaozi] 🇭🇰 香港 | HKG 4 | 775ms'
+  server: 47.86.90.31
+  port: 443
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
   tls: true
   skip-cert-verify: true
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-5745 | 0.013MB | 2136ms'
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+  udp: true
+- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 2777ms'
+  server: 47.244.120.197
+  port: 23026
+  type: vmess
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+  udp: true
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0315 | 0.0MB | 3305ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -32,6 +71,21 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  name: '[free18] 🇭🇰_香港 (4) | 3717ms'
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.ebay.com
+  sni: www.ebay.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,16 +93,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 974ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1378ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-5745 | 0.013MB | 2136ms'
+  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 617ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 619ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 4 | 775ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 2777ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0315 | 0.0MB | 3305ms'
+  - '[free18] 🇭🇰_香港 (4) | 3717ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] Tel-@ProxyMtAlpha🐻 8 | 974ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1378ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-5745 | 0.013MB | 2136ms'
+  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 617ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 619ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 4 | 775ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 2777ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0315 | 0.0MB | 3305ms'
+  - '[free18] 🇭🇰_香港 (4) | 3717ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
