@@ -5,7 +5,7 @@ log-level: info
 ipv6: false
 proxies:
 - type: ss
-  name: '[free18] 🇨🇦_加拿大 | 125ms'
+  name: '[free18] 🇨🇦_加拿大 | 246ms'
   server: 134.195.198.163
   port: 443
   password: PmCqK98WqhSC
@@ -13,13 +13,52 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: '[Eternity] 🇨🇦CA-137.184.174.93-0240 | 40.443MB | 141ms'
+- name: '[Eternity] 🇨🇦CA-137.184.174.93-0241 | 0.0MB | 270ms'
   server: 137.184.174.93
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: '[ermaozi] 🛜33@oneclickvpnkeys | 374ms'
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 276ms'
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 339ms'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  type: ss
+- name: '[zhuhaiuk] MX - zhuhai.uk | 458ms'
+  type: socks5
+  server: 94.194.165.32
+  port: 62000
+  username: QyVdo5ks
+  password: lcFa8dTH
+- name: '[NoMoreWalls] 🇲🇽MX_3|2.3MB/s | 482ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+- name: '[NoMoreWalls] 🇲🇽MX_2|2.8MB/s | 499ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+- name: '[ermaozi] 🇲🇾 马来西亚 | MYS | 533ms'
+  server: 47.254.200.156
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- name: '[ermaozi] 🛜33@oneclickvpnkeys | 644ms'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.146
@@ -27,7 +66,7 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[ermaozi] @OutlineReleasedKey #5 | 379ms'
+- name: '[ermaozi] @OutlineReleasedKey #5 | 687ms'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
@@ -37,7 +76,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[ermaozi] @OutlineReleasedKey #6 | 416ms'
+  name: '[ermaozi] @OutlineReleasedKey #6 | 707ms'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -45,39 +84,19 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[ermaozi] 🇨🇦 加拿大 | CAN | 429ms'
-  server: cdn-411946.poiskfilma.org
-  port: 443
+- name: '[roosterkid] 🇱🇰[openproxylist.com] vless-LK | 739ms'
   type: vless
-  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
-  tls: true
-  servername: cdn-411946.poiskfilma.org
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets-sync-7f9dbe2a/
-    host: cdn-411946.poiskfilma.org
-    mode: packet-up
-    sc-max-each-post-bytes: 16384
-    sc-min-posts-interval-ms: 10
-  udp: true
-- type: ss
-  name: '[free18] 🇪🇬_埃及 | 527ms'
-  server: 38.54.59.102
-  port: 443
-  password: pKEW8JPByTVTLtM
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1 | 581ms'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - type: vless
-  name: '[free18] 🇸🇨_塞舌尔 (22) | 636ms'
+  name: '[free18] 🇸🇨_塞舌尔 (22) | 741ms'
   server: 196.196.148.227
   port: 443
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
@@ -90,13 +109,36 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
+- name: '[roosterkid] 🇮🇳[openproxylist.com] vless-IN | 865ms'
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 - cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 812ms'
+  name: '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 991ms'
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  port: 16233
+  server: 102.133.165.160
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 992ms'
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
-- name: '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 816ms'
+- name: '[NoMoreWalls] 🇦🇺AU_1|1.3MB/s | 999ms'
+  port: 443
+  server: 103.62.50.130
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 1065ms'
   network: ws
   port: 14430
   server: 95.174.68.188
@@ -108,55 +150,70 @@ proxies:
     headers:
       Host: 95.174.68.188
     path: /vless
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 824ms'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 826ms'
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  port: 16233
-  server: 102.133.165.160
-  type: ss
-- name: '[ermaozi] 🇮🇳[www.v2nodes.com] vless-IN-1... | 829ms'
-  network: ws
-  port: 14430
-  server: 13.140.56.100
-  tls: false
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  ws-opts:
-    headers:
-      Host: 13.140.56.100
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: '[AutoMerge] 🇩🇪 德国 | DEU 7 | 870ms'
-  port: 5390
-  server: 94.182.145.114
+- name: '[NoMoreWalls] 🇮🇩ID_1|1.6MB/s | 1069ms'
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.212
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1126ms'
-  type: http
-  server: fan.240104.xyz
+  type: socks5
+  username: gebHTLF6
+- name: '[NoMoreWalls] 🇻🇳VN_1|1.9MB/s | 1121ms'
   port: 443
+  server: 14.225.71.128
+  skip-cert-verify: true
   tls: true
-  sni: fan.240104.xyz
+  type: http
+- name: '[zhuhaiuk] TH - zhuhai.uk 03 | 1128ms'
+  type: socks5
+  server: 82.47.153.33
+  port: 42000
+  username: userZIsE
+  password: KsLwF8uu
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1138ms'
+  password: KT5hiU8o
+  port: 42000
+  server: 104.234.70.82
+  type: socks5
+  username: rnt2L4XO
+- name: '[NoMoreWalls] 🇹🇭TH_1|2.2MB/s | 1160ms'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
   skip-cert-verify: true
-- name: '[ermaozi] 🇲🇾 马来西亚 | MYS | 1341ms'
-  server: 47.254.200.156
-  port: 443
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1166ms'
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  type: socks5
+  username: ks878449260d
+- name: '[zhuhaiuk] TH - zhuhai.uk | 1207ms'
+  type: socks5
+  server: 102.129.139.12
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1209ms'
+  password: zdnivBaI
+  port: 62000
+  server: 109.66.136.42
+  type: socks5
+  username: r3ZzP8WW
+- name: '[zhuhaiuk] VN - zhuhai.uk | 1240ms'
+  type: socks5
+  server: 103.184.113.164
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 1296ms'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
   type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
 - type: vless
-  name: '[free18] 🇮🇳_印度 (10) | 1405ms'
+  name: '[free18] 🇮🇳_印度 (10) | 1366ms'
   server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
   uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
@@ -172,43 +229,95 @@ proxies:
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1558... | 1474ms'
+  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 1420ms'
   password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
+  port: 5601
+  server: 51.222.155.113
   type: ss
-- name: '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1550ms'
-  password: KT5hiU8o
-  port: 42000
-  server: 104.234.70.82
-  type: socks5
-  username: rnt2L4XO
-- name: '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1570ms'
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.245
-  type: socks5
-  username: ks878449260d
-- name: '[zhuhaiuk] TH - zhuhai.uk | 1581ms'
-  type: socks5
-  server: 87.84.49.206
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1599ms'
-  password: zdnivBaI
-  port: 62000
-  server: 109.66.136.42
-  type: socks5
-  username: r3ZzP8WW
-- name: '[zhuhaiuk] VN - zhuhai.uk | 1614ms'
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
+- type: vmess
+  name: '[free18] 🇰🇿_哈萨克斯坦 | 1519ms'
+  server: 3h-kazakhstan1.09vpn.com
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 1639ms'
+  port: 2086
+  server: 150.95.109.109
+  tls: false
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - type: vless
-  name: '[free18] 🇸🇨_塞舌尔 (13) | 2005ms'
+  name: '[free18] 🇮🇳_印度 (5) | 1641ms'
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  udp: true
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+- name: '[zhuhaiuk] TH - zhuhai.uk 02 | 1752ms'
+  type: socks5
+  server: 104.234.70.121
+  port: 42000
+  username: rnt2L4XO
+  password: KT5hiU8o
+- type: vless
+  name: '[free18] 🇸🇨_塞舌尔 (7) | 2214ms'
+  server: 196.196.149.18
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  sni: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+- type: vless
+  name: '[free18] 🇸🇨_塞舌尔 (4) | 2473ms'
+  server: 1cdc5at.es4.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 1cdc5at.es4.nodegate.club
+  sni: 1cdc5at.es4.nodegate.club
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
+    short-id: d0507e0658fdb450
+- client-fingerprint: firefox
+  name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_e0876948 | 2722ms'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  x-toolall-mihomo: true
+- type: vless
+  name: '[free18] 🇸🇨_塞舌尔 (13) | 2801ms'
   server: 196.242.10.38
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -224,72 +333,30 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 2152ms'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- type: vless
-  name: '[free18] 🇮🇳_印度 (4) | 2285ms'
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+- type: vmess
+  name: '[free18] 🇮🇳_印度 | 2998ms'
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  cipher: auto
+  alterId: 0
   udp: true
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+  tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /0175469f14317d82
-- name: '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 2329ms'
-  port: 2086
-  server: 150.95.109.109
-  tls: false
+    path: /
+- name: '[roosterkid] 🇦🇪[openproxylist.com] vless-AE (2) | 3166ms'
   type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 2691ms'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 2985ms'
-  password: Y6R9pAtvxxzmGC
-  port: 5601
-  server: 51.222.155.113
-  type: ss
-- type: vless
-  name: '[free18] 🇸🇨_塞舌尔 (7) | 3164ms'
-  server: 196.196.149.18
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 4935e4t.de25.h1clayd.click
-  sni: 4935e4t.de25.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-- type: vless
-  name: '[free18] 🇸🇨_塞舌尔 (9) | 3235ms'
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -297,74 +364,90 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇨🇦_加拿大 | 125ms'
-  - '[Eternity] 🇨🇦CA-137.184.174.93-0240 | 40.443MB | 141ms'
-  - '[ermaozi] 🛜33@oneclickvpnkeys | 374ms'
-  - '[ermaozi] @OutlineReleasedKey #5 | 379ms'
-  - '[ermaozi] @OutlineReleasedKey #6 | 416ms'
-  - '[ermaozi] 🇨🇦 加拿大 | CAN | 429ms'
-  - '[free18] 🇪🇬_埃及 | 527ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1 | 581ms'
-  - '[free18] 🇸🇨_塞舌尔 (22) | 636ms'
-  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 812ms'
-  - '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 816ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 824ms'
-  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 826ms'
-  - '[ermaozi] 🇮🇳[www.v2nodes.com] vless-IN-1... | 829ms'
-  - '[AutoMerge] 🇩🇪 德国 | DEU 7 | 870ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1126ms'
-  - '[ermaozi] 🇲🇾 马来西亚 | MYS | 1341ms'
-  - '[free18] 🇮🇳_印度 (10) | 1405ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1558... | 1474ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1550ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1570ms'
-  - '[zhuhaiuk] TH - zhuhai.uk | 1581ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1599ms'
-  - '[zhuhaiuk] VN - zhuhai.uk | 1614ms'
-  - '[free18] 🇸🇨_塞舌尔 (13) | 2005ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 2152ms'
-  - '[free18] 🇮🇳_印度 (4) | 2285ms'
-  - '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 2329ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 2691ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 2985ms'
-  - '[free18] 🇸🇨_塞舌尔 (7) | 3164ms'
-  - '[free18] 🇸🇨_塞舌尔 (9) | 3235ms'
+  - '[free18] 🇨🇦_加拿大 | 246ms'
+  - '[Eternity] 🇨🇦CA-137.184.174.93-0241 | 0.0MB | 270ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 276ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 339ms'
+  - '[zhuhaiuk] MX - zhuhai.uk | 458ms'
+  - '[NoMoreWalls] 🇲🇽MX_3|2.3MB/s | 482ms'
+  - '[NoMoreWalls] 🇲🇽MX_2|2.8MB/s | 499ms'
+  - '[ermaozi] 🇲🇾 马来西亚 | MYS | 533ms'
+  - '[ermaozi] 🛜33@oneclickvpnkeys | 644ms'
+  - '[ermaozi] @OutlineReleasedKey #5 | 687ms'
+  - '[ermaozi] @OutlineReleasedKey #6 | 707ms'
+  - '[roosterkid] 🇱🇰[openproxylist.com] vless-LK | 739ms'
+  - '[free18] 🇸🇨_塞舌尔 (22) | 741ms'
+  - '[roosterkid] 🇮🇳[openproxylist.com] vless-IN | 865ms'
+  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 991ms'
+  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 992ms'
+  - '[NoMoreWalls] 🇦🇺AU_1|1.3MB/s | 999ms'
+  - '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 1065ms'
+  - '[NoMoreWalls] 🇮🇩ID_1|1.6MB/s | 1069ms'
+  - '[NoMoreWalls] 🇻🇳VN_1|1.9MB/s | 1121ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 03 | 1128ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1138ms'
+  - '[NoMoreWalls] 🇹🇭TH_1|2.2MB/s | 1160ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1166ms'
+  - '[zhuhaiuk] TH - zhuhai.uk | 1207ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1209ms'
+  - '[zhuhaiuk] VN - zhuhai.uk | 1240ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 1296ms'
+  - '[free18] 🇮🇳_印度 (10) | 1366ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 1420ms'
+  - '[free18] 🇰🇿_哈萨克斯坦 | 1519ms'
+  - '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 1639ms'
+  - '[free18] 🇮🇳_印度 (5) | 1641ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 02 | 1752ms'
+  - '[free18] 🇸🇨_塞舌尔 (7) | 2214ms'
+  - '[free18] 🇸🇨_塞舌尔 (4) | 2473ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_e0876948 | 2722ms'
+  - '[free18] 🇸🇨_塞舌尔 (13) | 2801ms'
+  - '[free18] 🇮🇳_印度 | 2998ms'
+  - '[roosterkid] 🇦🇪[openproxylist.com] vless-AE (2) | 3166ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇨🇦_加拿大 | 125ms'
-  - '[Eternity] 🇨🇦CA-137.184.174.93-0240 | 40.443MB | 141ms'
-  - '[ermaozi] 🛜33@oneclickvpnkeys | 374ms'
-  - '[ermaozi] @OutlineReleasedKey #5 | 379ms'
-  - '[ermaozi] @OutlineReleasedKey #6 | 416ms'
-  - '[ermaozi] 🇨🇦 加拿大 | CAN | 429ms'
-  - '[free18] 🇪🇬_埃及 | 527ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1 | 581ms'
-  - '[free18] 🇸🇨_塞舌尔 (22) | 636ms'
-  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 812ms'
-  - '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 816ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 824ms'
-  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 826ms'
-  - '[ermaozi] 🇮🇳[www.v2nodes.com] vless-IN-1... | 829ms'
-  - '[AutoMerge] 🇩🇪 德国 | DEU 7 | 870ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1126ms'
-  - '[ermaozi] 🇲🇾 马来西亚 | MYS | 1341ms'
-  - '[free18] 🇮🇳_印度 (10) | 1405ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1558... | 1474ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1550ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1570ms'
-  - '[zhuhaiuk] TH - zhuhai.uk | 1581ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1599ms'
-  - '[zhuhaiuk] VN - zhuhai.uk | 1614ms'
-  - '[free18] 🇸🇨_塞舌尔 (13) | 2005ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 2152ms'
-  - '[free18] 🇮🇳_印度 (4) | 2285ms'
-  - '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 2329ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 2691ms'
-  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 2985ms'
-  - '[free18] 🇸🇨_塞舌尔 (7) | 3164ms'
-  - '[free18] 🇸🇨_塞舌尔 (9) | 3235ms'
+  - '[free18] 🇨🇦_加拿大 | 246ms'
+  - '[Eternity] 🇨🇦CA-137.184.174.93-0241 | 0.0MB | 270ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1557... | 276ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1559... | 339ms'
+  - '[zhuhaiuk] MX - zhuhai.uk | 458ms'
+  - '[NoMoreWalls] 🇲🇽MX_3|2.3MB/s | 482ms'
+  - '[NoMoreWalls] 🇲🇽MX_2|2.8MB/s | 499ms'
+  - '[ermaozi] 🇲🇾 马来西亚 | MYS | 533ms'
+  - '[ermaozi] 🛜33@oneclickvpnkeys | 644ms'
+  - '[ermaozi] @OutlineReleasedKey #5 | 687ms'
+  - '[ermaozi] @OutlineReleasedKey #6 | 707ms'
+  - '[roosterkid] 🇱🇰[openproxylist.com] vless-LK | 739ms'
+  - '[free18] 🇸🇨_塞舌尔 (22) | 741ms'
+  - '[roosterkid] 🇮🇳[openproxylist.com] vless-IN | 865ms'
+  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1333... | 991ms'
+  - '[ermaozi] 🇿🇦[www.v2nodes.com] ss-ZA-1336... | 992ms'
+  - '[NoMoreWalls] 🇦🇺AU_1|1.3MB/s | 999ms'
+  - '[ermaozi] 🇦🇪[www.v2nodes.com] vless-AE-1... | 1065ms'
+  - '[NoMoreWalls] 🇮🇩ID_1|1.6MB/s | 1069ms'
+  - '[NoMoreWalls] 🇻🇳VN_1|1.9MB/s | 1121ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 03 | 1128ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_5acf8d13 | 1138ms'
+  - '[NoMoreWalls] 🇹🇭TH_1|2.2MB/s | 1160ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_021435aa | 1166ms'
+  - '[zhuhaiuk] TH - zhuhai.uk | 1207ms'
+  - '[freeSub] D🔴🇹🇭hos_dokng.com_18746d5d | 1209ms'
+  - '[zhuhaiuk] VN - zhuhai.uk | 1240ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1538... | 1296ms'
+  - '[free18] 🇮🇳_印度 (10) | 1366ms'
+  - '[ermaozi] 🇨🇦[www.v2nodes.com] ss-CA-1546... | 1420ms'
+  - '[free18] 🇰🇿_哈萨克斯坦 | 1519ms'
+  - '[ermaozi] 🇻🇳[www.v2nodes.com] vless-VN-1... #1 | 1639ms'
+  - '[free18] 🇮🇳_印度 (5) | 1641ms'
+  - '[zhuhaiuk] TH - zhuhai.uk 02 | 1752ms'
+  - '[free18] 🇸🇨_塞舌尔 (7) | 2214ms'
+  - '[free18] 🇸🇨_塞舌尔 (4) | 2473ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_e0876948 | 2722ms'
+  - '[free18] 🇸🇨_塞舌尔 (13) | 2801ms'
+  - '[free18] 🇮🇳_印度 | 2998ms'
+  - '[roosterkid] 🇦🇪[openproxylist.com] vless-AE (2) | 3166ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
