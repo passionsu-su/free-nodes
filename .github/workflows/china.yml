@@ -24,13 +24,45 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: [self-hosted, china]
     timeout-minutes: 45
+    outputs:
+      cn_yaml: ${{ steps.handoff.outputs.cn_yaml }}
+      cn_txt: ${{ steps.handoff.outputs.cn_txt }}
     defaults:
       run:
         shell: powershell
     steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
+      # No `uses:` actions on this self-hosted job. GitHub downloads every
+      # `uses:` action from codeload.github.com during "Set up job", and that
+      # host is unreliable from China (100s HttpClient timeouts), which is
+      # what used to fail these runs ~half the time. We fetch the repo as a
+      # zip through the same GitHub mirrors the mihomo step already uses
+      # successfully from this PC, so nothing touches codeload.
+      - name: Checkout via mirror (no codeload download)
+        run: |
+          $ErrorActionPreference = "Stop"
+          $ProgressPreference = "SilentlyContinue"
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $ref = "main"
+          $repo = "https://github.com/${{ github.repository }}/archive/refs/heads/$ref.zip"
+          $sources = @("https://ghfast.top/$repo", "https://gh-proxy.com/$repo", "https://ghproxy.net/$repo", $repo)
+          $zip = Join-Path $env:RUNNER_TEMP "repo.zip"
+          $got = $false
+          foreach ($src in $sources) {
+            if (Test-Path $zip) { Remove-Item -Force $zip }
+            Write-Host "Fetching repo from $src"
+            & curl.exe -sSfL --connect-timeout 15 --max-time 180 --speed-limit 20000 --speed-time 20 -o $zip $src
+            if ($LASTEXITCODE -eq 0 -and (Test-Path $zip) -and ((Get-Item $zip).Length -gt 10KB)) { $got = $true; break }
+            Write-Warning "Fetch failed from $src (curl exit $LASTEXITCODE)"
+          }
+          if (-not $got) { throw "repo archive download failed from all sources" }
+          $ex = Join-Path $env:RUNNER_TEMP "repo-x"
+          if (Test-Path $ex) { Remove-Item -Recurse -Force $ex }
+          Expand-Archive -Path $zip -DestinationPath $ex -Force
+          $inner = Get-ChildItem -Path $ex -Directory | Select-Object -First 1
+          if (-not $inner) { throw "extracted archive has no top-level folder" }
+          Copy-Item -Recurse -Force (Join-Path $inner.FullName "*") .
+          if (-not (Test-Path "scripts/aggregate.py")) { throw "checkout did not populate scripts/aggregate.py" }
+          Write-Host "Repo checked out to $(Get-Location)"
 
       - name: Locate or provision Python (no installer needed)
         run: |
@@ -162,18 +194,19 @@ jobs:
           python scripts/convert.py
           if ($LASTEXITCODE -ne 0) { throw "convert.py failed" }
 
-      # github.com:443 from this PC is often unreachable for git push (connect
-      # timeouts), while the runner's own channel to GitHub Actions works. So hand
-      # the two feeds over as an artifact and let a GitHub-hosted job commit them.
+      # No upload-artifact action here either (it also downloads from
+      # codeload during setup). github.com:443 from this PC is often
+      # unreachable for git push, so instead of pushing from China we hand
+      # the two feeds to the GitHub-hosted publish job as base64 job outputs,
+      # which travel over the runner's own channel to Actions (reliable).
       - name: Hand China-target feeds to the publish job
-        uses: actions/upload-artifact@v4
-        with:
-          name: cn-feeds
-          path: |
-            clash/cn.yaml
-            v2ray/cn.txt
-          retention-days: 1
-          if-no-files-found: error
+        id: handoff
+        run: |
+          $cnYaml = [Convert]::ToBase64String([IO.File]::ReadAllBytes("clash/cn.yaml"))
+          $cnTxt  = [Convert]::ToBase64String([IO.File]::ReadAllBytes("v2ray/cn.txt"))
+          "cn_yaml=$cnYaml" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding ascii -Append
+          "cn_txt=$cnTxt"   | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding ascii -Append
+          Write-Host "cn.yaml $((Get-Item clash/cn.yaml).Length) bytes, cn.txt $((Get-Item v2ray/cn.txt).Length) bytes handed off"
 
   publish-china:
     needs: collect-china
@@ -183,20 +216,22 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
-      - uses: actions/download-artifact@v4
-        with:
-          name: cn-feeds
-          path: ${{ runner.temp }}/cn-feeds
-      - name: Commit only China-target feeds
+      - name: Decode and commit only China-target feeds
+        env:
+          CN_YAML_B64: ${{ needs.collect-china.outputs.cn_yaml }}
+          CN_TXT_B64: ${{ needs.collect-china.outputs.cn_txt }}
         run: |
           set -e
+          if [ -z "$CN_YAML_B64" ] || [ -z "$CN_TXT_B64" ]; then
+            echo "No feeds handed over; nothing to publish."; exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch --depth=1 origin main
             git reset --hard origin/main
-            cp "$RUNNER_TEMP/cn-feeds/clash/cn.yaml" clash/cn.yaml
-            cp "$RUNNER_TEMP/cn-feeds/v2ray/cn.txt" v2ray/cn.txt
+            printf '%s' "$CN_YAML_B64" | base64 -d > clash/cn.yaml
+            printf '%s' "$CN_TXT_B64"  | base64 -d > v2ray/cn.txt
             git add clash/cn.yaml v2ray/cn.txt
             if git diff --cached --quiet; then echo "No changes; keeping current publication."; exit 0; fi
             git commit -m "chore: refresh China-target feeds from self-hosted runner"
