@@ -56,12 +56,31 @@ GEOIP_BATCH_SLEEP_S=2
 # publishing a 5-6s entry at the bottom of the list.
 MAX_DELAY_MS = 4000
 GSTASTIC_TEST_URL = "https://www.gstatic.com/generate_204"
-# Second-round target hosted in mainland China (Huawei connectivity check).
-# The runner is overseas, so this measures node -> China, not user -> node;
-# it is still a strictly better China proxy than runner -> node -> Google.
-# Override with env CN_TEST_URL; if the target is unreachable the China
-# round is skipped and the run continues with the gstatic results only.
-CN_TEST_URL = os.environ.get("CN_TEST_URL", "https://connectivitycheck.platform.hicloud.com/generate_204")
+# Second-round targets hosted in mainland China. When the runner sits in
+# China (self-hosted), this measures user -> node -> China, i.e. the real
+# round trip a China user sees; when overseas it is node -> China, still a
+# better China proxy than runner -> node -> Google. Several targets are
+# tried so one blocked/slow endpoint does not sink the whole round; a node's
+# China delay is the best (fastest) delay across the targets that answered.
+# Override the list with env CN_TEST_URLS (comma separated); CN_TEST_URL is
+# still honored for one override. If none is reachable the round is skipped
+# and the run continues with the gstatic results only.
+_CN_DEFAULT_TARGETS = ",".join([
+    "https://connectivitycheck.platform.hicloud.com/generate_204",  # Huawei
+    "http://connect.rom.miui.com/generate_204",                      # Xiaomi
+    "http://wifi.vivo.com.cn/generate_204",                          # Vivo
+])
+CN_TEST_URLS = [u.strip() for u in os.environ.get(
+    "CN_TEST_URLS", os.environ.get("CN_TEST_URL", _CN_DEFAULT_TARGETS)
+).split(",") if u.strip()]
+# Drop a node whose best China delay is worse than this; a 3s+ China hop is
+# unusable for a "优选" feed. Override with env CN_MAX_DELAY_MS.
+CN_MAX_DELAY_MS = int(os.environ.get("CN_MAX_DELAY_MS", "3000"))
+# Keep at most this many China-optimized nodes (fastest first), so the feed
+# stays light for routers and clients. Override with env CN_MAX.
+CN_MAX = int(os.environ.get("CN_MAX", "150"))
+# Per-target delay-test timeout for the China round (ms).
+CN_TEST_TIMEOUT_MS = int(os.environ.get("CN_TEST_TIMEOUT_MS", "3000"))
 # Optional GitHub download proxies (comma separated prefixes), used only when a
 # direct GitHub fetch fails, e.g. on the self-hosted runner in China.
 GH_MIRRORS=[m.strip() for m in os.environ.get("GH_MIRRORS","").split(",") if m.strip()]
@@ -182,14 +201,33 @@ def test_nodes(nodes):
             nodes=nodes[:i]+nodes[i+1:]
     raise RuntimeError("too many proxies rejected by mihomo")
 def test_china(nodes):
-    """Second-round delay test against a China-hosted target, for nodes that
-    already passed the gstatic test. Best-effort: any failure skips the
-    China round and the run continues with the gstatic results only."""
+    """Second-round delay test against China-hosted targets, for nodes that
+    already passed the gstatic test. Each target in CN_TEST_URLS is probed;
+    a node's China delay is the best (fastest) delay across the targets that
+    answered, so one blocked endpoint does not drop a usable node. Nodes
+    slower than CN_MAX_DELAY_MS against every target are dropped, and at most
+    CN_MAX fastest nodes are kept. Best-effort: if no target yields results
+    the China round is skipped and the run continues with gstatic only.
+    Returns [(proxy, best_delay_ms)] sorted fastest first."""
     if not nodes: return []
-    try: return _delay_test(nodes, CN_TEST_URL, 6000)
-    except Exception as e:
-        print(f"[china-test] skipped: {e}")
+    best={}  # proxy name -> (proxy, best delay)
+    for url in CN_TEST_URLS:
+        try: res=_delay_test(nodes, url, CN_TEST_TIMEOUT_MS)
+        except Exception as e:
+            print(f"[china-test] target {url} failed: {e}"); continue
+        print(f"[china-test] target {url}: {len(res)} nodes answered")
+        for p,d in res:
+            cur=best.get(p["name"])
+            if cur is None or d<cur[1]: best[p["name"]]=(p,d)
+    if not best:
+        print("[china-test] no China results from any target")
         return []
+    passed=sorted(best.values(), key=lambda x:x[1])
+    kept=[(p,d) for p,d in passed if d<=CN_MAX_DELAY_MS][:CN_MAX]
+    dropped=len(passed)-len(kept)
+    print(f"[china-test] {len(passed)} reachable; kept {len(kept)} "
+          f"(<= {CN_MAX_DELAY_MS}ms, cap {CN_MAX}), dropped {dropped}")
+    return kept
 def filter_tested(passed):
     """passed: [(proxy, delay_ms)] delay-sorted. Drop the unusable slow tail,
     then collapse duplicate endpoints: the same server:port:type often appears
