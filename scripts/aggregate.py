@@ -453,7 +453,7 @@ def uri(p):
         return f"ss://{user}@{host}:{port}#{name}"
     if t=="vmess":
         j={"v":"2","ps":p["name"],"add":host,"port":str(port),"id":p["uuid"],"aid":str(p.get("alterId",0)),"scy":p.get("cipher","auto"),"net":p.get("network","tcp"),"type":"none","host":"","path":"","tls":"tls" if p.get("tls") else ""}
-        ws=p.get("ws-opts",{}); j["path"]=ws.get("path","/"); j["host"]=(ws.get("headers") or {}).get("Host","")
+        ws=p.get("ws-opts") or {}; j["path"]=ws.get("path","/"); j["host"]=(ws.get("headers") or {}).get("Host","")
         if p.get("servername"): j["sni"]=p["servername"]
         return "vmess://"+base64.b64encode(json.dumps(j,ensure_ascii=False).encode()).decode()
     if t=="vless":
@@ -462,7 +462,7 @@ def uri(p):
         if p.get("flow"): params["flow"]=p["flow"]
         if p.get("reality-opts"):
             params["pbk"]=p["reality-opts"].get("public-key",""); params["sid"]=p["reality-opts"].get("short-id","")
-        ws=p.get("ws-opts",{})
+        ws=p.get("ws-opts") or {}
         if p.get("network")=="ws": params.update(path=ws.get("path","/"),host=(ws.get("headers") or {}).get("Host",""))
         return f'vless://{p["uuid"]}@{host}:{port}?'+urllib.parse.urlencode(params)+f'#{name}'
     if t=="trojan":
