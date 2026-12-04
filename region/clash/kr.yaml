@@ -5,7 +5,7 @@ log-level: info
 ipv6: false
 proxies:
 - type: vmess
-  name: '[free18] 🇰🇷_韩国 (3) | 563ms'
+  name: '[free18] 🇰🇷_韩国 (3) | 648ms'
   server: 140.238.2.250
   port: 443
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
@@ -14,18 +14,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: '[ermaozi] 🇰🇷KR_1|4.3MB/s | 738ms'
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1200ms'
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1682ms'
+- name: '[ermaozi] 🏳[www.v2nodes.com] vless- #4 | 900ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -34,6 +23,12 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1188ms'
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -41,18 +36,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇰🇷_韩国 (3) | 563ms'
-  - '[ermaozi] 🇰🇷KR_1|4.3MB/s | 738ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1200ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1682ms'
+  - '[free18] 🇰🇷_韩国 (3) | 648ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #4 | 900ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1188ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇰🇷_韩国 (3) | 563ms'
-  - '[ermaozi] 🇰🇷KR_1|4.3MB/s | 738ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1200ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1682ms'
+  - '[free18] 🇰🇷_韩国 (3) | 648ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #4 | 900ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1188ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
