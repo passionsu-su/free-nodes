@@ -250,8 +250,24 @@ def mihomo_binary():
         p=ROOT/name
         if p.exists(): return p
     raise RuntimeError("mihomo binary missing")
+# Test-instance ports (override when a local Clash already uses them).
+TEST_CTRL_PORT=int(os.environ.get("MIHOMO_CTRL_PORT","9090"))
+TEST_MIXED_PORT=int(os.environ.get("MIHOMO_MIXED_PORT","17890"))
+# On a China PC that also runs a VPN/TUN, bind the test mihomo to the
+# physical NIC and resolve node domains with domestic DNS, so results show
+# what a plain China connection can reach instead of going through the VPN.
+# MIHOMO_IFACE: physical adapter name (set by optimize-runner.ps1).
+# MIHOMO_DNS: comma separated DNS servers used when MIHOMO_IFACE is set.
+def _bypass_cfg():
+    iface=os.environ.get("MIHOMO_IFACE","").strip()
+    if not iface: return {}
+    dns=[d.strip() for d in os.environ.get("MIHOMO_DNS","223.5.5.5,119.29.29.29").split(",") if d.strip()]
+    return {"interface-name":iface,"ipv6":False,
+            "dns":{"enable":True,"ipv6":False,"enhanced-mode":"redir-host",
+                   "default-nameserver":dns,"nameserver":dns,"proxy-server-nameserver":dns}}
 def _delay_test(nodes, url, timeout_ms):
-    cfg={"mixed-port":17890,"allow-lan":False,"mode":"rule","log-level":"info","external-controller":"127.0.0.1:9090","secret":"","proxies":nodes,"proxy-groups":[{"name":"TEST","type":"select","proxies":[p["name"] for p in nodes]}],"rules":["MATCH,TEST"]}
+    cfg={"mixed-port":TEST_MIXED_PORT,"allow-lan":False,"mode":"rule","log-level":"info","external-controller":f"127.0.0.1:{TEST_CTRL_PORT}","secret":"","proxies":nodes,"proxy-groups":[{"name":"TEST","type":"select","proxies":[p["name"] for p in nodes]}],"rules":["MATCH,TEST"]}
+    cfg.update(_bypass_cfg())
     (ROOT/"mihomo-test.yaml").write_text(yaml.safe_dump(cfg,allow_unicode=True,sort_keys=False),encoding="utf-8")
     binary=mihomo_binary()
     log_path=ROOT/"mihomo-test.log"
@@ -259,7 +275,7 @@ def _delay_test(nodes, url, timeout_ms):
     proc=subprocess.Popen([str(binary),"-d",str(ROOT/"mihomo-data"),"-f",str(ROOT/"mihomo-test.yaml")],stdout=log_file,stderr=subprocess.STDOUT)
     try:
         for _ in range(30):
-            try: request_json("http://127.0.0.1:9090/version"); break
+            try: request_json(f"http://127.0.0.1:{TEST_CTRL_PORT}/version"); break
             except Exception:
                 if proc.poll() is not None:
                     log_file.flush()
@@ -267,7 +283,7 @@ def _delay_test(nodes, url, timeout_ms):
                 time.sleep(1)
         else: raise RuntimeError("mihomo external controller did not start: "+log_path.read_text(encoding="utf-8",errors="replace")[-5000:])
         def one(p):
-            u="http://127.0.0.1:9090/proxies/"+urllib.parse.quote(p["name"],safe="")+"/delay?url="+urllib.parse.quote(url,safe="")+"&timeout="+str(timeout_ms)
+            u=f"http://127.0.0.1:{TEST_CTRL_PORT}/proxies/"+urllib.parse.quote(p["name"],safe="")+"/delay?url="+urllib.parse.quote(url,safe="")+"&timeout="+str(timeout_ms)
             try:
                 d=request_json(u).get("delay",0)
                 return (p,int(d)) if 0<int(d)<=timeout_ms else None
@@ -612,10 +628,10 @@ def main():
         cn_links=[x for x in (uri(p) for p in cn_nodes) if x]
         write_yaml(ROOT/"clash/cn.yaml",build_yaml(cn_nodes))
         (ROOT/"v2ray/cn.txt").write_text(base64.b64encode("\n".join(cn_links).encode()).decode(),encoding="utf-8")
-        cn_stats={"alive":len(cn_nodes),"v2ray":len(cn_links),"median_ms":sorted(d for _,d in cn_passed)[len(cn_passed)//2],"test":CN_TEST_URL}
+        cn_stats={"alive":len(cn_nodes),"v2ray":len(cn_links),"median_ms":sorted(d for _,d in cn_passed)[len(cn_passed)//2],"test":",".join(CN_TEST_URLS)}
         print(f"[china-test] {len(cn_nodes)} nodes reached the China target (median {cn_stats['median_ms']}ms)")
     else:
-        cn_stats={"alive":0,"v2ray":0,"median_ms":None,"test":CN_TEST_URL,"stale":True}
+        cn_stats={"alive":0,"v2ray":0,"median_ms":None,"test":",".join(CN_TEST_URLS),"stale":True}
         print("[china-test] no China results; keeping previous cn feed if present")
     fast_stats={"alive":0,"stale":True}
     if os.environ.get("SKIP_SPEED_TEST")!="1":
