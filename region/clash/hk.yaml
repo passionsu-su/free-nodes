@@ -4,7 +4,19 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 591ms'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (3) | 850ms'
+  type: vmess
+  server: 47.244.120.197
+  port: 44867
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: '[ermaozi] 🇭🇰 香港 | HKG 5 | 860ms'
   server: 8.217.1.203
   port: 8443
   type: vless
@@ -18,86 +30,55 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '[ermaozi] 🇭🇰 香港 | HKG #15 | 609ms'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '[ermaozi] 🇭🇰 香港 | HKG #17 | 654ms'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 711ms'
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1255ms'
   type: http
   server: 119.28.24.235
   port: 3128
   tls: true
   skip-cert-verify: true
-- auth: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  name: '[ermaozi] 🇭🇰 香港 | HKG #5 | 712ms'
-  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇭🇰 香港 | HKG #4 | 1270ms'
+  network: ws
   port: 443
-  server: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  sni: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- name: '[ermaozi] @ConfigV2RayNG 🇭🇰 | 1672ms'
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
+  skip-cert-verify: false
+  sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '[ermaozi] @VPsave #1 | 787ms'
-  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
-  port: 443
-  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
-  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  name: '[ermaozi] @VPsave #2 | 850ms'
-  password: ePPsH1bMFD
-  port: 50541
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1723ms'
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 2921ms'
   server: 23.141.172.229
-  skip-cert-verify: true
+  port: 50541
+  type: hysteria2
+  password: ePPsH1bMFD
+  auth: ePPsH1bMFD
   sni: is1-ssl.mzstatic.com
-  tls: false
-  type: hysteria2
-- auth: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  name: '[ermaozi] 🇭🇰 香港 | HKG #38 | 927ms'
-  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  port: 443
-  server: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
   skip-cert-verify: true
-  sni: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  name: '[ermaozi] 🇭🇰 香港 | HKG #24 | 1072ms'
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  name: '[ermaozi] 🇭🇰 香港 | HKG #36 | 1132ms'
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  port: 443
-  server: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 1219ms'
+  alpn:
+  - h3
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 3001ms'
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -108,72 +89,11 @@ proxies:
   ws-opts:
     path: /
     headers: {}
-- auth: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  name: '[ermaozi] 🇭🇰 香港 | HKG #7 | 1242ms'
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+- name: '[ermaozi] @VPsave #1 | 3186ms'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
-  server: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  name: '[ermaozi] 🇭🇰 香港 | HKG #3 | 1331ms'
-  password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  port: 443
-  server: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  name: '[ermaozi] 🇭🇰 香港 | HKG #34 | 1378ms'
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  port: 443
-  server: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- type: vmess
-  name: '[free18] 电报群：t.me/vvkj11 | 1519ms'
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  sni: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-- auth: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  name: '[ermaozi] 🇭🇰 香港 | HKG #35 | 1880ms'
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  port: 443
-  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[zhuhaiuk] HK - zhuhai.uk | 2256ms'
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-- auth: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  name: '[ermaozi] 🇭🇰 香港 | HKG #30 | 2779ms'
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  port: 443
-  server: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
+  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
   tls: false
   type: hysteria2
 proxy-groups:
@@ -183,46 +103,28 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰 香港 | HKG | 591ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #15 | 609ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #17 | 654ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 711ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #5 | 712ms'
-  - '[ermaozi] @VPsave #1 | 787ms'
-  - '[ermaozi] @VPsave #2 | 850ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #38 | 927ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #24 | 1072ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #36 | 1132ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 1219ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #7 | 1242ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1331ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #34 | 1378ms'
-  - '[free18] 电报群：t.me/vvkj11 | 1519ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #35 | 1880ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2256ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #30 | 2779ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (3) | 850ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 5 | 860ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1255ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #4 | 1270ms'
+  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 1672ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1723ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 2921ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 3001ms'
+  - '[ermaozi] @VPsave #1 | 3186ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰 香港 | HKG | 591ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #15 | 609ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #17 | 654ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 711ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #5 | 712ms'
-  - '[ermaozi] @VPsave #1 | 787ms'
-  - '[ermaozi] @VPsave #2 | 850ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #38 | 927ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #24 | 1072ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #36 | 1132ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 1219ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #7 | 1242ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1331ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #34 | 1378ms'
-  - '[free18] 电报群：t.me/vvkj11 | 1519ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #35 | 1880ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2256ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #30 | 2779ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (3) | 850ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 5 | 860ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1255ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #4 | 1270ms'
+  - '[ermaozi] @ConfigV2RayNG 🇭🇰 | 1672ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1723ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 2921ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK (2) | 3001ms'
+  - '[ermaozi] @VPsave #1 | 3186ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

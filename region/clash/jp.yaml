@@ -4,28 +4,19 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- type: ss
-  name: '[free18] 🇯🇵_日本 (5) | 304ms'
-  server: a.xstupid.com
-  port: 443
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  cipher: aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 312ms'
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 468ms'
   server: 168.138.205.100
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 338ms'
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 483ms'
   server: jpa.123069.xyz
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- name: '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 404ms'
+- name: '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 621ms'
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -37,7 +28,7 @@ proxies:
     path: /vless
     headers: {}
 - type: vmess
-  name: '[free18] 🇯🇵_日本 (2) | 433ms'
+  name: '[free18] 🇯🇵_日本 (2) | 649ms'
   server: 168.138.43.75
   port: 80
   uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
@@ -54,59 +45,59 @@ proxies:
     headers:
       Host: 168.138.43.75
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 453ms'
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 810ms'
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
   type: ss
-- name: '[NoMoreWalls] 🇯🇵JP_1|3.6MB/s | 693ms'
+- type: ss
+  name: '[free18] 🇯🇵_日本 (5) | 811ms'
+  server: a.xstupid.com
+  port: 443
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  cipher: aes-128-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: '[free18] 🇯🇵_日本 (10) | 816ms'
+  server: 45.196.233.233
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  servername: senflarelink-node-wj1gsa.pages.dev
+  sni: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+- type: ss
+  name: '[free18] 🇯🇵_日本 (9) | 905ms'
+  server: 84.247.155.196
+  port: 443
+  password: 3eOFeNssde7PYYMv
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: '[ermaozi] 🇯🇵JP_1|3.6MB/s | 1033ms'
   password: J5rM2xL9
   port: 42000
   server: 103.248.150.238
   skip-cert-verify: true
   type: socks5
   username: tB4vN7qP
-- name: '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.034MB | 705ms'
-  server: 84.247.155.196
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 803ms'
+- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 1051ms'
   type: socks5
   server: 103.248.150.50
   port: 42000
   username: paZFN3JA
   password: EGJDy5Kg
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1538ms'
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
-- name: '[NoMoreWalls] 🇯🇵JP_2|2.0MB/s | 2225ms'
-  port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 (2) | 2739ms'
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 3250ms'
+- name: '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 1961ms'
   type: vless
   server: 193.111.30.37
   port: 443
@@ -120,6 +111,16 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: '[ermaozi] 🇯🇵JP_2|2.0MB/s | 2654ms'
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[zhuhaiuk] JP - zhuhai.uk | 2848ms'
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -127,36 +128,36 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇯🇵_日本 (5) | 304ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 312ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 338ms'
-  - '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 404ms'
-  - '[free18] 🇯🇵_日本 (2) | 433ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 453ms'
-  - '[NoMoreWalls] 🇯🇵JP_1|3.6MB/s | 693ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.034MB | 705ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 803ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1538ms'
-  - '[NoMoreWalls] 🇯🇵JP_2|2.0MB/s | 2225ms'
-  - '[free18] 🇸🇬_新加坡 (2) | 2739ms'
-  - '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 3250ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 468ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 483ms'
+  - '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 621ms'
+  - '[free18] 🇯🇵_日本 (2) | 649ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 810ms'
+  - '[free18] 🇯🇵_日本 (5) | 811ms'
+  - '[free18] 🇯🇵_日本 (10) | 816ms'
+  - '[free18] 🇯🇵_日本 (9) | 905ms'
+  - '[ermaozi] 🇯🇵JP_1|3.6MB/s | 1033ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1051ms'
+  - '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 1961ms'
+  - '[ermaozi] 🇯🇵JP_2|2.0MB/s | 2654ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 2848ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇯🇵_日本 (5) | 304ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 312ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 338ms'
-  - '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 404ms'
-  - '[free18] 🇯🇵_日本 (2) | 433ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 453ms'
-  - '[NoMoreWalls] 🇯🇵JP_1|3.6MB/s | 693ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.034MB | 705ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 803ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1538ms'
-  - '[NoMoreWalls] 🇯🇵JP_2|2.0MB/s | 2225ms'
-  - '[free18] 🇸🇬_新加坡 (2) | 2739ms'
-  - '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 3250ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 0.447MB | 468ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 0.31MB | 483ms'
+  - '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 621ms'
+  - '[free18] 🇯🇵_日本 (2) | 649ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 810ms'
+  - '[free18] 🇯🇵_日本 (5) | 811ms'
+  - '[free18] 🇯🇵_日本 (10) | 816ms'
+  - '[free18] 🇯🇵_日本 (9) | 905ms'
+  - '[ermaozi] 🇯🇵JP_1|3.6MB/s | 1033ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 1051ms'
+  - '[roosterkid] 🇯🇵[openproxylist.com] vless-JP | 1961ms'
+  - '[ermaozi] 🇯🇵JP_2|2.0MB/s | 2654ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 2848ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
