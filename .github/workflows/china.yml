@@ -239,3 +239,42 @@ jobs:
             sleep $((attempt * 5))
           done
           echo "Push failed after three attempts"; exit 1
+
+  notify-failure:
+    # WeChat alert via WxPusher (same SPT secret as hosts-push.yml) when the
+    # China run fails, is cancelled/timed out, or never publishes.
+    needs: [collect-china, publish-china]
+    if: ${{ always() && (needs.collect-china.result != 'success' || needs.publish-china.result != 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Push failure alert via WxPusher (SPT)
+        env:
+          WXPUSHER_SPT: ${{ secrets.WXPUSHER_SPT }}
+          COLLECT: ${{ needs.collect-china.result }}
+          PUBLISH: ${{ needs.publish-china.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, sys, urllib.request
+          from datetime import datetime, timezone, timedelta
+          spt = os.environ.get("WXPUSHER_SPT", "").strip()
+          if not spt:
+              print("::error::Repo secret WXPUSHER_SPT is not set."); sys.exit(1)
+          now = datetime.now(timezone(timedelta(hours=8))).strftime("%m-%d %H:%M")
+          c, p, url = os.environ["COLLECT"], os.environ["PUBLISH"], os.environ["RUN_URL"]
+          content = (f"<h3>cn.yaml 更新失败 {now}</h3>"
+                     f"<p>云电脑测试: {c}<br>提交发布: {p}</p>"
+                     f"<p>cn.yaml 仍是上一次成功的版本。</p>")
+          payload = {"content": content, "summary": f"cn.yaml 更新失败 {now}",
+                     "contentType": 2, "spt": spt, "url": url}
+          req = urllib.request.Request(
+              "https://wxpusher.zjiecode.com/api/send/message/simple-push",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"})
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              result = json.loads(resp.read().decode("utf-8"))
+          print(result)
+          if result.get("code") != 1000:
+              print(f"::error::WxPusher push failed: {result}"); sys.exit(1)
+          PYEOF
