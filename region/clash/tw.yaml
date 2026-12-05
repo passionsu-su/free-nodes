@@ -5,18 +5,29 @@ log-level: info
 ipv6: false
 proxies:
 - type: vless
-  name: '[free18] 🇹🇼_台湾 (10) | 665ms'
-  server: 212.115.55.88
-  port: 8443
-  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  name: '[free18] 🇹🇼_台湾 (13) | 846ms'
+  server: sky1.tw.fastline0927.com
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: lesnoy-cherdak.duckdns.org
-  sni: lesnoy-cherdak.duckdns.org
+  servername: www.apple.com
+  sni: www.apple.com
   skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vless-grpc-reality
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+- type: hysteria2
+  name: '[free18] 🇹🇼_台湾 (14) | 888ms'
+  server: sky1.tw.fastline0927.com
+  port: 443
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  udp: true
+  servername: sky1.tw.fastline0927.com
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: false
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,12 +35,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇹🇼_台湾 (10) | 665ms'
+  - '[free18] 🇹🇼_台湾 (13) | 846ms'
+  - '[free18] 🇹🇼_台湾 (14) | 888ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇹🇼_台湾 (10) | 665ms'
+  - '[free18] 🇹🇼_台湾 (13) | 846ms'
+  - '[free18] 🇹🇼_台湾 (14) | 888ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

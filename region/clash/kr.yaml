@@ -4,26 +4,32 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 664ms'
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
-  type: ss
-- type: vmess
-  name: '[free18] 🇰🇷_韩国 (2) | 792ms'
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  cipher: auto
-  alterId: 0
+- type: vless
+  name: '[free18] 🇰🇷_韩国 (2) | 847ms'
+  server: kd1.kr.fastline0927.com
+  port: 443
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  flow: xtls-rprx-vision
   udp: true
-  tls: false
+  tls: true
+  servername: erp.earsheen.com
+  sni: erp.earsheen.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 887ms'
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: '[NoMoreWalls] 韩国2|@ripaojiedian | 868ms'
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 875ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -32,28 +38,19 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 1099ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk | 1055ms'
   type: http
   server: 152.69.230.221
   port: 443
   tls: true
   sni: 152.69.230.221
   skip-cert-verify: true
-- type: vmess
-  name: '[free18] 🇰🇷_韩国 (3) | 2325ms'
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: '[zhuhaiuk] KR - zhuhai.uk | 3107ms'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: Og%3D%3D
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1577ms'
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -61,22 +58,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 664ms'
-  - '[free18] 🇰🇷_韩国 (2) | 792ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 887ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1099ms'
-  - '[free18] 🇰🇷_韩国 (3) | 2325ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 3107ms'
+  - '[free18] 🇰🇷_韩国 (2) | 847ms'
+  - '[NoMoreWalls] 韩国2|@ripaojiedian | 868ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 875ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1055ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1577ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 664ms'
-  - '[free18] 🇰🇷_韩国 (2) | 792ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 887ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1099ms'
-  - '[free18] 🇰🇷_韩国 (3) | 2325ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 3107ms'
+  - '[free18] 🇰🇷_韩国 (2) | 847ms'
+  - '[NoMoreWalls] 韩国2|@ripaojiedian | 868ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 875ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1055ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1577ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
