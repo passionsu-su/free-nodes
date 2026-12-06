@@ -4,30 +4,32 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- type: hysteria2
-  name: '[free18] 🇹🇼_台湾 (14) | 532ms'
-  server: sky1.tw.fastline0927.com
+- name: '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
+  type: trojan
+  server: zhilegelian444.bpca2026.top
   port: 443
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  udp: true
-  servername: sky1.tw.fastline0927.com
-  sni: sky1.tw.fastline0927.com
-  skip-cert-verify: false
-- type: vless
-  name: '[free18] 🇹🇼_台湾 (13) | 1095ms'
-  server: sky1.tw.fastline0927.com
-  port: 443
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  udp: true
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
   tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zhilegelian444.bpca2026.top
+- name: '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 85.237.207.141
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -35,14 +37,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇹🇼_台湾 (14) | 532ms'
-  - '[free18] 🇹🇼_台湾 (13) | 1095ms'
+  - '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
+  - '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇹🇼_台湾 (14) | 532ms'
-  - '[free18] 🇹🇼_台湾 (13) | 1095ms'
+  - '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
+  - '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

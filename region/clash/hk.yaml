@@ -4,14 +4,105 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] HK - zhuhai.uk | 908ms'
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  sni: 119.28.24.235
+- type: ss
+  name: '[free18] 🇭🇰_香港 (7) | 661ms'
+  server: 91.149.236.53
+  port: 443
+  password: OCgJS1e4uikcNpqiu0hcf1
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: '[NoMoreWalls] 🇭🇰238268 | ⚡️Telegram = t.me/S... | 907ms'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
   skip-cert-verify: true
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0337 | 0.012MB | 1470ms'
+  sni: vpn-hk-004.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: '[NoMoreWalls] 🇭🇰[www.v2nodes.com] trojan-HK-... | 1113ms'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '[ermaozi] 🇭🇰HK_4|1.7MB/s | 1387ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
+- name: '[ermaozi] 🇭🇰 香港 | HKG 4 | 1475ms'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2096
+  server: 23.147.232.7
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- type: vless
+  name: '[free18] 🇭🇰_香港 (4) | 1723ms'
+  server: 103.219.194.151
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: eeeccc.ttttlefjljl.xyz
+  sni: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇭🇰 香港 | HKG #1 | 3075ms'
+  network: ws
+  port: 36703
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- name: '[ermaozi] 🇭🇰HK_3|3.0MB/s | 3091ms'
+  password: admin
+  port: 8899
+  server: 47.242.19.215
+  skip-cert-verify: true
+  type: socks5
+  username: admin
+- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 3641ms'
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0303 | 0.013MB | 3881ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -23,39 +114,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: '[zhuhaiuk] HK - zhuhai.uk 03 | 1482ms'
-  type: socks5
-  server: 47.243.225.10
-  port: 8888
-  username: '123'
-  password: '123'
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇭🇰 香港 | HKG #1 | 1604ms'
-  network: ws
-  port: 36703
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
-- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1727ms'
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -63,20 +121,30 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] HK - zhuhai.uk | 908ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0337 | 0.012MB | 1470ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 03 | 1482ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 1604ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1727ms'
+  - '[free18] 🇭🇰_香港 (7) | 661ms'
+  - '[NoMoreWalls] 🇭🇰238268 | ⚡️Telegram = t.me/S... | 907ms'
+  - '[NoMoreWalls] 🇭🇰[www.v2nodes.com] trojan-HK-... | 1113ms'
+  - '[ermaozi] 🇭🇰HK_4|1.7MB/s | 1387ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 4 | 1475ms'
+  - '[free18] 🇭🇰_香港 (4) | 1723ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 3075ms'
+  - '[ermaozi] 🇭🇰HK_3|3.0MB/s | 3091ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 3641ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0303 | 0.013MB | 3881ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] HK - zhuhai.uk | 908ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0337 | 0.012MB | 1470ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 03 | 1482ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 1604ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1727ms'
+  - '[free18] 🇭🇰_香港 (7) | 661ms'
+  - '[NoMoreWalls] 🇭🇰238268 | ⚡️Telegram = t.me/S... | 907ms'
+  - '[NoMoreWalls] 🇭🇰[www.v2nodes.com] trojan-HK-... | 1113ms'
+  - '[ermaozi] 🇭🇰HK_4|1.7MB/s | 1387ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 4 | 1475ms'
+  - '[free18] 🇭🇰_香港 (4) | 1723ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 3075ms'
+  - '[ermaozi] 🇭🇰HK_3|3.0MB/s | 3091ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 3641ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0303 | 0.013MB | 3881ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

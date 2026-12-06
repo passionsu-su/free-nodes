@@ -4,37 +4,219 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 1.853MB | 307ms'
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0275 | 3.186MB | 485ms'
   server: 168.138.205.100
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 3.694MB | 341ms'
+- type: ss
+  name: '[free18] 🇯🇵_日本 (19) | 502ms'
+  server: 103.115.18.88
+  port: 443
+  password: 0B3jjobcauNj7T9MQvjvls
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 567ms'
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
+- type: vless
+  name: '[free18] 🇯🇵_日本 (17) | 640ms'
+  server: 38.207.136.179
+  port: 443
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+- type: vless
+  name: '[free18] 🇯🇵_日本 (18) | 644ms'
+  server: 23.175.24.78
+  port: 443
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+- type: vless
+  name: '[free18] 🇯🇵_日本 (16) | 649ms'
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+- name: '[zhuhaiuk] JP - zhuhai.uk | 689ms'
+  type: hysteria2
+  server: 38.47.105.5
+  port: 8443
+  password: vps_hy2_password_2026
+  sni: bing.com
+  skip-cert-verify: true
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0270 | 3.511MB | 905ms'
   server: jpa.123069.xyz
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 606ms'
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  type: ss
-- name: '[zhuhaiuk] JP - zhuhai.uk | 694ms'
+- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 943ms'
   type: http
   server: fan.571589.xyz
   port: 443
   username: bnVsbDpudWxs
   tls: true
   skip-cert-verify: true
-- name: '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.479MB | 1299ms'
+- name: '[Eternity] 🇯🇵JP-84.247.155.196-0289 | 0.343MB | 990ms'
   server: 84.247.155.196
   port: 443
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
+- name: '[ermaozi] 🇯🇵JP_1|3.2MB/s | 1021ms'
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- type: vless
+  name: '[free18] 🇯🇵_日本 | 1098ms'
+  server: 167.148.6.161
+  port: 2083
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: eeeccc.tkgogocsgo.top
+  sni: eeeccc.tkgogocsgo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.tkgogocsgo.top
+- type: trojan
+  name: '[free18] 🇯🇵_日本 (5) | 1214ms'
+  server: 172.234.89.153
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: 44-ml-2.ccc4vortex.top
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+- type: vless
+  name: '[free18] 🇯🇵_日本 (6) | 1230ms'
+  server: 138.2.44.32
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: eeeccc.tkgogocsgo.top
+  sni: eeeccc.tkgogocsgo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.tkgogocsgo.top
+- name: '[ermaozi] 🇺🇸 美国 | USA 11 | 1373ms'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.78.169.69
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '[ermaozi] 🇺🇸 美国 | USA 10 | 1674ms'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 45.192.200.133
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #3 | 1723ms'
+  password: '123456'
+  port: 5555
+  server: 47.245.40.193
+  type: ss
+- type: vless
+  name: '[free18] 🇯🇵_日本 (2) | 1930ms'
+  server: 13.115.139.162
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: eeeccc.ttttlefjljl.xyz
+  sni: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+- type: vless
+  name: '[free18] 🇯🇵_日本 (7) | 2219ms'
+  server: 160.251.142.20
+  port: 443
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  tls: true
+  servername: eeeccc.ttttlefjljl.xyz
+  sni: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+- name: '[NoMoreWalls] 🇯🇵238246 | ⚡️Telegram = t.me/S... | 3542ms'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -42,20 +224,50 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 1.853MB | 307ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 3.694MB | 341ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 606ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 694ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.479MB | 1299ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0275 | 3.186MB | 485ms'
+  - '[free18] 🇯🇵_日本 (19) | 502ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 567ms'
+  - '[free18] 🇯🇵_日本 (17) | 640ms'
+  - '[free18] 🇯🇵_日本 (18) | 644ms'
+  - '[free18] 🇯🇵_日本 (16) | 649ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 689ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0270 | 3.511MB | 905ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 943ms'
+  - '[Eternity] 🇯🇵JP-84.247.155.196-0289 | 0.343MB | 990ms'
+  - '[ermaozi] 🇯🇵JP_1|3.2MB/s | 1021ms'
+  - '[free18] 🇯🇵_日本 | 1098ms'
+  - '[free18] 🇯🇵_日本 (5) | 1214ms'
+  - '[free18] 🇯🇵_日本 (6) | 1230ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 11 | 1373ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 10 | 1674ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #3 | 1723ms'
+  - '[free18] 🇯🇵_日本 (2) | 1930ms'
+  - '[free18] 🇯🇵_日本 (7) | 2219ms'
+  - '[NoMoreWalls] 🇯🇵238246 | ⚡️Telegram = t.me/S... | 3542ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0289 | 1.853MB | 307ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0302 | 3.694MB | 341ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 606ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 694ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0312 | 0.479MB | 1299ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0275 | 3.186MB | 485ms'
+  - '[free18] 🇯🇵_日本 (19) | 502ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 567ms'
+  - '[free18] 🇯🇵_日本 (17) | 640ms'
+  - '[free18] 🇯🇵_日本 (18) | 644ms'
+  - '[free18] 🇯🇵_日本 (16) | 649ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 689ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0270 | 3.511MB | 905ms'
+  - '[zhuhaiuk] JP - zhuhai.uk 02 | 943ms'
+  - '[Eternity] 🇯🇵JP-84.247.155.196-0289 | 0.343MB | 990ms'
+  - '[ermaozi] 🇯🇵JP_1|3.2MB/s | 1021ms'
+  - '[free18] 🇯🇵_日本 | 1098ms'
+  - '[free18] 🇯🇵_日本 (5) | 1214ms'
+  - '[free18] 🇯🇵_日本 (6) | 1230ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 11 | 1373ms'
+  - '[ermaozi] 🇺🇸 美国 | USA 10 | 1674ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #3 | 1723ms'
+  - '[free18] 🇯🇵_日本 (2) | 1930ms'
+  - '[free18] 🇯🇵_日本 (7) | 2219ms'
+  - '[NoMoreWalls] 🇯🇵238246 | ⚡️Telegram = t.me/S... | 3542ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
