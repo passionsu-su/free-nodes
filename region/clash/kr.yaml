@@ -4,13 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1119ms'
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 1291ms'
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -20,78 +14,18 @@ proxies:
   ws-opts:
     path: /
     headers: {}
-- type: vless
-  name: '[free18] 🇰🇷_韩国 (2) | 1465ms'
-  server: 54.116.249.102
+- name: '[zhuhaiuk] KR - zhuhai.uk | 960ms'
+  type: http
+  server: 152.69.230.221
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
   tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  sni: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-- type: trojan
-  name: '[free18] 🇰🇷_韩国 (5) | 1493ms'
-  server: 141.164.44.60
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: 44-ml-2.ccc4vortex.top
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-- type: vless
-  name: '[free18] 🇰🇷_韩国 (6) | 2075ms'
-  server: 152.67.210.234
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  sni: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-- type: trojan
-  name: '[free18] 🇰🇷_韩国 (3) | 2496ms'
-  server: 168.107.40.4
-  port: 8443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vmess-KR | 3952ms'
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -99,24 +33,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] KR - zhuhai.uk | 1119ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 1291ms'
-  - '[free18] 🇰🇷_韩国 (2) | 1465ms'
-  - '[free18] 🇰🇷_韩国 (5) | 1493ms'
-  - '[free18] 🇰🇷_韩国 (6) | 2075ms'
-  - '[free18] 🇰🇷_韩国 (3) | 2496ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vmess-KR | 3952ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 960ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] KR - zhuhai.uk | 1119ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 1291ms'
-  - '[free18] 🇰🇷_韩国 (2) | 1465ms'
-  - '[free18] 🇰🇷_韩国 (5) | 1493ms'
-  - '[free18] 🇰🇷_韩国 (6) | 2075ms'
-  - '[free18] 🇰🇷_韩国 (3) | 2496ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vmess-KR | 3952ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 960ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

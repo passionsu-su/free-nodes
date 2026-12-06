@@ -3,48 +3,16 @@ allow-lan: true
 mode: rule
 log-level: info
 ipv6: false
-proxies:
-- name: '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zhilegelian444.bpca2026.top
-- name: '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
+proxies: []
 proxy-groups:
 - name: AUTO
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 100
+  type: select
   proxies:
-  - '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
-  - '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
+  - DIRECT
 - name: PROXY
   type: select
   proxies:
-  - AUTO
-  - '[Pawdroid] 台湾省彰化县+中华电信 | 984ms'
-  - '[ermaozi] 🇲🇾 马来西亚 | MYS 4 | 1328ms'
+  - DIRECT
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

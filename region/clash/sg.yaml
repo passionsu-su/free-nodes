@@ -4,52 +4,38 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- client-fingerprint: chrome
-  name: '[NoMoreWalls] 🇸🇬 新加坡 | SGP #2 | 150ms'
-  network: ws
-  port: 2087
-  server: www.vmware.com
-  servername: v7-e4v.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    headers:
-      Host: v7-e4v.pages.dev
-    path: /
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 665ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 552ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #6 | 665ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 669ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 552ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
-- name: '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.0MB | 670ms'
+- name: '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.031MB | 552ms'
   server: 68.183.227.4
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 26.122MB | 900ms'
+- name: '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 18.212MB | 558ms'
   server: 149.88.106.73
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 562ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
 - type: vless
-  name: '[free18] 🇸🇬_新加坡 (7) | 903ms'
+  name: '[free18] 🇸🇬_新加坡 (7) | 771ms'
   server: 163.128.98.104
   port: 443
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
@@ -63,204 +49,18 @@ proxies:
   reality-opts:
     public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
     short-id: 147ee475565ba91c
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 (8) | 937ms'
-  server: 66.90.116.78
-  port: 443
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP 2 | 1329ms'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.151.133
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: '[zhuhaiuk] SG - zhuhai.uk | 1329ms'
+- name: '[zhuhaiuk] SG - zhuhai.uk | 1102ms'
   type: socks5
   server: 66.80.2.252
   port: 62000
   username: usereb7d
   password: c0a34a
-- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 1369ms'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.245.181.78
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬 新加坡 | SGP #3 | 1390ms'
-  network: xhttp
-  port: 443
-  server: cdn-genshin-v4-sg.damaoooo.com
-  servername: cdn-genshin-v4-sg.damaoooo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
-  xhttp-opts:
-    host: cdn-genshin-v4-sg.damaoooo.com
-    mode: auto
-    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1406ms'
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 2747ms'
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 1455ms'
-  network: ws
-  port: 443
-  server: cdn.plumstatic.com
-  servername: cdn.plumstatic.com
-  tls: true
-  type: vless
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  ws-opts:
-    headers:
-      Host: cdn.plumstatic.com
-    path: /ws
-- name: '[ermaozi] 🇸🇬SG_4|3.2MB/s | 1487ms'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 (6) | 1561ms'
-  server: 207.148.127.157
-  port: 8443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: 33333.bpjp2027.top
-  sni: 33333.bpjp2027.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 33333.bpjp2027.top
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 (2) | 1671ms'
-  server: 43.174.192.1
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  sni: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-- type: trojan
-  name: '[free18] 🇸🇬_新加坡 (5) | 2006ms'
-  server: 178.128.20.158
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: '[ermaozi] 🇺🇸 美国 | USA 6 | 2017ms'
-  server: 5.223.51.84
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: '[ermaozi] ProxyPool | 🇲🇾 马来西亚 | MYS | 2104ms'
-  server: 43.174.195.1
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
-- type: trojan
-  name: '[free18] 🇸🇬_新加坡 (4) | 2108ms'
-  server: 206.189.146.48
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- type: trojan
-  name: '[free18] 🇸🇬_新加坡 (3) | 2185ms'
-  server: 209.97.161.7
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: 0o3vr2n5k2.bpuk2026.top
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -268,54 +68,26 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #2 | 150ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 665ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #6 | 665ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 669ms'
-  - '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.0MB | 670ms'
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 26.122MB | 900ms'
-  - '[free18] 🇸🇬_新加坡 (7) | 903ms'
-  - '[free18] 🇸🇬_新加坡 (8) | 937ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP 2 | 1329ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1329ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1369ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #3 | 1390ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1406ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 1455ms'
-  - '[ermaozi] 🇸🇬SG_4|3.2MB/s | 1487ms'
-  - '[free18] 🇸🇬_新加坡 (6) | 1561ms'
-  - '[free18] 🇸🇬_新加坡 (2) | 1671ms'
-  - '[free18] 🇸🇬_新加坡 (5) | 2006ms'
-  - '[ermaozi] 🇺🇸 美国 | USA 6 | 2017ms'
-  - '[ermaozi] ProxyPool | 🇲🇾 马来西亚 | MYS | 2104ms'
-  - '[free18] 🇸🇬_新加坡 (4) | 2108ms'
-  - '[free18] 🇸🇬_新加坡 (3) | 2185ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 552ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 552ms'
+  - '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.031MB | 552ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 18.212MB | 558ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 562ms'
+  - '[free18] 🇸🇬_新加坡 (7) | 771ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1102ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 2747ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #2 | 150ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 665ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #6 | 665ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 669ms'
-  - '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.0MB | 670ms'
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 26.122MB | 900ms'
-  - '[free18] 🇸🇬_新加坡 (7) | 903ms'
-  - '[free18] 🇸🇬_新加坡 (8) | 937ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP 2 | 1329ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1329ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1369ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #3 | 1390ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1406ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 1455ms'
-  - '[ermaozi] 🇸🇬SG_4|3.2MB/s | 1487ms'
-  - '[free18] 🇸🇬_新加坡 (6) | 1561ms'
-  - '[free18] 🇸🇬_新加坡 (2) | 1671ms'
-  - '[free18] 🇸🇬_新加坡 (5) | 2006ms'
-  - '[ermaozi] 🇺🇸 美国 | USA 6 | 2017ms'
-  - '[ermaozi] ProxyPool | 🇲🇾 马来西亚 | MYS | 2104ms'
-  - '[free18] 🇸🇬_新加坡 (4) | 2108ms'
-  - '[free18] 🇸🇬_新加坡 (3) | 2185ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 552ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 552ms'
+  - '[Eternity] 🇸🇬SG-68.183.227.4-0246 | 0.031MB | 552ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0238 | 18.212MB | 558ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 562ms'
+  - '[free18] 🇸🇬_新加坡 (7) | 771ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1102ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 2747ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
