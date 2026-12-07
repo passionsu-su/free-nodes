@@ -4,28 +4,47 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  encryption: none
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 669ms'
   network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-    headers: {}
-- name: '[zhuhaiuk] KR - zhuhai.uk | 960ms'
-  type: http
-  server: 152.69.230.221
-  port: 443
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 730ms'
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: '[ermaozi] 🇰🇷 韩国 | KOR 2 | 743ms'
+  server: 151.245.106.49
+  port: 2053
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
   tls: true
-  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 909ms'
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
+- type: ss
+  name: '[free18] 🇰🇷_韩国 (2) | 1180ms'
+  server: 203.236.144.48
+  port: 8388
+  password: NekoClaudeKorean2026!
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -33,16 +52,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 960ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 669ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 730ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 743ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 909ms'
+  - '[free18] 🇰🇷_韩国 (2) | 1180ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 745ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 960ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 1394ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 669ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 730ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 743ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 909ms'
+  - '[free18] 🇰🇷_韩国 (2) | 1180ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
