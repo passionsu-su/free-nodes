@@ -4,29 +4,13 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] ✅96@oneclickvpnkeys | 767ms'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.54
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1120ms'
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  network: ws
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
+  type: http
+  server: 119.28.24.235
+  port: 3128
   tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-5727 | 0.029MB | 1200ms'
+  skip-cert-verify: true
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -45,16 +29,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] ✅96@oneclickvpnkeys | 767ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1120ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-5727 | 0.029MB | 1200ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] ✅96@oneclickvpnkeys | 767ms'
-  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1120ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-5727 | 0.029MB | 1200ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

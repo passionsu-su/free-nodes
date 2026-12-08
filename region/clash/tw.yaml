@@ -3,16 +3,28 @@ allow-lan: true
 mode: rule
 log-level: info
 ipv6: false
-proxies: []
+proxies:
+- name: '[AutoMerge] 🇹🇼TW_3|2.7MB/s | 1018ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 proxy-groups:
 - name: AUTO
-  type: select
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
   proxies:
-  - DIRECT
+  - '[AutoMerge] 🇹🇼TW_3|2.7MB/s | 1018ms'
 - name: PROXY
   type: select
   proxies:
-  - DIRECT
+  - AUTO
+  - '[AutoMerge] 🇹🇼TW_3|2.7MB/s | 1018ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
