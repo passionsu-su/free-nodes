@@ -4,13 +4,18 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 810ms'
+  type: vmess
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /tg@rootface
+    headers: {}
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-5771 | 0.018MB | 914ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -22,6 +27,13 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1295ms'
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  sni: 119.28.24.235
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -29,14 +41,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 810ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-5771 | 0.018MB | 914ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1295ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] HK - zhuhai.uk | 1267ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.225MB | 1280ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 810ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-5771 | 0.018MB | 914ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1295ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
