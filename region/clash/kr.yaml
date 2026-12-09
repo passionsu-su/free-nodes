@@ -4,39 +4,27 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 678ms'
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 713ms'
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 851ms'
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 918ms'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 1059ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 1804ms'
   type: socks5
   server: 121.169.46.116
   port: 1090
   username: Og%3D%3D
-- name: '[Eternity] 🇰🇷KR-161.118.136.62-0208 | 0.0MB | 3059ms'
-  server: 161.118.136.62
-  port: 23620
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
+  password: Og%3D%3D
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -44,18 +32,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 713ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 918ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1059ms'
-  - '[Eternity] 🇰🇷KR-161.118.136.62-0208 | 0.0MB | 3059ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 678ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 851ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1804ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 713ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 918ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1059ms'
-  - '[Eternity] 🇰🇷KR-161.118.136.62-0208 | 0.0MB | 3059ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 678ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1624... | 851ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1804ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
