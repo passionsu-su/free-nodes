@@ -1,42 +1,44 @@
-// china-direct.js v1.1 — mihomo 覆写脚本（Clash Verge Rev / Clash Party / FlClash）
-// 只做一件事：china-direct-domain 国内域名直连，其余走「🐟 漏网之鱼」，默认直连。
-// 想让境外流量走代理时，把「🐟 漏网之鱼」切到「♻️ 自动选择」（测速选最快）或「🚀 节点选择」（手动）。
+// china-direct.js v2.0 — mihomo 覆写脚本（Clash Verge Rev / Clash Party / FlClash）
+// 只做一件事：在原订阅上追加 china-direct-domain 国内域名直连。
+// 不改原订阅的节点、策略组、规则集和其他规则，只新增一个规则集和一条规则。
+// 新规则插在原订阅开头的广告拦截（REJECT）规则之后，其余原规则顺序不变。
 // 规则源：https://github.com/passionsu-su/china-direct-domain （每月更新）
-// 保留原订阅节点，替换原分组和规则。
 
 function main(config) {
-  const proxies = (config.proxies || []).map(p => p.name);
-  // 剔除「剩余流量 / 到期 / 官网」之类的信息假节点，不参与自动选择
-  const info = /剩余|流量|到期|过期|官网|套餐|重置|expire|traffic/i;
-  const real = proxies.filter(n => !info.test(n));
-  const nodes = real.length ? real : proxies.length ? proxies : ["DIRECT"];
+  if (!config || typeof config !== "object") return config;
 
-  config["allow-lan"] = true;
+  // 规则集名称避开原订阅已有的名字
+  const providers = config["rule-providers"] || {};
+  let name = "china-direct-domain";
+  for (let i = 2; Object.prototype.hasOwnProperty.call(providers, name); i++) {
+    name = "china-direct-domain-" + i;
+  }
 
-  config["rule-providers"] = {
-    "china-direct": {
-      type: "http",
-      behavior: "domain",
-      format: "yaml",
-      url: "https://testingcf.jsdelivr.net/gh/passionsu-su/china-direct-domain@main/rules/clash.yaml",
-      path: "./ruleset/china-direct.yaml",
-      interval: 86400,
-    },
+  providers[name] = {
+    type: "http",
+    behavior: "domain",
+    format: "yaml",
+    url: "https://testingcf.jsdelivr.net/gh/passionsu-su/china-direct-domain@main/rules/clash.yaml",
+    path: "./ruleset/" + name + ".yaml",
+    interval: 86400,
   };
+  config["rule-providers"] = providers;
 
-  config["proxy-groups"] = [
-    { name: "🐟 漏网之鱼", type: "select", proxies: ["DIRECT", "🚀 节点选择", "♻️ 自动选择"] },
-    { name: "🚀 节点选择", type: "select", proxies: ["♻️ 自动选择", ...proxies] },
-    {
-      name: "♻️ 自动选择", type: "url-test", proxies: nodes,
-      url: "https://www.gstatic.com/generate_204", interval: 300, tolerance: 50, lazy: true,
-    },
-  ];
+  const rules = Array.isArray(config.rules) ? config.rules.slice() : [];
+  const rule = "RULE-SET," + name + ",DIRECT";
 
-  config.rules = [
-    "RULE-SET,china-direct,DIRECT",
-    "MATCH,🐟 漏网之鱼",
-  ];
+  // 跳过开头连续的拦截规则，保证原订阅的去广告仍然优先
+  const target = r => {
+    const parts = String(r).split(",").map(s => s.trim());
+    const last = parts[parts.length - 1];
+    const t = /^(no-resolve|src)$/i.test(last) ? parts[parts.length - 2] : last;
+    return (t || "").toUpperCase();
+  };
+  let at = 0;
+  while (at < rules.length && target(rules[at]).startsWith("REJECT")) at++;
+
+  rules.splice(at, 0, rule);
+  config.rules = rules;
 
   return config;
 }
