@@ -141,7 +141,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 
 已过滤 fp=unsafe、内网/假节点；全部节点经 mihomo 内核真连接测试，只保留能用的（测试发起于海外服务器，不代表国内一定可连）。
 
-**扩展脚本用法**：Clash Verge Rev → 订阅右键「编辑扩展脚本」/ 全局扩展脚本，粘贴 override.js（或 china-direct.js）内容；Clash Party → 覆写 → 添加远程覆写，填上面链接（类型 JavaScript），再在订阅里启用；FlClash → 工具 → 脚本，导入链接。override.js 会替换原订阅的分组、规则和 DNS，只保留节点；china-direct.js 只在原规则里追加一条国内域名直连，不动原订阅的分组和规则。
+**扩展脚本用法**：Clash Verge Rev → 订阅右键「编辑扩展脚本」/ 全局扩展脚本，粘贴 override.js（或 china-direct.js）内容；Clash Party → 覆写 → 添加远程覆写，填上面链接（类型 JavaScript），再在订阅里启用；FlClash → 工具 → 脚本，导入链接。override.js 会替换原订阅的分组、规则和 DNS，只保留节点；china-direct.js 只在原规则里追加一条国内域名直连，不动原订阅的分组和规则。override.js 开头的 AD_SWITCH 可单独开关每个去广告规则（微信广告、anti-AD、217heidai、Loyalsoldier、Sukka 三件套），改为 false 即关闭；远程链接无法修改，需复制到本地脚本再改。
 
 clash/meta.yaml 是固定的完整配置：节点通过 proxy-provider 每 6 小时自动拉取 clash/all.yaml，内含地区自动测速分组、AI/YouTube/Netflix/Telegram 等分流、去广告（微信广告专项 + anti-AD + 217heidai adblockfilters + Sukka reject，🛑 广告拦截 分组可切 DIRECT 关闭）、Fake-IP + DoH 防泄漏 DNS、微信/QQ 直连。导入后在 App 里开启订阅自动更新即可。
 

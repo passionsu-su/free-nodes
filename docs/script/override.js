@@ -1,15 +1,28 @@
 // ============================================================
-// free-nodes 扩展脚本（覆写）v1.1  2026-11-26
+// free-nodes 扩展脚本（覆写）v1.2  2026-12-09
 // 适用：Clash Verge Rev「扩展脚本」/ Mihomo Party(Clash Party)「覆写 → 远程 JS」/ FlClash「脚本」
 // 订阅：https://passionsu-su.github.io/free-nodes/script/override.js
 //
 // 对任意订阅（机场或 free-nodes 的 clash/all.yaml 等）生效：
-// 1. 去广告：微信广告专项 + anti-AD + 217heidai adblockfilters + Sukka reject（🛑 广告拦截 可切 DIRECT 关闭）
+// 1. 去广告：微信广告专项 + anti-AD + 217heidai adblockfilters + Loyalsoldier reject + Sukka reject
+//    每个去广告规则都可在下方 AD_SWITCH 单独开关；🛑 广告拦截 切到 DIRECT 可临时全部关闭
 // 2. DNS 防泄漏：fake-ip；国内域名走阿里/腾讯 DoH，其余走境外 DoH 并经代理发出（respect-rules）
-// 3. 绕过局域网 / 私有地址；国内直连（Sukka domestic/china_ip、微软苹果国内 CDN、blackmatrix7 ChinaMax、MetaCubeX cn）、国外代理；AI、YouTube、Netflix、Telegram、Google、微软、苹果、Steam 分流
+// 3. 绕过局域网 / 私有地址；国内直连（Sukka domestic/china_ip、微软苹果国内 CDN、blackmatrix7 ChinaMax）、国外代理；AI、YouTube、Netflix、Telegram、Google、微软、苹果、Steam 分流
 // 4. 优化：地区自动测速、故障转移、TCP 并发、统一延迟、嗅探、保存选择、YouTube 屏蔽 QUIC 走 TCP 更稳
 // 只要求 mihomo（Clash Meta）内核，不支持旧版 Clash Premium。
 // ============================================================
+
+// ---------- 去广告开关（true 开 / false 关）----------
+// 改完保存即可；远程链接用户需把脚本复制到本地再改
+const AD_SWITCH = {
+  "wechat-ads": true,          // 微信广告专项（内置）
+  "anti-ad": true,             // anti-AD
+  "adb-heidai": true,          // 217heidai adblockfilters
+  "loyalsoldier-reject": true, // Loyalsoldier clash-rules reject
+  "sukka-reject-nonip": true,  // Sukka reject（非 IP 规则）
+  "sukka-reject-domain": true, // Sukka reject（域名集，最大）
+  "sukka-reject-ip": true,     // Sukka reject（IP）
+};
 
 const CDN = "https://testingcf.jsdelivr.net/gh";
 const GEO = `${CDN}/MetaCubeX/meta-rules-dat@meta/geo`;
@@ -75,7 +88,7 @@ const DNS = {
   "direct-nameserver-follow-policy": false,
   nameserver: FOREIGN_DOH,
   "nameserver-policy": {
-    "rule-set:private,cn,apple-cn,microsoft-cn,steam-cn": CN_DOH,
+    "rule-set:private,chinamax-domain,apple-cn,microsoft-cn,steam-cn": CN_DOH,
   },
 };
 
@@ -123,6 +136,11 @@ const RULE_PROVIDERS = {
     url: `${CDN}/217heidai/adblockfilters@main/rules/adblockmihomo.mrs`,
     path: "./ruleset/fn-adb-heidai.mrs",
   },
+  "loyalsoldier-reject": {
+    type: "http", behavior: "domain", format: "yaml", interval: 86400, proxy: "DIRECT",
+    url: `${CDN}/Loyalsoldier/clash-rules@release/reject.txt`,
+    path: "./ruleset/fn-loyalsoldier-reject.yaml",
+  },
   // Sukka（ruleset.skk.moe）reject 三件套
   "sukka-reject-nonip": skk("classical", "non_ip/reject"),
   "sukka-reject-domain": skk("domain", "domainset/reject"),
@@ -157,7 +175,6 @@ const RULE_PROVIDERS = {
   "steam-cn": mrs("domain", "steam-cn", "steam@cn"),
   steam: mrs("domain", "steam", "steam"),
   gfw: mrs("domain", "gfw", "gfw"),
-  cn: mrs("domain", "cn", "cn"),
   "not-cn": mrs("domain", "not-cn", "geolocation-!cn"),
   "ip-private": mrs("ipcidr", "ip-private", "private"),
   "ip-telegram": mrs("ipcidr", "ip-telegram", "telegram"),
@@ -174,6 +191,7 @@ const RULES = [
   `RULE-SET,wechat-ads,${AD}`,
   `RULE-SET,anti-ad,${AD}`,
   `RULE-SET,adb-heidai,${AD}`,
+  `RULE-SET,loyalsoldier-reject,${AD}`,
   `RULE-SET,sukka-reject-nonip,${AD}`,
   `RULE-SET,sukka-reject-domain,${AD}`,
   // 局域网 / 私有地址
@@ -208,7 +226,6 @@ const RULES = [
   `RULE-SET,gfw,${P}`,
   `RULE-SET,sukka-domestic,${CN}`,
   `RULE-SET,chinamax-domain,${CN}`,
-  `RULE-SET,cn,${CN}`,
   `RULE-SET,not-cn,${P}`,
   // IP 规则
   `RULE-SET,sukka-reject-ip,${AD}`,
@@ -238,8 +255,11 @@ function main(config) {
   const hasProviders = Object.keys(providers).length > 0;
   if (!proxies.length && !hasProviders) throw new Error("订阅里没有节点");
 
+  const off = Object.keys(AD_SWITCH).filter((k) => !AD_SWITCH[k]);
+  const usesOff = (r) => off.some((k) => String(r).includes(`RULE-SET,${k},`));
+
   Object.assign(config, BASE);
-  config.dns = DNS;
+  config.dns = Object.assign({}, DNS, { "fake-ip-filter": DNS["fake-ip-filter"].filter((r) => !usesOff(r)) });
   config.sniffer = SNIFFER;
 
   const jsRe = (re) => new RegExp(re.replace("(?i)", ""), "i");
@@ -276,8 +296,10 @@ function main(config) {
     ...regionGroups,
   ];
 
-  config["rule-providers"] = Object.assign({}, config["rule-providers"] || {}, RULE_PROVIDERS);
-  config.rules = RULES;
+  const ruleProviders = Object.assign({}, RULE_PROVIDERS);
+  off.forEach((k) => delete ruleProviders[k]);
+  config["rule-providers"] = Object.assign({}, config["rule-providers"] || {}, ruleProviders);
+  config.rules = RULES.filter((r) => !usesOff(r));
   return config;
 }
 
