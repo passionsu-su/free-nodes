@@ -4,27 +4,26 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1097ms'
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
-- name: '[ermaozi] 🇯🇵 日本 | JPN 2 | 1307ms'
-  server: aws-hk.nekocloud.pw
-  port: 54321
-  type: vless
-  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs
-    short-id: 28b45d31
-  servername: download-porter.hoyoverse.com
-  client-fingerprint: ios
-  network: tcp
+- cipher: aes-256-gcm
+  name: '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
   udp: true
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.016MB | 2023ms'
+- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
+  password: '8888'
+  port: 6666
+  server: 8.210.212.0
+  type: socks5
+  username: '8888'
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -36,12 +35,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: '[zhuhaiuk] HK - zhuhai.uk | 2241ms'
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,18 +42,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1097ms'
-  - '[ermaozi] 🇯🇵 日本 | JPN 2 | 1307ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.016MB | 2023ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2241ms'
+  - '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1097ms'
-  - '[ermaozi] 🇯🇵 日本 | JPN 2 | 1307ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.016MB | 2023ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2241ms'
+  - '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

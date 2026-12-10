@@ -5,56 +5,84 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 535ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 679ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 535ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- name: '[Eternity] 🇸🇬SG-68.183.227.4-0203 | 29.595MB | 545ms'
-  server: 68.183.227.4
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 552ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- name: '[Eternity] 🇸🇬SG-149.88.106.73-0207 | 41.479MB | 558ms'
+- name: '[Eternity] 🇸🇬SG-149.88.106.73-0196 | 40.944MB | 687ms'
   server: 149.88.106.73
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: vless
-  name: '[free18] 🇸🇬_新加坡 | 1028ms'
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 723ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 751ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- name: '[Eternity] 🇸🇬SG-68.183.227.4-0201 | 27.337MB | 894ms'
+  server: 68.183.227.4
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '[zhuhaiuk] SG - zhuhai.uk 01 | 917ms'
+  type: vless
+  server: 163.128.99.186
+  port: 443
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
   udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  servername: www.apple.com
+  client-fingerprint: safari
   reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1086ms'
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+- alpn:
+  - h3
+  name: '[ermaozi] @OutlineReleasedKey #9 | 956ms'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- name: '[freeSub] A🟢🇸🇬res[📺🎵]_dokng.com_903162eb | 1120ms'
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[AutoMerge] 香港|@ripaojiedian | 1304ms'
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1367ms'
   password: c0a34a
   port: 62000
   server: 66.80.2.252
   type: socks5
   username: usereb7d
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎮]_dokng.com_185196af | 1454ms'
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1407ms'
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
@@ -67,26 +95,32 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 535ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 535ms'
-  - '[Eternity] 🇸🇬SG-68.183.227.4-0203 | 29.595MB | 545ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 552ms'
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0207 | 41.479MB | 558ms'
-  - '[free18] 🇸🇬_新加坡 | 1028ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1086ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎮]_dokng.com_185196af | 1454ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 679ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0196 | 40.944MB | 687ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 723ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 751ms'
+  - '[Eternity] 🇸🇬SG-68.183.227.4-0201 | 27.337MB | 894ms'
+  - '[zhuhaiuk] SG - zhuhai.uk 01 | 917ms'
+  - '[ermaozi] @OutlineReleasedKey #9 | 956ms'
+  - '[freeSub] A🟢🇸🇬res[📺🎵]_dokng.com_903162eb | 1120ms'
+  - '[AutoMerge] 香港|@ripaojiedian | 1304ms'
+  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1367ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1407ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 535ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 535ms'
-  - '[Eternity] 🇸🇬SG-68.183.227.4-0203 | 29.595MB | 545ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 552ms'
-  - '[Eternity] 🇸🇬SG-149.88.106.73-0207 | 41.479MB | 558ms'
-  - '[free18] 🇸🇬_新加坡 | 1028ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1086ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎮]_dokng.com_185196af | 1454ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 679ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-0196 | 40.944MB | 687ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 723ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 751ms'
+  - '[Eternity] 🇸🇬SG-68.183.227.4-0201 | 27.337MB | 894ms'
+  - '[zhuhaiuk] SG - zhuhai.uk 01 | 917ms'
+  - '[ermaozi] @OutlineReleasedKey #9 | 956ms'
+  - '[freeSub] A🟢🇸🇬res[📺🎵]_dokng.com_903162eb | 1120ms'
+  - '[AutoMerge] 香港|@ripaojiedian | 1304ms'
+  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1367ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮📺]_dokng.com_185196af | 1407ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

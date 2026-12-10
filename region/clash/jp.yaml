@@ -4,23 +4,38 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0268 | 1.176MB | 337ms'
-  server: 168.138.205.100
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: '[Eternity] 🇯🇵JP-168.138.205.100-0272 | 1.6MB | 359ms'
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0255 | 0.516MB | 520ms'
   server: jpa.123069.xyz
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- type: vmess
-  name: '[free18] 🇯🇵_日本 | 477ms'
-  server: 168.138.43.75
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 586ms'
+  password: 3eOFeNssde7PYYMv
   port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  server: 84.247.155.196
+  type: ss
+- type: vless
+  name: '[free18] 🇯🇵_日本 | 648ms'
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- type: vmess
+  name: '[free18] 🇯🇵_日本 (3) | 666ms'
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
   cipher: auto
   alterId: 0
   udp: true
@@ -28,62 +43,93 @@ proxies:
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
-- name: '[Eternity] 🇯🇵JP-84.247.155.196-0243 | 0.716MB | 504ms'
-  server: 84.247.155.196
+    path: /vmess/
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[freeSub] C🟠🇯🇵hos[🤖💬🎵🎮]_dokng.com_e62ad161 | 670ms'
   port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: '[zhuhaiuk] JP - zhuhai.uk 02 | 555ms'
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 645ms'
-  port: 443
-  server: fan.571589.xyz
+  server: 64.110.117.244
+  servername: oracle.hdgame.top
+  skip-cert-verify: true
   tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 648ms'
-  password: 3eOFeNssde7PYYMv
+  type: vless
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  x-toolall-mihomo: true
+- type: vmess
+  name: '[free18] 🇯🇵_日本 (4) | 671ms'
+  server: 168.138.43.75
   port: 80
-  server: 84.247.155.196
-  type: ss
-- name: '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 703ms'
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: 168.138.43.75
+  sni: 168.138.43.75
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: '[zhuhaiuk] JP - zhuhai.uk | 873ms'
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 1027ms'
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.50
   skip-cert-verify: true
   type: socks5
   username: paZFN3JA
-- name: '[zhuhaiuk] JP - zhuhai.uk 03 | 832ms'
-  type: vless
-  server: 64.110.117.244
+- name: '[Eternity] 🇯🇵JP-84.247.155.196-0267 | 0.158MB | 1109ms'
+  server: 84.247.155.196
   port: 443
-  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
-  flow: xtls-rprx-vision
-  tls: true
-  servername: oracle.hdgame.top
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1181ms'
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
   type: ss
-- name: '[zhuhaiuk] JP - zhuhai.uk | 1665ms'
-  type: socks5
-  server: 101.36.104.46
-  port: 10808
-- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_3b7f408e | 3818ms'
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- type: ss
+  name: '[free18] 🇯🇵_日本 (2) | 1119ms'
+  server: 8.216.8.135
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0265 | 2.972MB | 1154ms'
+  server: 168.138.205.100
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_0f4839b8 | 2859ms'
+  password: ''
   port: 443
-  server: fan.587475.xyz
+  server: fan.571589.xyz
   skip-cert-verify: true
-  sni: fan.587475.xyz
+  sni: fan.571589.xyz
   tls: true
   type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- client-fingerprint: android
+  name: '[freeSub] D🔴🇯🇵hos[🤖💬]_dokng.com_535908d5 | 3341ms'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.21.70.21
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+  x-toolall-mihomo: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -91,34 +137,36 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0268 | 1.176MB | 337ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0272 | 1.6MB | 359ms'
-  - '[free18] 🇯🇵_日本 | 477ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0243 | 0.716MB | 504ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 555ms'
-  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 645ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 648ms'
-  - '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 703ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 03 | 832ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1181ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 1665ms'
-  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_3b7f408e | 3818ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0255 | 0.516MB | 520ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 586ms'
+  - '[free18] 🇯🇵_日本 | 648ms'
+  - '[free18] 🇯🇵_日本 (3) | 666ms'
+  - '[freeSub] C🟠🇯🇵hos[🤖💬🎵🎮]_dokng.com_e62ad161 | 670ms'
+  - '[free18] 🇯🇵_日本 (4) | 671ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 873ms'
+  - '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 1027ms'
+  - '[Eternity] 🇯🇵JP-84.247.155.196-0267 | 0.158MB | 1109ms'
+  - '[free18] 🇯🇵_日本 (2) | 1119ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0265 | 2.972MB | 1154ms'
+  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_0f4839b8 | 2859ms'
+  - '[freeSub] D🔴🇯🇵hos[🤖💬]_dokng.com_535908d5 | 3341ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0268 | 1.176MB | 337ms'
-  - '[Eternity] 🇯🇵JP-168.138.205.100-0272 | 1.6MB | 359ms'
-  - '[free18] 🇯🇵_日本 | 477ms'
-  - '[Eternity] 🇯🇵JP-84.247.155.196-0243 | 0.716MB | 504ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 02 | 555ms'
-  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 645ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 648ms'
-  - '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 703ms'
-  - '[zhuhaiuk] JP - zhuhai.uk 03 | 832ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1624... | 1181ms'
-  - '[zhuhaiuk] JP - zhuhai.uk | 1665ms'
-  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_3b7f408e | 3818ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0255 | 0.516MB | 520ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 586ms'
+  - '[free18] 🇯🇵_日本 | 648ms'
+  - '[free18] 🇯🇵_日本 (3) | 666ms'
+  - '[freeSub] C🟠🇯🇵hos[🤖💬🎵🎮]_dokng.com_e62ad161 | 670ms'
+  - '[free18] 🇯🇵_日本 (4) | 671ms'
+  - '[zhuhaiuk] JP - zhuhai.uk | 873ms'
+  - '[AutoMerge] 🇯🇵JP_2|2.8MB/s | 1027ms'
+  - '[Eternity] 🇯🇵JP-84.247.155.196-0267 | 0.158MB | 1109ms'
+  - '[free18] 🇯🇵_日本 (2) | 1119ms'
+  - '[Eternity] 🇯🇵JP-168.138.205.100-0265 | 2.972MB | 1154ms'
+  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_0f4839b8 | 2859ms'
+  - '[freeSub] D🔴🇯🇵hos[🤖💬]_dokng.com_535908d5 | 3341ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
