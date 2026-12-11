@@ -5,36 +5,37 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 528ms'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
   type: ss
+- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 677ms'
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
-  password: '8888'
-  port: 6666
-  server: 8.210.212.0
-  type: socks5
-  username: '8888'
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
-  server: 156.245.232.239
-  port: 35043
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1137ms'
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[roosterkid] 🇭🇰[openproxylist.com] ss-HK | 3951ms'
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -42,18 +43,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 528ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 677ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1137ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] ss-HK | 3951ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[AutoMerge] 🇭🇰 香港 | HKG #1 | 630ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_db86d2a2 | 1423ms'
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0278 | 0.047MB | 2881ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 528ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 677ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1137ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] ss-HK | 3951ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
