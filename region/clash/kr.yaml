@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 912ms'
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 741ms'
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -14,6 +14,16 @@ proxies:
   ws-opts:
     path: /
     headers: {}
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 819ms'
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 2153ms'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -21,12 +31,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 912ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 741ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 819ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 2153ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 912ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 741ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 819ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 2153ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
