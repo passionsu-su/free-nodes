@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.004MB | 822ms'
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -16,27 +16,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1187ms'
-  type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-- client-fingerprint: chrome
-  name: '[ermaozi] 🇭🇰 香港 | HKG #3 | 1525ms'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 122.10.119.252
-  servername: helloapps.cc.cd
-  tls: true
-  type: vless
-  udp: true
-  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
-  ws-opts:
-    headers:
-      Host: helloapps.cc.cd
-    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -44,16 +23,12 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.004MB | 822ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1187ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1525ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.004MB | 822ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1187ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #3 | 1525ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
