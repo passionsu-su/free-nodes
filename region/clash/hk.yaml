@@ -4,7 +4,31 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 837ms'
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 918ms'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- name: '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 977ms'
+  password: '6666'
+  port: 6666
+  server: 8.210.222.7
+  type: socks5
+  username: '6666'
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1055ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.009MB | 2291ms'
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -16,6 +40,22 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  name: '[free18] 香港 (5) | 3038ms'
+  server: 103.219.195.65
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -23,12 +63,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 837ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 918ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 977ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1055ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.009MB | 2291ms'
+  - '[free18] 香港 (5) | 3038ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.001MB | 3685ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 837ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 918ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 977ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1055ms'
+  - '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.009MB | 2291ms'
+  - '[free18] 香港 (5) | 3038ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
