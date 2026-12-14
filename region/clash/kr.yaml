@@ -4,7 +4,27 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 972ms'
+- type: trojan
+  name: '[free18] 🇰🇷_韩国 | 778ms'
+  server: 82.117.226.55
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: fit-tarpon.otter826.click
+  sni: fit-tarpon.otter826.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: VDJjbE0wUWxNMFE2Og==
+- name: '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,30 +33,10 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1350ms'
+- name: '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
   port: 1080
-  server: 183.106.215.208
+  server: 183.98.112.223
   type: socks5
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 1354ms'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: Og%3D%3D
-  password: Og%3D%3D
-- name: '[ermaozi] 🇰🇷 韩国 | KOR 2 | 1611ms'
-  server: vl.027.node-for-bigairport.com
-  port: 443
-  type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
-    short-id: 7a633511
-  servername: ap-northeast-2.console.aws.amazon.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -44,18 +44,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 972ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1350ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1354ms'
-  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 1611ms'
+  - '[free18] 🇰🇷_韩国 | 778ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
+  - '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
+  - '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 972ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1350ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 1354ms'
-  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 1611ms'
+  - '[free18] 🇰🇷_韩国 | 778ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
+  - '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
+  - '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

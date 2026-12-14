@@ -3,16 +3,31 @@ allow-lan: true
 mode: rule
 log-level: info
 ipv6: false
-proxies: []
+proxies:
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  x-toolall-mihomo: true
 proxy-groups:
 - name: AUTO
-  type: select
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
   proxies:
-  - DIRECT
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
 - name: PROXY
   type: select
   proxies:
-  - DIRECT
+  - AUTO
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
