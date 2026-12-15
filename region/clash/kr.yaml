@@ -4,27 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- type: trojan
-  name: '[free18] 🇰🇷_韩国 | 778ms'
-  server: 82.117.226.55
-  port: 443
-  password: UX82473651
-  udp: true
-  tls: true
-  servername: fit-tarpon.otter826.click
-  sni: fit-tarpon.otter826.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: VDJjbE0wUWxNMFE2Og==
-- name: '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -33,9 +13,24 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
+- type: vless
+  name: '[free18] 韩国 | 1163ms'
+  server: 107.149.126.53
+  port: 443
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
   port: 1080
-  server: 183.98.112.223
+  server: 183.106.215.208
   type: socks5
 proxy-groups:
 - name: AUTO
@@ -44,20 +39,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇰🇷_韩国 | 778ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
-  - '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
-  - '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
+  - '[free18] 韩国 | 1163ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇰🇷_韩国 | 778ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 923ms'
-  - '[freeSub] D🔴🇰🇷hos[📺🎵]_dokng.com_e6634bb5 | 1235ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 1960ms'
-  - '[freeSub] A🟢🇰🇷res_dokng.com_a0b89911 | 3116ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
+  - '[free18] 韩国 | 1163ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

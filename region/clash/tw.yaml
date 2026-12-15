@@ -4,17 +4,24 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
+- name: '[freeSub] U⚪🏳️ukn_dokng.com_333e4bb8 | 887ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
   sni: twmoon1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   x-toolall-mihomo: true
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1970ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  sni: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -22,12 +29,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_333e4bb8 | 887ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1970ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_333e4bb8 | 887ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1970ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
