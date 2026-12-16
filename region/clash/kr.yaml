@@ -4,34 +4,44 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇰🇷 韩国 | KOR #3 | 666ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇰🇷 韩国 | KOR 2 | 838ms'
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 876ms'
   type: vless
+  server: 152.69.226.63
+  port: 25555
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  encryption: none
+  network: ws
   ws-opts:
     path: /
-- type: vless
-  name: '[free18] 韩国 | 1163ms'
-  server: 107.149.126.53
-  port: 443
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.17173.com
-  sni: www.17173.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
+    headers: {}
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1180ms'
   port: 1080
   server: 183.106.215.208
   type: socks5
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 2198ms'
+  password: ''
+  port: 1090
+  server: 121.169.46.116
+  skip-cert-verify: true
+  type: socks5
+  username: ''
+  x-toolall-mihomo: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,16 +49,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
-  - '[free18] 韩国 | 1163ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR #3 | 666ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 838ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 876ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1180ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 2198ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
-  - '[free18] 韩国 | 1163ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR #3 | 666ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 838ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 876ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1180ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 2198ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
