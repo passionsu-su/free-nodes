@@ -5,7 +5,7 @@ log-level: info
 ipv6: false
 proxies:
 - type: ss
-  name: '[free18] 🇹🇼_台湾 (2) | 287ms'
+  name: '[free18] 🇹🇼_台湾 (2) | 457ms'
   server: 136.176.200.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -14,7 +14,7 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: '[free18] 🇹🇼_台湾 | 290ms'
+  name: '[free18] 🇹🇼_台湾 | 458ms'
   server: 136.176.200.9
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -24,32 +24,19 @@ proxies:
   skip-cert-verify: false
 - alterId: 0
   cipher: auto
-  client-fingerprint: chrome
-  name: '[NoMoreWalls] 🇹🇼 台湾4|@ripaojiedian | 379ms'
+  name: '[ermaozi] 台湾4|@ripaojiedian | 613ms'
+  network: tcp
   port: 1270
   server: 136.176.200.8
   servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇹🇼 台湾4|@ripaojiedian | 382ms'
-  port: 11371
-  server: 136.176.200.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1207ms'
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 3997ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
+  sni: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
@@ -60,20 +47,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇹🇼_台湾 (2) | 287ms'
-  - '[free18] 🇹🇼_台湾 | 290ms'
-  - '[NoMoreWalls] 🇹🇼 台湾4|@ripaojiedian | 379ms'
-  - '[ermaozi] 🇹🇼 台湾4|@ripaojiedian | 382ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1207ms'
+  - '[free18] 🇹🇼_台湾 (2) | 457ms'
+  - '[free18] 🇹🇼_台湾 | 458ms'
+  - '[ermaozi] 台湾4|@ripaojiedian | 613ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 3997ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇹🇼_台湾 (2) | 287ms'
-  - '[free18] 🇹🇼_台湾 | 290ms'
-  - '[NoMoreWalls] 🇹🇼 台湾4|@ripaojiedian | 379ms'
-  - '[ermaozi] 🇹🇼 台湾4|@ripaojiedian | 382ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1207ms'
+  - '[free18] 🇹🇼_台湾 (2) | 457ms'
+  - '[free18] 🇹🇼_台湾 | 458ms'
+  - '[ermaozi] 台湾4|@ripaojiedian | 613ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 3997ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
