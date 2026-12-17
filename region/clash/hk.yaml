@@ -5,37 +5,19 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 636ms'
+  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 570ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 851ms'
-  port: 1270
-  server: 87.83.171.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 721ms'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
 - type: vmess
-  name: '[free18] 🇭🇰_香港 | 884ms'
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: vmess
-  name: '[free18] 🇭🇰_香港 (2) | 891ms'
+  name: '[free18] 🇭🇰_香港 (2) | 744ms'
   server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -46,35 +28,36 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1302ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1866ms'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- type: vless
-  name: '[free18] 🇬🇧_英国 | 1916ms'
-  server: us10.h1cloud.net
-  port: 25336
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 749ms'
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: vmess
+  name: '[free18] 🇭🇰_香港 | 752ms'
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  servername: cdn-us.floweb.club
-  sni: cdn-us.floweb.club
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
-    short-id: d5f229ca5b84385c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: assets
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1226ms'
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -82,24 +65,22 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 636ms'
-  - '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 851ms'
-  - '[free18] 🇭🇰_香港 | 884ms'
-  - '[free18] 🇭🇰_香港 (2) | 891ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1302ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1866ms'
-  - '[free18] 🇬🇧_英国 | 1916ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 570ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 721ms'
+  - '[free18] 🇭🇰_香港 (2) | 744ms'
+  - '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 749ms'
+  - '[free18] 🇭🇰_香港 | 752ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1226ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 636ms'
-  - '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 851ms'
-  - '[free18] 🇭🇰_香港 | 884ms'
-  - '[free18] 🇭🇰_香港 (2) | 891ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1302ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1866ms'
-  - '[free18] 🇬🇧_英国 | 1916ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #8 | 570ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 721ms'
+  - '[free18] 🇭🇰_香港 (2) | 744ms'
+  - '[ermaozi] 🇭🇰 香港3|@ripaojiedian | 749ms'
+  - '[free18] 🇭🇰_香港 | 752ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1226ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
