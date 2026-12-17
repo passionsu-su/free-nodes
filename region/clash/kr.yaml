@@ -4,29 +4,88 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 991ms'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  encryption: none
+- type: ss
+  name: '[free18] 🇰🇷_韩国 (2) | 472ms'
+  server: 141.164.37.134
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: '[free18] 🇰🇷_韩国 (6) | 474ms'
+  server: 158.247.233.85
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇰🇷_韩国 | 597ms'
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇰🇷_韩国 (4) | 599ms'
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇰🇷_韩国 (5) | 611ms'
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 703ms'
   network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-    headers: {}
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1904ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: '[freeSub] D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48 | 2611ms'
+- type: vmess
+  name: '[free18] 🇰🇷_韩国 (3) | 724ms'
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 867ms'
   password: ''
   port: 1090
   server: 121.169.46.116
   skip-cert-verify: true
-  sub_tag: K001-260618
   type: socks5
-  udp: true
-  username: T2clM0QlM0Q6
+  username: ''
   x-toolall-mihomo: true
 proxy-groups:
 - name: AUTO
@@ -35,16 +94,26 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 991ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1904ms'
-  - '[freeSub] D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48 | 2611ms'
+  - '[free18] 🇰🇷_韩国 (2) | 472ms'
+  - '[free18] 🇰🇷_韩国 (6) | 474ms'
+  - '[free18] 🇰🇷_韩国 | 597ms'
+  - '[free18] 🇰🇷_韩国 (4) | 599ms'
+  - '[free18] 🇰🇷_韩国 (5) | 611ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 703ms'
+  - '[free18] 🇰🇷_韩国 (3) | 724ms'
+  - '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 867ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 991ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1904ms'
-  - '[freeSub] D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48 | 2611ms'
+  - '[free18] 🇰🇷_韩国 (2) | 472ms'
+  - '[free18] 🇰🇷_韩国 (6) | 474ms'
+  - '[free18] 🇰🇷_韩国 | 597ms'
+  - '[free18] 🇰🇷_韩国 (4) | 599ms'
+  - '[free18] 🇰🇷_韩国 (5) | 611ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 703ms'
+  - '[free18] 🇰🇷_韩国 (3) | 724ms'
+  - '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 867ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
