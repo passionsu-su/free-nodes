@@ -5,16 +5,7 @@ log-level: info
 ipv6: false
 proxies:
 - type: ss
-  name: '[free18] 🇹🇼_台湾 | 276ms'
-  server: 136.176.200.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇹🇼_台湾 (2) | 279ms'
+  name: '[free18] 🇹🇼_台湾 (2) | 457ms'
   server: 136.176.200.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -22,11 +13,26 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1311ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0266 | 74.15MB | 459ms'
+  server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 615ms'
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1053ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
-  sni: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
@@ -37,16 +43,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇹🇼_台湾 | 276ms'
-  - '[free18] 🇹🇼_台湾 (2) | 279ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1311ms'
+  - '[free18] 🇹🇼_台湾 (2) | 457ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0266 | 74.15MB | 459ms'
+  - '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 615ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1053ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇹🇼_台湾 | 276ms'
-  - '[free18] 🇹🇼_台湾 (2) | 279ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1311ms'
+  - '[free18] 🇹🇼_台湾 (2) | 457ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0266 | 74.15MB | 459ms'
+  - '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 615ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1053ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
