@@ -1,10 +1,10 @@
 # free-nodes
 
 <!-- AUTO-STATUS -->
-自动更新于 **2026-12-19 13:03（北京时间）**；候选 **1451**，mihomo 真连接测试通过 **841**，v2ray 分享链接 **687**。国内优选（到中国目标复测） **150**，中位延迟 **188ms**。每 8 小时运行一次；测试出口为 GitHub Actions 海外 Runner，国内连通性可能不同。
+自动更新于 **2026-12-19 22:08（北京时间）**；候选 **1417**，mihomo 真连接测试通过 **813**，v2ray 分享链接 **666**。国内优选（到中国目标复测） **150**，中位延迟 **220ms**。每 8 小时运行一次；测试出口为 GitHub Actions 海外 Runner，国内连通性可能不同。
 <!-- /AUTO-STATUS -->
 
-每日自动整理的公开免费节点订阅，按客户端分类。更新时间：2026-12-19 13:03（北京时间）
+每日自动整理的公开免费节点订阅，按客户端分类。更新时间：2026-12-19 22:08（北京时间）
 
 ## 客户端下载（官方地址）
 GitHub Releases 在国内打不开时，可在链接前加 `https://ghfast.top/` 下载。iOS 应用需非中国大陆区 Apple ID。
@@ -59,14 +59,14 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 ## iOS
 | 客户端 | 订阅/配置链接 | 节点 | 导入方式 |
 | --- | --- | --- | --- |
-| Shadowrocket 小火箭 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt | 687 | 右上角 + → 类型 Subscribe |
-| Surge | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/surge/surge.conf | 531 | 配置 → 从 URL 下载配置（仅 vmess/trojan/ss/hy2，Surge 不支持 vless） |
-| Surge（仅节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/surge/proxies.list | 531 | 策略组 policy-path 引用 |
-| Quantumult X 圈X | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/quantumultx/qx.txt | 539 | 节点 → 引用(订阅) → 添加 |
-| Stash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/stash/stash.yaml | 841 | 配置 → 从 URL 下载 |
-| Clash Mi | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clashmi/clashmi.yaml | 841 | 添加配置 → URL |
-| Loon | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/loon/loon.list | 546 | 节点 → 订阅节点 → 添加 |
-| sing-box(SFI) / Karing / Hiddify | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/singbox/singbox.json | 684 | 新建远程配置 |
+| Shadowrocket 小火箭 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt | 666 | 右上角 + → 类型 Subscribe |
+| Surge | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/surge/surge.conf | 513 | 配置 → 从 URL 下载配置（仅 vmess/trojan/ss/hy2，Surge 不支持 vless） |
+| Surge（仅节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/surge/proxies.list | 513 | 策略组 policy-path 引用 |
+| Quantumult X 圈X | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/quantumultx/qx.txt | 521 | 节点 → 引用(订阅) → 添加 |
+| Stash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/stash/stash.yaml | 813 | 配置 → 从 URL 下载 |
+| Clash Mi | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clashmi/clashmi.yaml | 813 | 添加配置 → URL |
+| Loon | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/loon/loon.list | 528 | 节点 → 订阅节点 → 添加 |
+| sing-box(SFI) / Karing / Hiddify | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/singbox/singbox.json | 661 | 新建远程配置 |
 
 ## 按地区订阅（小火箭 / v2rayNG / v2rayN / NekoBox 通用，已按延迟从低到高排序）
 <!-- REGION-TXT -->
@@ -74,12 +74,12 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | --- | --- | --- |
 | 香港 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/hk.txt | 3 |
 | 台湾 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/tw.txt | 2 |
-| 日本 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/jp.txt | 20 |
-| 新加坡 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/sg.txt | 15 |
+| 日本 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/jp.txt | 22 |
+| 新加坡 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/sg.txt | 13 |
 | 韩国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/kr.txt | 1 |
-| 美国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/us.txt | 242 |
-| 欧洲 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/eu.txt | 323 |
-| 其他 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/other.txt | 81 |
+| 美国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/us.txt | 222 |
+| 欧洲 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/eu.txt | 318 |
+| 其他 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/other.txt | 85 |
 <!-- /REGION-TXT -->
 
 每次推送前，所有节点都用 FlClash/Clash Verge 同款 mihomo 内核做真连接测试（经节点访问 generate_204），不通的直接删掉，按真实延迟排序（含 Hysteria2/TUIC）。测试发起于海外服务器，国内线路被墙的节点仍可能超时，导入后再在 App 里测一次。
@@ -90,7 +90,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | 格式 | 链接 | 节点 |
 | --- | --- | --- |
 | Clash YAML | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml | 150 |
-| base64 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt | 150 |
+| base64 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt | 145 |
 
 节点先经过 mihomo 真连接测试，再对中国大陆境内目标（connectivitycheck.platform.hicloud.com/generate_204）复测并按延迟排序。注意：测试仍发起于海外 Runner，测的是“节点→中国”这一段，不是“你→节点”；人在国内时优先用这个文件，导入后仍建议在 App 里再测一次。
 <!-- /CN-FEED -->
@@ -111,14 +111,14 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 <!-- REGION-CLASH -->
 | 地区 | 链接 | 节点 |
 | --- | --- | --- |
-| 香港 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/hk.yaml | 4 |
-| 台湾 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/tw.yaml | 3 |
-| 日本 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/jp.yaml | 26 |
-| 新加坡 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/sg.yaml | 23 |
-| 韩国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/kr.yaml | 3 |
-| 美国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/us.yaml | 273 |
-| 欧洲 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/eu.yaml | 373 |
-| 其他 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/other.yaml | 136 |
+| 香港 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/hk.yaml | 6 |
+| 台湾 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/tw.yaml | 2 |
+| 日本 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/jp.yaml | 27 |
+| 新加坡 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/sg.yaml | 22 |
+| 韩国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/kr.yaml | 2 |
+| 美国 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/us.yaml | 250 |
+| 欧洲 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/eu.yaml | 369 |
+| 其他 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/other.yaml | 135 |
 <!-- /REGION-CLASH -->
 
 注意：上面 region/*.txt 是 base64 格式，只能用于小火箭 / v2rayNG；Clash 系 App 请用 region/clash/*.yaml。
@@ -126,7 +126,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 ## 安卓 / 桌面
 | 客户端 | 链接 | 节点 |
 | --- | --- | --- |
-| Clash Verge / Clash Meta / FlClash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml | 841 |
+| Clash Verge / Clash Meta / FlClash | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml | 813 |
 | ⭐ Clash Meta 完整配置（分流+去广告+DNS+自动更新节点） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/meta.yaml | 同 all.yaml |
 | ⚡ 订阅生成器（仿 SubBoost：多订阅聚合、分流策略组、DNS 防泄漏、去广告/直连规则源自选与自定义，输出 YAML 或覆写脚本） | https://passionsu-su.github.io/free-nodes/sub/ | 浏览器打开，mihomo 内核客户端使用 |
 | 🧩 扩展脚本 / 覆写（可套在任意订阅上：去广告+DNS 防泄漏+绕过局域网+精准国内直连省流量） | https://passionsu-su.github.io/free-nodes/script/override.js | Clash Verge Rev / Clash Party / FlClash（mihomo 内核） |
@@ -136,7 +136,7 @@ raw.githubusercontent.com 在国内常被墙，导入报错时把链接前缀
 | ⭐ Shadowrocket 完整配置（iOS，导入为配置文件） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/meta.conf | Shadowrocket |
 | ⭐ Surge 完整配置（iOS/Mac） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/surge/meta.conf | Surge 5 |
 | v2rayNG 自定义路由（分流，配合 v2ray/all.txt 订阅） | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/routing.json | v2rayNG |
-| v2rayNG / v2rayN / NekoBox | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/all.txt | 687 |
+| v2rayNG / v2rayN / NekoBox | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/all.txt | 666 |
 | 明文链接 | https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/all_raw.txt | 139 |
 
 已过滤 fp=unsafe、内网/假节点；全部节点经 mihomo 内核真连接测试，只保留能用的（测试发起于海外服务器，不代表国内一定可连）。
@@ -152,15 +152,15 @@ clash/meta.yaml 是固定的完整配置：节点通过 proxy-provider 每 6 小
 
 | 来源 | 项目 | 格式 | 抓取 | 收录 | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| ermaozi | [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | Clash YAML | 382 | 382 | ✅ |
-| NoMoreWalls | [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) | Clash YAML | 322 | 0 | ✅ |
-| AutoMerge | [chengaopan/AutoMergePublicNodes](https://github.com/chengaopan/AutoMergePublicNodes) | Clash YAML | 327 | 30 | ✅ |
+| ermaozi | [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | Clash YAML | 381 | 381 | ✅ |
+| NoMoreWalls | [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) | Clash YAML | 323 | 0 | ✅ |
+| AutoMerge | [chengaopan/AutoMergePublicNodes](https://github.com/chengaopan/AutoMergePublicNodes) | Clash YAML | 323 | 0 | ✅ |
 | freeSub | [Ruk1ng001/freeSub](https://github.com/Ruk1ng001/freeSub) | Clash YAML | 476 | 461 | ✅ |
 | free18 | [free18/v2ray](https://github.com/free18/v2ray) | Clash YAML | 418 | 379 | ✅ |
-| zhuhaiuk | [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | Clash YAML | 31 | 27 | ✅ |
+| zhuhaiuk | [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | Clash YAML | 34 | 27 | ✅ |
 | Eternity | [mahdibland/ShadowsocksAggregator](https://github.com/mahdibland/ShadowsocksAggregator) | Clash YAML | 201 | 113 | ✅ |
-| Pawdroid | [Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers) | 分享链接/base64 | 20 | 19 | ✅ |
-| roosterkid | [roosterkid/openproxylist](https://github.com/roosterkid/openproxylist) | 分享链接/base64 | 150 | 40 | ✅ |
+| Pawdroid | [Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers) | 分享链接/base64 | 20 | 15 | ✅ |
+| roosterkid | [roosterkid/openproxylist](https://github.com/roosterkid/openproxylist) | 分享链接/base64 | 150 | 41 | ✅ |
 
 节点版权与可用性归原项目所有，如需移除请提 Issue。
 <!-- /SOURCES -->
