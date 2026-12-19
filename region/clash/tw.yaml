@@ -4,21 +4,36 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- type: ss
-  name: '[free18] 🇹🇼_台湾 | 271ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0237 | 78.394MB | 282ms'
   server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: '[free18] 🇹🇼_台湾 (2) | 284ms'
+  server: 136.176.200.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: true
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-5912 | 79.937MB | 274ms'
-  server: 136.176.200.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 741ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: '[NoMoreWalls] 🇹🇼TW_2|1.1MB/s | 746ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -26,14 +41,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[free18] 🇹🇼_台湾 | 271ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5912 | 79.937MB | 274ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0237 | 78.394MB | 282ms'
+  - '[free18] 🇹🇼_台湾 (2) | 284ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 741ms'
+  - '[NoMoreWalls] 🇹🇼TW_2|1.1MB/s | 746ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[free18] 🇹🇼_台湾 | 271ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5912 | 79.937MB | 274ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0237 | 78.394MB | 282ms'
+  - '[free18] 🇹🇼_台湾 (2) | 284ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 741ms'
+  - '[NoMoreWalls] 🇹🇼TW_2|1.1MB/s | 746ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
