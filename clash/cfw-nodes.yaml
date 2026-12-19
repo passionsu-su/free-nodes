@@ -28,43 +28,48 @@ dns:
   - https://223.5.5.5/dns-query
   - https://doh.pub/dns-query
 proxies:
-- type: ss
-  name: '[free18] 🇺🇸_美国 (123) | ⚡2878.7Mbps'
-  server: 185.155.103.9
+- name: '[ermaozi] 🇩🇪DE_2|1.5MB/s | ⚡2684.4Mbps'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡2332.8Mbps'
+  server: 45.86.51.18
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: ss
   cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5 | ⚡2113.6Mbps'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #8 | ⚡2034.4Mbps'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.169.132.9
+  type: ss
+- name: '[ermaozi] US_speednode_0027 | ⚡2007Mbps'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- type: vmess
-  name: '[free18] 🇺🇸_美国 (118) | ⚡2025.5Mbps'
-  server: 40.27.216.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡1940.9Mbps'
-  server: 45.86.51.18
+- name: '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1968.2Mbps'
+  server: 193.151.163.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: '[free18] 🇺🇸_美国 (186) | ⚡1945.7Mbps'
+  server: 40.27.216.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - type: vmess
-  name: '[free18] 🇺🇸_美国 (111) | ⚡1895Mbps'
+  name: '[free18] 🇺🇸_美国 (156) | ⚡1896.6Mbps'
   server: 40.27.216.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -74,53 +79,99 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1867.7Mbps'
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  skip-cert-verify: true
 - type: ss
-  name: '[free18] 🇨🇦_加拿大 (2) | ⚡1851.7Mbps'
-  server: 178.93.212.216
+  name: '[free18] 🇺🇸_美国 (177) | ⚡1829.3Mbps'
+  server: 40.27.216.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
 - alterId: 0
   cipher: auto
-  name: '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1847Mbps'
-  port: 11371
-  server: 64.50.179.6
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_799803cf | ⚡1806.6Mbps'
+  port: 1270
+  server: 178.93.212.224
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
 - type: ss
-  name: '[free18] 🇺🇸_美国 (105) | ⚡1778.9Mbps'
-  server: 40.27.216.9
+  name: '[free18] 🇨🇦_加拿大 (6) | ⚡1787.1Mbps'
+  server: 178.93.212.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: '[Pawdroid] 美国+ (3) | ⚡1786.6Mbps'
+  type: ss
+  server: 40.27.216.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸 美国 | USA #9 | ⚡1780.3Mbps'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
+- name: '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | ⚡1757.6Mbps'
+  type: vmess
+  server: 185.155.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
-  name: '[free18] 🇺🇸_美国 (99) | ⚡1754.4Mbps'
+  name: '[free18] 🇺🇸_美国 (176) | ⚡1757.4Mbps'
   server: 40.27.216.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
+- type: ss
+  name: '[free18] 🇨🇦_加拿大 (50) | ⚡1751Mbps'
+  server: 178.93.212.171
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '[zhuhaiuk] US - zhuhai.uk 02 | ⚡1742.5Mbps'
+  type: http
+  server: 3.224.225.34
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - type: vmess
-  name: '[free18] 🇺🇸_美国 (115) | ⚡1746.6Mbps'
-  server: 40.27.216.53
+  name: '[free18] 🇺🇸_美国 (161) | ⚡1725.1Mbps'
+  server: 40.27.216.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vmess
+  name: '[free18] 🇺🇸_美国 (180) | ⚡1723.5Mbps'
+  server: 40.27.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -129,80 +180,39 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇨🇦_加拿大 (16) | ⚡1720.8Mbps'
-  server: 178.93.212.171
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
 - alterId: 0
   cipher: auto
-  delay: 2644
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_40a03243 | ⚡1696.2Mbps'
-  network: tcp
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_49392c43 | ⚡1696Mbps'
   port: 11371
-  server: 178.93.212.168
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[NoMoreWalls] 🇺🇸 美国 | USA 5 | ⚡1695.4Mbps'
-  port: 1270
-  server: 40.27.216.26
-  servername: xmfhlpy.com
+  server: 178.93.212.51
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - type: ss
-  name: '[free18] 🇺🇸_美国 (119) | ⚡1679Mbps'
-  server: 40.27.216.81
+  name: '[free18] 🇺🇸_美国 (170) | ⚡1653.9Mbps'
+  server: 40.27.216.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇺🇸_美国 (97) | ⚡1674.8Mbps'
-  server: 40.27.216.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls] 🇺🇸 美国 | USA #25 | ⚡1656.4Mbps'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.251.18
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_31b5f6d6 | ⚡1642.6Mbps'
-  port: 11371
-  server: 178.93.212.123
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
+  skip-cert-verify: true
 - type: vmess
-  name: '[free18] 🇨🇦_加拿大 (7) | ⚡1627.4Mbps'
+  name: '[free18] 🇨🇦_加拿大 (37) | ⚡1621.9Mbps'
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (43) | ⚡1620.3Mbps'
   server: 178.93.212.177
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -212,200 +222,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇨🇦_加拿大 (40) | ⚡1625.3Mbps'
-  server: 178.93.212.225
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇨🇦_加拿大 (3) | ⚡1620.5Mbps'
-  server: 178.93.212.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_1b3eed18 | ⚡1618.4Mbps'
-  port: 1270
-  server: 178.93.212.125
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_31342701 | ⚡1557.6Mbps'
-  port: 11371
-  server: 178.93.212.195
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_579591ae | ⚡1528.8Mbps'
-  port: 11371
-  server: 178.93.212.222
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- type: vmess
-  name: '[free18] 🇺🇸_美国 (185) | ⚡1524.2Mbps'
-  server: 173.232.182.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇺🇸_美国 (116) | ⚡1517.6Mbps'
-  server: 40.27.216.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_f17d033a | ⚡1504Mbps'
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_46d8b8ee | ⚡1498Mbps'
-  port: 1270
-  server: 178.93.212.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- type: vmess
-  name: '[free18] 🇨🇦_加拿大 (61) | ⚡1493.9Mbps'
-  server: 178.93.212.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: '[roosterkid] 🏳[openproxylist.com] ss- | ⚡1484.3Mbps'
-  type: ss
-  server: 68.67.199.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- alterId: 0
-  cipher: auto
-  delay: 1829
-  name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_fb337da4 | ⚡1477Mbps'
-  network: tcp
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_4af97e21 | ⚡1465.8Mbps'
-  port: 1270
-  server: 178.93.212.98
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_d8e84ab5 | ⚡1464.5Mbps'
-  port: 11371
-  server: 178.93.212.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- type: ss
-  name: '[free18] 🇺🇸_美国 (61) | ⚡1463.6Mbps'
-  server: 68.67.199.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vmess
-  name: '[free18] 🇨🇦_加拿大 (67) | ⚡1453.2Mbps'
-  server: 178.93.212.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_45469c30 | ⚡1441.9Mbps'
-  port: 1270
-  server: 178.93.212.224
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_7aad6b2a | ⚡1416.1Mbps'
-  port: 1270
-  server: 178.93.212.170
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- name: '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1412.1Mbps'
+- name: '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1577.6Mbps'
   server: 207.210.125.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: '[free18] 🇨🇦_加拿大 (45) | ⚡1564.2Mbps'
+  server: 178.93.212.189
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: '[free18] 🇺🇸_美国 (160) | ⚡1560.8Mbps'
+  server: 40.27.216.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - type: vmess
-  name: '[free18] 🇨🇦_加拿大 (42) | ⚡1377.1Mbps'
+  name: '[free18] 🇨🇦_加拿大 (15) | ⚡1556.2Mbps'
   server: 178.93.212.150
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -415,30 +258,61 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: '[roosterkid] 🇨🇦[openproxylist.com] vmess-CA (2) | ⚡1331.2Mbps'
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  skip-cert-verify: true
 - alterId: 0
   cipher: auto
-  name: '[NoMoreWalls] 🇺🇸 美国 | USA 13 | ⚡1323.5Mbps'
+  name: '[ermaozi] 🇨🇦 加拿大 | CAN 3 | ⚡1550Mbps'
   port: 11371
-  server: 173.232.182.168
+  server: 178.93.212.114
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  name: '[free18] 🇨🇦_加拿大 (7) | ⚡1545.5Mbps'
+  server: 178.93.212.108
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_60aecd45 | ⚡1543Mbps'
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- type: ss
+  name: '[free18] 🇨🇦_加拿大 (21) | ⚡1542.4Mbps'
+  server: 178.93.212.135
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '[zhuhaiuk] CA - zhuhai.uk 03 | ⚡1539.8Mbps'
+  type: vmess
+  server: 178.93.212.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
 - type: vmess
-  name: '[free18] 🇺🇸_美国 (184) | ⚡1310.4Mbps'
-  server: 173.232.182.150
+  name: '[free18] 🇺🇸_美国 (166) | ⚡1511.4Mbps'
+  server: 40.27.216.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -447,274 +321,373 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
 - type: ss
-  name: '[free18] 🇨🇦_加拿大 | ⚡1309Mbps'
-  server: 178.93.212.27
+  name: '[free18] 🇨🇦_加拿大 (4) | ⚡1511.2Mbps'
+  server: 178.93.212.225
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (14) | ⚡1510.2Mbps'
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
 - type: ss
-  name: '[free18] 🇨🇦_加拿大 (24) | ⚡1286.8Mbps'
-  server: 178.93.212.144
+  name: '[free18] 🇨🇦_加拿大 (33) | ⚡1498.1Mbps'
+  server: 178.93.212.234
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-176.116.32.18-0142 | 188.669MB | ⚡1270.2Mbps'
-  server: 176.116.32.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-92.113.194.9-0153 | 195.027MB | ⚡1243.8Mbps'
-  server: 92.113.194.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-152.233.17.88-0132 | 147.922MB | ⚡1235.5Mbps'
-  server: 152.233.17.88
+  skip-cert-verify: true
+- name: '[Eternity] 🇺🇸US-152.233.17.98-0137 | 153.005MB | ⚡1482.6Mbps'
+  server: 152.233.17.98
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
-  name: '[free18] 🇨🇦_加拿大 (4) | ⚡1226.7Mbps'
-  server: 178.93.212.99
+  name: '[free18] 🇨🇦_加拿大 (8) | ⚡1472.3Mbps'
+  server: 178.93.212.162
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 29ms'
-  server: 172.111.38.72
+  skip-cert-verify: true
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (63) | ⚡1463Mbps'
+  server: 178.93.212.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: true
+- name: '[ermaozi] 🇺🇸 美国 | USA 2 | ⚡1453.6Mbps'
+  server: 68.67.199.222
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_b9a9ae4a | ⚡1449.1Mbps'
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_734c6533 | ⚡1442.3Mbps'
+  port: 11371
+  server: 178.93.212.132
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1441.8Mbps'
+  server: 68.67.199.225
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 31ms'
-  server: 23.154.136.130
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
-  name: '[free18] 🇺🇸_美国 (71) | 40ms'
-  server: 172.111.38.206
+  name: '[free18] 🇨🇦_加拿大 (66) | ⚡1441.2Mbps'
+  server: 178.93.212.207
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  delay: 1492
+  name: '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_a5bee0f3 | ⚡1436.2Mbps'
+  network: tcp
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls] 🇺🇸[www.v2nodes.com] ss-US-1626... #4 | 2000ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.113
-  type: ss
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- name: '[Pawdroid] 乌克兰 V2CROSS.COM | ⚡1403.7Mbps'
+  type: vmess
+  server: 178.93.212.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
-  name: '[free18] 🇺🇸_美国 (139) | 38ms'
-  server: 172.111.38.103
+  name: '[free18] 🇺🇸_美国 (57) | ⚡1402.4Mbps'
+  server: 68.67.199.90
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
 - type: ss
-  name: '[free18] 🇺🇸_美国 (106) | 61ms'
-  server: 38.86.135.112
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 30ms'
-  server: 172.111.38.69
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 34ms'
-  server: 172.111.38.143
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: '[free18] 🇺🇸_美国 (123) | 66ms'
-  server: 185.155.103.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: '[free18] 🇺🇸_美国 (80) | 33ms'
+  name: '[free18] 🇺🇸_美国 (74) | 32ms'
   server: 172.111.38.237
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
-- name: '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 31ms'
-  server: 38.107.226.107
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #14 | 34ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.94
+  type: ss
 - type: ss
-  name: '[free18] 🇺🇸_美国 (133) | 387ms'
-  server: 23.175.145.150
+  name: '[free18] 🇺🇸_美国 (65) | 339ms'
+  server: 172.111.38.206
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 31ms'
+  server: 172.111.38.143
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-142.202.49.107-0324 | 39.599MB | 36ms'
+  server: 142.202.49.107
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 29ms'
+  server: 38.107.226.107
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 39ms'
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 28ms'
+  server: 23.154.136.130
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 33ms'
+  server: 172.111.38.69
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #7 | 34ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.113
+  type: ss
+- type: ss
+  name: '[free18] 🇺🇸_美国 (21) | 72ms'
+  server: 169.197.141.29
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: ss
+  name: '[free18] 🇺🇸_美国 (78) | 66ms'
+  server: 169.197.141.8
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '[Eternity] 🇺🇸US-216.106.183.96-0285 | 30.229MB | 62ms'
+  server: 216.106.183.96
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | 71ms'
+  type: vmess
+  server: 185.155.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - FALLBACK
-  - '[free18] 🇺🇸_美国 (123) | ⚡2878.7Mbps'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5 | ⚡2113.6Mbps'
-  - '[free18] 🇺🇸_美国 (118) | ⚡2025.5Mbps'
-  - '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡1940.9Mbps'
-  - '[free18] 🇺🇸_美国 (111) | ⚡1895Mbps'
-  - '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1867.7Mbps'
-  - '[free18] 🇨🇦_加拿大 (2) | ⚡1851.7Mbps'
-  - '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1847Mbps'
-  - '[free18] 🇺🇸_美国 (105) | ⚡1778.9Mbps'
-  - '[free18] 🇺🇸_美国 (99) | ⚡1754.4Mbps'
-  - '[free18] 🇺🇸_美国 (115) | ⚡1746.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (16) | ⚡1720.8Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_40a03243 | ⚡1696.2Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA 5 | ⚡1695.4Mbps'
-  - '[free18] 🇺🇸_美国 (119) | ⚡1679Mbps'
-  - '[free18] 🇺🇸_美国 (97) | ⚡1674.8Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA #25 | ⚡1656.4Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_31b5f6d6 | ⚡1642.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (7) | ⚡1627.4Mbps'
-  - '[free18] 🇨🇦_加拿大 (40) | ⚡1625.3Mbps'
-  - '[free18] 🇨🇦_加拿大 (3) | ⚡1620.5Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_1b3eed18 | ⚡1618.4Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_31342701 | ⚡1557.6Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_579591ae | ⚡1528.8Mbps'
-  - '[free18] 🇺🇸_美国 (185) | ⚡1524.2Mbps'
-  - '[free18] 🇺🇸_美国 (116) | ⚡1517.6Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_f17d033a | ⚡1504Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_46d8b8ee | ⚡1498Mbps'
-  - '[free18] 🇨🇦_加拿大 (61) | ⚡1493.9Mbps'
-  - '[roosterkid] 🏳[openproxylist.com] ss- | ⚡1484.3Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_fb337da4 | ⚡1477Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_4af97e21 | ⚡1465.8Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_d8e84ab5 | ⚡1464.5Mbps'
-  - '[free18] 🇺🇸_美国 (61) | ⚡1463.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (67) | ⚡1453.2Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_45469c30 | ⚡1441.9Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_7aad6b2a | ⚡1416.1Mbps'
-  - '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1412.1Mbps'
-  - '[free18] 🇨🇦_加拿大 (42) | ⚡1377.1Mbps'
-  - '[roosterkid] 🇨🇦[openproxylist.com] vmess-CA (2) | ⚡1331.2Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA 13 | ⚡1323.5Mbps'
-  - '[free18] 🇺🇸_美国 (184) | ⚡1310.4Mbps'
-  - '[free18] 🇨🇦_加拿大 | ⚡1309Mbps'
-  - '[free18] 🇨🇦_加拿大 (24) | ⚡1286.8Mbps'
-  - '[Eternity] 🇺🇸US-176.116.32.18-0142 | 188.669MB | ⚡1270.2Mbps'
-  - '[Eternity] 🇺🇸US-92.113.194.9-0153 | 195.027MB | ⚡1243.8Mbps'
-  - '[Eternity] 🇺🇸US-152.233.17.88-0132 | 147.922MB | ⚡1235.5Mbps'
-  - '[free18] 🇨🇦_加拿大 (4) | ⚡1226.7Mbps'
-  - '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 29ms'
-  - '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 31ms'
-  - '[free18] 🇺🇸_美国 (71) | 40ms'
-  - '[NoMoreWalls] 🇺🇸[www.v2nodes.com] ss-US-1626... #4 | 2000ms'
-  - '[free18] 🇺🇸_美国 (139) | 38ms'
-  - '[free18] 🇺🇸_美国 (106) | 61ms'
-  - '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 30ms'
-  - '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 34ms'
-  - '[free18] 🇺🇸_美国 (123) | 66ms'
-  - '[free18] 🇺🇸_美国 (80) | 33ms'
-  - '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 31ms'
-  - '[free18] 🇺🇸_美国 (133) | 387ms'
+  - '[ermaozi] 🇩🇪DE_2|1.5MB/s | ⚡2684.4Mbps'
+  - '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡2332.8Mbps'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #8 | ⚡2034.4Mbps'
+  - '[ermaozi] US_speednode_0027 | ⚡2007Mbps'
+  - '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1968.2Mbps'
+  - '[free18] 🇺🇸_美国 (186) | ⚡1945.7Mbps'
+  - '[free18] 🇺🇸_美国 (156) | ⚡1896.6Mbps'
+  - '[free18] 🇺🇸_美国 (177) | ⚡1829.3Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_799803cf | ⚡1806.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (6) | ⚡1787.1Mbps'
+  - '[Pawdroid] 美国+ (3) | ⚡1786.6Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA #9 | ⚡1780.3Mbps'
+  - '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | ⚡1757.6Mbps'
+  - '[free18] 🇺🇸_美国 (176) | ⚡1757.4Mbps'
+  - '[free18] 🇨🇦_加拿大 (50) | ⚡1751Mbps'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | ⚡1742.5Mbps'
+  - '[free18] 🇺🇸_美国 (161) | ⚡1725.1Mbps'
+  - '[free18] 🇺🇸_美国 (180) | ⚡1723.5Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_49392c43 | ⚡1696Mbps'
+  - '[free18] 🇺🇸_美国 (170) | ⚡1653.9Mbps'
+  - '[free18] 🇨🇦_加拿大 (37) | ⚡1621.9Mbps'
+  - '[free18] 🇨🇦_加拿大 (43) | ⚡1620.3Mbps'
+  - '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1577.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (45) | ⚡1564.2Mbps'
+  - '[free18] 🇺🇸_美国 (160) | ⚡1560.8Mbps'
+  - '[free18] 🇨🇦_加拿大 (15) | ⚡1556.2Mbps'
+  - '[ermaozi] 🇨🇦 加拿大 | CAN 3 | ⚡1550Mbps'
+  - '[free18] 🇨🇦_加拿大 (7) | ⚡1545.5Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_60aecd45 | ⚡1543Mbps'
+  - '[free18] 🇨🇦_加拿大 (21) | ⚡1542.4Mbps'
+  - '[zhuhaiuk] CA - zhuhai.uk 03 | ⚡1539.8Mbps'
+  - '[free18] 🇺🇸_美国 (166) | ⚡1511.4Mbps'
+  - '[free18] 🇨🇦_加拿大 (4) | ⚡1511.2Mbps'
+  - '[free18] 🇨🇦_加拿大 (14) | ⚡1510.2Mbps'
+  - '[free18] 🇨🇦_加拿大 (33) | ⚡1498.1Mbps'
+  - '[Eternity] 🇺🇸US-152.233.17.98-0137 | 153.005MB | ⚡1482.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (8) | ⚡1472.3Mbps'
+  - '[free18] 🇨🇦_加拿大 (63) | ⚡1463Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA 2 | ⚡1453.6Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_b9a9ae4a | ⚡1449.1Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_734c6533 | ⚡1442.3Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1441.8Mbps'
+  - '[free18] 🇨🇦_加拿大 (66) | ⚡1441.2Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_a5bee0f3 | ⚡1436.2Mbps'
+  - '[Pawdroid] 乌克兰 V2CROSS.COM | ⚡1403.7Mbps'
+  - '[free18] 🇺🇸_美国 (57) | ⚡1402.4Mbps'
+  - '[free18] 🇺🇸_美国 (74) | 32ms'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #14 | 34ms'
+  - '[free18] 🇺🇸_美国 (65) | 339ms'
+  - '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 31ms'
+  - '[Eternity] 🇺🇸US-142.202.49.107-0324 | 39.599MB | 36ms'
+  - '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 29ms'
+  - '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 39ms'
+  - '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 28ms'
+  - '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 33ms'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #7 | 34ms'
+  - '[free18] 🇺🇸_美国 (21) | 72ms'
+  - '[free18] 🇺🇸_美国 (78) | 66ms'
+  - '[Eternity] 🇺🇸US-216.106.183.96-0285 | 30.229MB | 62ms'
+  - '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | 71ms'
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - '[free18] 🇺🇸_美国 (123) | ⚡2878.7Mbps'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5 | ⚡2113.6Mbps'
-  - '[free18] 🇺🇸_美国 (118) | ⚡2025.5Mbps'
-  - '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡1940.9Mbps'
-  - '[free18] 🇺🇸_美国 (111) | ⚡1895Mbps'
-  - '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1867.7Mbps'
-  - '[free18] 🇨🇦_加拿大 (2) | ⚡1851.7Mbps'
-  - '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1847Mbps'
-  - '[free18] 🇺🇸_美国 (105) | ⚡1778.9Mbps'
-  - '[free18] 🇺🇸_美国 (99) | ⚡1754.4Mbps'
-  - '[free18] 🇺🇸_美国 (115) | ⚡1746.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (16) | ⚡1720.8Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_40a03243 | ⚡1696.2Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA 5 | ⚡1695.4Mbps'
-  - '[free18] 🇺🇸_美国 (119) | ⚡1679Mbps'
-  - '[free18] 🇺🇸_美国 (97) | ⚡1674.8Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA #25 | ⚡1656.4Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_31b5f6d6 | ⚡1642.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (7) | ⚡1627.4Mbps'
-  - '[free18] 🇨🇦_加拿大 (40) | ⚡1625.3Mbps'
-  - '[free18] 🇨🇦_加拿大 (3) | ⚡1620.5Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_1b3eed18 | ⚡1618.4Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_31342701 | ⚡1557.6Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_579591ae | ⚡1528.8Mbps'
-  - '[free18] 🇺🇸_美国 (185) | ⚡1524.2Mbps'
-  - '[free18] 🇺🇸_美国 (116) | ⚡1517.6Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_f17d033a | ⚡1504Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_46d8b8ee | ⚡1498Mbps'
-  - '[free18] 🇨🇦_加拿大 (61) | ⚡1493.9Mbps'
-  - '[roosterkid] 🏳[openproxylist.com] ss- | ⚡1484.3Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_fb337da4 | ⚡1477Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_4af97e21 | ⚡1465.8Mbps'
-  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_d8e84ab5 | ⚡1464.5Mbps'
-  - '[free18] 🇺🇸_美国 (61) | ⚡1463.6Mbps'
-  - '[free18] 🇨🇦_加拿大 (67) | ⚡1453.2Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_45469c30 | ⚡1441.9Mbps'
-  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_7aad6b2a | ⚡1416.1Mbps'
-  - '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1412.1Mbps'
-  - '[free18] 🇨🇦_加拿大 (42) | ⚡1377.1Mbps'
-  - '[roosterkid] 🇨🇦[openproxylist.com] vmess-CA (2) | ⚡1331.2Mbps'
-  - '[NoMoreWalls] 🇺🇸 美国 | USA 13 | ⚡1323.5Mbps'
-  - '[free18] 🇺🇸_美国 (184) | ⚡1310.4Mbps'
-  - '[free18] 🇨🇦_加拿大 | ⚡1309Mbps'
-  - '[free18] 🇨🇦_加拿大 (24) | ⚡1286.8Mbps'
-  - '[Eternity] 🇺🇸US-176.116.32.18-0142 | 188.669MB | ⚡1270.2Mbps'
-  - '[Eternity] 🇺🇸US-92.113.194.9-0153 | 195.027MB | ⚡1243.8Mbps'
-  - '[Eternity] 🇺🇸US-152.233.17.88-0132 | 147.922MB | ⚡1235.5Mbps'
-  - '[free18] 🇨🇦_加拿大 (4) | ⚡1226.7Mbps'
-  - '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 29ms'
-  - '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 31ms'
-  - '[free18] 🇺🇸_美国 (71) | 40ms'
-  - '[NoMoreWalls] 🇺🇸[www.v2nodes.com] ss-US-1626... #4 | 2000ms'
-  - '[free18] 🇺🇸_美国 (139) | 38ms'
-  - '[free18] 🇺🇸_美国 (106) | 61ms'
-  - '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 30ms'
-  - '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 34ms'
-  - '[free18] 🇺🇸_美国 (123) | 66ms'
-  - '[free18] 🇺🇸_美国 (80) | 33ms'
-  - '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 31ms'
-  - '[free18] 🇺🇸_美国 (133) | 387ms'
+  - '[ermaozi] 🇩🇪DE_2|1.5MB/s | ⚡2684.4Mbps'
+  - '[Eternity] 🇺🇸US-45.86.51.18-0139 | 162.454MB | ⚡2332.8Mbps'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #8 | ⚡2034.4Mbps'
+  - '[ermaozi] US_speednode_0027 | ⚡2007Mbps'
+  - '[Eternity] 🇺🇸US-193.151.163.18-0140 | 218.394MB | ⚡1968.2Mbps'
+  - '[free18] 🇺🇸_美国 (186) | ⚡1945.7Mbps'
+  - '[free18] 🇺🇸_美国 (156) | ⚡1896.6Mbps'
+  - '[free18] 🇺🇸_美国 (177) | ⚡1829.3Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_799803cf | ⚡1806.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (6) | ⚡1787.1Mbps'
+  - '[Pawdroid] 美国+ (3) | ⚡1786.6Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA #9 | ⚡1780.3Mbps'
+  - '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | ⚡1757.6Mbps'
+  - '[free18] 🇺🇸_美国 (176) | ⚡1757.4Mbps'
+  - '[free18] 🇨🇦_加拿大 (50) | ⚡1751Mbps'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | ⚡1742.5Mbps'
+  - '[free18] 🇺🇸_美国 (161) | ⚡1725.1Mbps'
+  - '[free18] 🇺🇸_美国 (180) | ⚡1723.5Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_49392c43 | ⚡1696Mbps'
+  - '[free18] 🇺🇸_美国 (170) | ⚡1653.9Mbps'
+  - '[free18] 🇨🇦_加拿大 (37) | ⚡1621.9Mbps'
+  - '[free18] 🇨🇦_加拿大 (43) | ⚡1620.3Mbps'
+  - '[Eternity] 🇺🇸US-207.210.125.36-0149 | 123.994MB | ⚡1577.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (45) | ⚡1564.2Mbps'
+  - '[free18] 🇺🇸_美国 (160) | ⚡1560.8Mbps'
+  - '[free18] 🇨🇦_加拿大 (15) | ⚡1556.2Mbps'
+  - '[ermaozi] 🇨🇦 加拿大 | CAN 3 | ⚡1550Mbps'
+  - '[free18] 🇨🇦_加拿大 (7) | ⚡1545.5Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_60aecd45 | ⚡1543Mbps'
+  - '[free18] 🇨🇦_加拿大 (21) | ⚡1542.4Mbps'
+  - '[zhuhaiuk] CA - zhuhai.uk 03 | ⚡1539.8Mbps'
+  - '[free18] 🇺🇸_美国 (166) | ⚡1511.4Mbps'
+  - '[free18] 🇨🇦_加拿大 (4) | ⚡1511.2Mbps'
+  - '[free18] 🇨🇦_加拿大 (14) | ⚡1510.2Mbps'
+  - '[free18] 🇨🇦_加拿大 (33) | ⚡1498.1Mbps'
+  - '[Eternity] 🇺🇸US-152.233.17.98-0137 | 153.005MB | ⚡1482.6Mbps'
+  - '[free18] 🇨🇦_加拿大 (8) | ⚡1472.3Mbps'
+  - '[free18] 🇨🇦_加拿大 (63) | ⚡1463Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA 2 | ⚡1453.6Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_b9a9ae4a | ⚡1449.1Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_734c6533 | ⚡1442.3Mbps'
+  - '[ermaozi] 🇺🇸 美国 | USA 4 | ⚡1441.8Mbps'
+  - '[free18] 🇨🇦_加拿大 (66) | ⚡1441.2Mbps'
+  - '[freeSub] C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_a5bee0f3 | ⚡1436.2Mbps'
+  - '[Pawdroid] 乌克兰 V2CROSS.COM | ⚡1403.7Mbps'
+  - '[free18] 🇺🇸_美国 (57) | ⚡1402.4Mbps'
+  - '[free18] 🇺🇸_美国 (74) | 32ms'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #14 | 34ms'
+  - '[free18] 🇺🇸_美国 (65) | 339ms'
+  - '[Eternity] 🇺🇸US-172.111.38.143-0314 | 30.088MB | 31ms'
+  - '[Eternity] 🇺🇸US-142.202.49.107-0324 | 39.599MB | 36ms'
+  - '[Eternity] 🇺🇸US-38.107.226.107-0326 | 35.198MB | 29ms'
+  - '[Eternity] 🇺🇸US-172.111.38.72-0245 | 45.073MB | 39ms'
+  - '[Eternity] 🇺🇸US-23.154.136.130-0237 | 38.737MB | 28ms'
+  - '[Eternity] 🇺🇸US-172.111.38.69-0248 | 40.225MB | 33ms'
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1626... #7 | 34ms'
+  - '[free18] 🇺🇸_美国 (21) | 72ms'
+  - '[free18] 🇺🇸_美国 (78) | 66ms'
+  - '[Eternity] 🇺🇸US-216.106.183.96-0285 | 30.229MB | 62ms'
+  - '[roosterkid] 🇺🇸[openproxylist.com] vmess-US (7) | 71ms'
 - name: FALLBACK
   type: fallback
   url: http://www.gstatic.com/generate_204
