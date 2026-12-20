@@ -5,52 +5,17 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 448ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 626ms'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 634ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- type: trojan
-  name: '[free18] 🇭🇰_香港 (5) | 599ms'
-  server: 185.14.47.138
-  port: 443
-  password: UX82473651
-  udp: true
-  tls: true
-  servername: peaceful-lamprey.otter826.click
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- type: vless
-  name: '[free18] 🇭🇰_香港 | 601ms'
-  server: 151.247.44.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: trojan
-  name: '[free18] 🇭🇰_香港 (4) | 654ms'
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  tls: true
-  servername: peaceful-lamprey.otter826.click
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 976ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -58,20 +23,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 448ms'
-  - '[free18] 🇭🇰_香港 (5) | 599ms'
-  - '[free18] 🇭🇰_香港 | 601ms'
-  - '[free18] 🇭🇰_香港 (4) | 654ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 976ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 626ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 634ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 448ms'
-  - '[free18] 🇭🇰_香港 (5) | 599ms'
-  - '[free18] 🇭🇰_香港 | 601ms'
-  - '[free18] 🇭🇰_香港 (4) | 654ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 976ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 626ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 634ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
