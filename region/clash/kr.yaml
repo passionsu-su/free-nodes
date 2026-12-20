@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 648ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 709ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,14 +13,31 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 843ms'
-  password: ''
-  port: 1090
-  server: 121.169.46.116
-  skip-cert-verify: true
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 754ms'
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 816ms'
   type: socks5
-  username: ''
-  x-toolall-mihomo: true
+  server: 121.169.46.116
+  port: 1090
+  username: VDJjbE0wUWxNMFE2Og
+  password: VDJjbE0wUWxNMFE2Og
+- type: vmess
+  name: '[free18] 🇰🇷_韩国 | 3842ms'
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -28,14 +45,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 648ms'
-  - '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 843ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 709ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 754ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 816ms'
+  - '[free18] 🇰🇷_韩国 | 3842ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 648ms'
-  - '[freeSub] D🔴🇰🇷hos[📺]_dokng.com_f7be86c8 | 843ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 709ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 754ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 816ms'
+  - '[free18] 🇰🇷_韩国 | 3842ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
