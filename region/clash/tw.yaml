@@ -4,22 +4,31 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.9-5485 | 76.502MB | 430ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0268 | 83.724MB | 327ms'
   server: 136.176.200.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-0264 | 75.975MB | 434ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0286 | 82.091MB | 328ms'
   server: 136.176.200.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1699ms'
+- name: '[ermaozi] 🇹🇼TW_2|1.3MB/s | 837ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1811ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
+  sni: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
@@ -30,16 +39,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.9-5485 | 76.502MB | 430ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0264 | 75.975MB | 434ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1699ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0268 | 83.724MB | 327ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0286 | 82.091MB | 328ms'
+  - '[ermaozi] 🇹🇼TW_2|1.3MB/s | 837ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1811ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.9-5485 | 76.502MB | 430ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0264 | 75.975MB | 434ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1699ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0268 | 83.724MB | 327ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0286 | 82.091MB | 328ms'
+  - '[ermaozi] 🇹🇼TW_2|1.3MB/s | 837ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1811ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

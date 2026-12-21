@@ -5,23 +5,43 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 672ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 857ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
   port: 3443
   server: 38.207.142.92
   type: ss
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1345ms'
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
+  server: 8.217.1.203
+  port: 8443
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   type: socks5
   username: socks
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -29,16 +49,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 672ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 857ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1345ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 672ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 857ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1345ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
