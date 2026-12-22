@@ -6,3 +6,7 @@ Windows self-hosted runner 辅助文件（经 jsDelivr 分发，国内可下载�
 
 管理员 PowerShell 一行执行：
 iwr https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@tools/setup.ps1 -OutFile $env:TEMP\s.ps1; powershell -ep bypass -f $env:TEMP\s.ps1
+
+
+云电脑重置后重装 runner（含上面两步，运行中粘贴注册令牌）：
+iwr https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@tools/install-runner.ps1 -OutFile $env:TEMP\ir.ps1; powershell -ep bypass -f $env:TEMP\ir.ps1
