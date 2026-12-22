@@ -5,18 +5,17 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 663ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 571ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #2 | 1051ms'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- name: '[ermaozi] 🇮🇳 印度 | IND #1 | 1197ms'
+- name: '[ermaozi] 🇭🇰HK_3|2.4MB/s | 740ms'
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+- name: '[ermaozi] 🇮🇳 印度 | IND #1 | 1065ms'
   password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
   port: 55619
   server: 152.175.12.244
@@ -24,7 +23,13 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '[zhuhaiuk] HK - zhuhai.uk | 1208ms'
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1269ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: '[zhuhaiuk] HK - zhuhai.uk | 3152ms'
   type: socks5
   server: 47.242.19.215
   port: 8899
@@ -37,18 +42,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 663ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #2 | 1051ms'
-  - '[ermaozi] 🇮🇳 印度 | IND #1 | 1197ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1208ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 571ms'
+  - '[ermaozi] 🇭🇰HK_3|2.4MB/s | 740ms'
+  - '[ermaozi] 🇮🇳 印度 | IND #1 | 1065ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1269ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 3152ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 663ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #2 | 1051ms'
-  - '[ermaozi] 🇮🇳 印度 | IND #1 | 1197ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1208ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 571ms'
+  - '[ermaozi] 🇭🇰HK_3|2.4MB/s | 740ms'
+  - '[ermaozi] 🇮🇳 印度 | IND #1 | 1065ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1269ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 3152ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
