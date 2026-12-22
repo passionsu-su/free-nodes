@@ -5,18 +5,22 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 682ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 840ms'
+  type: vless
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /adac6223
+    headers: {}
+- name: '[ermaozi] 🇭🇰 香港 | HKG 8 | 857ms'
   server: 8.217.1.203
   port: 8443
   type: vless
@@ -30,18 +34,32 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
+- name: '[NoMoreWalls] 🇮🇳 印度 | IND #1 | 1238ms'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1339ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   type: socks5
   username: socks
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1524ms'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_c7ff13cd | 1769ms'
+  password: '888888'
+  port: 5555
+  server: 8.210.165.193
   type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
+  username: '888888'
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,20 +67,24 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 682ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 840ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 8 | 857ms'
+  - '[NoMoreWalls] 🇮🇳 印度 | IND #1 | 1238ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1339ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1524ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_c7ff13cd | 1769ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 495ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 507ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 674ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1068ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1712ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 682ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 840ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 8 | 857ms'
+  - '[NoMoreWalls] 🇮🇳 印度 | IND #1 | 1238ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1339ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1524ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_c7ff13cd | 1769ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
