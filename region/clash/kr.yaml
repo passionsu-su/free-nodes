@@ -4,7 +4,15 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 649ms'
+- name: '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 920ms'
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_418b38c8 | 1003ms'
+  port: 1090
+  server: 121.169.46.116
+  type: socks5
+- name: '[ermaozi] 🏳[www.v2nodes.com] vless- #3 | 1042ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,15 +21,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 798ms'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: T2clM0QlM0Q6
-- name: '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 1087ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -29,16 +28,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 649ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 798ms'
-  - '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 1087ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 920ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_418b38c8 | 1003ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #3 | 1042ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 649ms'
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 798ms'
-  - '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 1087ms'
+  - '[freeSub] U⚪🏳️ukn_dokng.com_e6634bb5 | 920ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_418b38c8 | 1003ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #3 | 1042ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
