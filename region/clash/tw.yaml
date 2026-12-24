@@ -4,40 +4,25 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 409ms'
-  server: 136.176.200.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 410ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 392ms'
   server: 136.176.200.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[NoMoreWalls] 🇹🇼TW_1|2.7MB/s | 941ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 476ms'
+  server: 136.176.200.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 3546ms'
   password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: '[ermaozi] 🇹🇼 🇨🇳 台湾 | TWN | 1970ms'
-  server: tw.wuotanz.xyz
-  port: 443
-  type: trojan
-  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
-  sni: tw.wuotanz.xyz
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: tw.wuotanz.xyz
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -45,18 +30,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 409ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 410ms'
-  - '[NoMoreWalls] 🇹🇼TW_1|2.7MB/s | 941ms'
-  - '[ermaozi] 🇹🇼 🇨🇳 台湾 | TWN | 1970ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 392ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 476ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 3546ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 409ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 410ms'
-  - '[NoMoreWalls] 🇹🇼TW_1|2.7MB/s | 941ms'
-  - '[ermaozi] 🇹🇼 🇨🇳 台湾 | TWN | 1970ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0222 | 70.902MB | 392ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0220 | 87.357MB | 476ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 3546ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

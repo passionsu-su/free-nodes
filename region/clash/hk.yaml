@@ -5,50 +5,23 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 572ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 577ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[NoMoreWalls] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 719ms'
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 832ms'
-  server: 103.73.67.112
-  port: 8402
-  type: hysteria2
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  auth: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  skip-cert-verify: true
-- name: '[zhuhaiuk] HK - zhuhai.uk | 1075ms'
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1087ms'
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
-- name: '[roosterkid] 🇮🇳[openproxylist.com] trojan-IN | 1111ms'
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  sni: www.biliimg.com
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1137ms'
+  type: http
+  server: 202.85.53.25
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: '[freeSub] D🔴🇭🇰hos_dokng.com_7c4ba016 | 1815ms'
-  password: '123'
-  port: 8888
-  server: 47.243.225.10
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1205ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
   type: socks5
-  username: '123'
+  username: socks
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -56,24 +29,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 572ms'
-  - '[NoMoreWalls] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 719ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 832ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1075ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1087ms'
-  - '[roosterkid] 🇮🇳[openproxylist.com] trojan-IN | 1111ms'
-  - '[freeSub] D🔴🇭🇰hos_dokng.com_7c4ba016 | 1815ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 577ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1137ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1205ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 572ms'
-  - '[NoMoreWalls] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 719ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 832ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1075ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1087ms'
-  - '[roosterkid] 🇮🇳[openproxylist.com] trojan-IN | 1111ms'
-  - '[freeSub] D🔴🇭🇰hos_dokng.com_7c4ba016 | 1815ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 577ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1137ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1205ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
