@@ -4,38 +4,64 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- client-fingerprint: chrome
+  name: '[NoMoreWalls] 🇸🇬 新加坡 | SGP #7 | 423ms'
+  network: ws
+  port: 443
+  server: 104.18.40.199
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '[Eternity] 🇸🇬SG-158.173.142.209-5742 | 69.623MB | 665ms'
+  server: 158.173.142.209
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 672ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 667ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 673ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 675ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 671ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 680ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 676ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- name: '[Eternity] 🇸🇬SG-149.88.106.73-5836 | 64.502MB | 681ms'
+  server: 149.88.106.73
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 682ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
-- name: '[ermaozi] @OutlineReleasedKey #3 | 937ms'
+- name: '[ermaozi] @OutlineReleasedKey #3 | 938ms'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1127ms'
+- name: '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1128ms'
   port: 9443
   server: 149.88.99.209
   skip-cert-verify: true
@@ -43,70 +69,118 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: '[zhuhaiuk] SG - zhuhai.uk 02 | 1309ms'
-  type: http
-  server: 82.102.25.50
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[NoMoreWalls] 🇸🇬 新加坡 | SGP #4 | 1190ms'
+  network: ws
   port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
   tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1338ms'
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1348ms'
   password: c0a34a
   port: 62000
   server: 66.80.2.252
   type: socks5
   username: usereb7d
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1379ms'
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1387ms'
   port: 443
   server: 154.26.139.23
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1402ms'
-  port: 443
-  server: 154.26.138.233
-  skip-cert-verify: true
-  sni: 154.26.138.233
-  tls: true
+- name: '[zhuhaiuk] SG - zhuhai.uk | 1455ms'
   type: http
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1464ms'
+  server: 154.26.139.14
+  port: 443
+  tls: true
+  sni: 154.26.139.14
+  skip-cert-verify: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1460ms'
   port: 443
   server: 154.26.138.216
   skip-cert-verify: true
   sni: 154.26.138.216
   tls: true
   type: http
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1497ms'
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1462ms'
   port: 443
-  server: 154.26.139.24
+  server: 154.26.138.233
   skip-cert-verify: true
+  sni: 154.26.138.233
   tls: true
   type: http
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1499ms'
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1636ms'
   port: 443
   server: 154.26.138.249
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 1566ms'
-  port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1578ms'
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1947ms'
   port: 443
   server: 154.26.138.78
   skip-cert-verify: true
   sni: 154.26.138.78
   tls: true
   type: http
-- name: '[zhuhaiuk] SG - zhuhai.uk | 1752ms'
-  type: http
-  server: 51.79.173.71
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[NoMoreWalls] 🇸🇬 新加坡 | SGP #5 | 2053ms'
+  network: ws
   port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
   tls: true
-  sni: 51.79.173.71
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  name: '[NoMoreWalls] 🇹🇭 泰国 | THA | 2234ms'
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  port: 33000
+  ports: 33000-39000
+  server: hy0.kipfel.dev
   skip-cert-verify: true
+  sni: hy0.kipfel.dev
+  type: hysteria2
+  udp: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 2542ms'
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 2637ms'
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 2907ms'
+  network: ws
+  port: 443
+  server: 104.19.0.1
+  servername: orc.a56.me
+  tls: true
+  type: vless
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  ws-opts:
+    headers:
+      Host: orc.a56.me
+    path: /cdnws
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -114,42 +188,54 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 672ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 673ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 675ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 680ms'
-  - '[ermaozi] @OutlineReleasedKey #3 | 937ms'
-  - '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1127ms'
-  - '[zhuhaiuk] SG - zhuhai.uk 02 | 1309ms'
-  - '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1338ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1379ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1402ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1464ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1497ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1499ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 1566ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1578ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1752ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #7 | 423ms'
+  - '[Eternity] 🇸🇬SG-158.173.142.209-5742 | 69.623MB | 665ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 667ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 671ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 676ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-5836 | 64.502MB | 681ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 682ms'
+  - '[ermaozi] @OutlineReleasedKey #3 | 938ms'
+  - '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1128ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #4 | 1190ms'
+  - '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1348ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1387ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1455ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1460ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1462ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1636ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1947ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #5 | 2053ms'
+  - '[NoMoreWalls] 🇹🇭 泰国 | THA | 2234ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 2542ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 2637ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 2907ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 672ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 673ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 675ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 680ms'
-  - '[ermaozi] @OutlineReleasedKey #3 | 937ms'
-  - '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1127ms'
-  - '[zhuhaiuk] SG - zhuhai.uk 02 | 1309ms'
-  - '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1338ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1379ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1402ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1464ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1497ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1499ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 1566ms'
-  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1578ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1752ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #7 | 423ms'
+  - '[Eternity] 🇸🇬SG-158.173.142.209-5742 | 69.623MB | 665ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 667ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 671ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 676ms'
+  - '[Eternity] 🇸🇬SG-149.88.106.73-5836 | 64.502MB | 681ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 682ms'
+  - '[ermaozi] @OutlineReleasedKey #3 | 938ms'
+  - '[freeSub] A🟢🇸🇬res[🤖💬🎮✈️]_dokng.com_7b450dcc | 1128ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #4 | 1190ms'
+  - '[freeSub] D🔴🇸🇬hos[📺🎮]_dokng.com_c8c444fd | 1348ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_7d119cd0 | 1387ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1455ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5 | 1460ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b2759b96 | 1462ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_6de42728 | 1636ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1947ms'
+  - '[NoMoreWalls] 🇸🇬 新加坡 | SGP #5 | 2053ms'
+  - '[NoMoreWalls] 🇹🇭 泰国 | THA | 2234ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2 | 2542ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 2637ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 2907ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

@@ -4,11 +4,24 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[freeSub] U⚪🏳️ukn[🤖📺🎵]_dokng.com_e6634bb5 | 963ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 717ms'
+  type: vless
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: '[NoMoreWalls] 🇰🇷KR_1|3.1MB/s | 963ms'
   port: 1080
   server: 183.106.215.208
   type: socks5
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 985ms'
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 971ms'
   password: ''
   port: 1090
   server: 121.169.46.116
@@ -16,6 +29,15 @@ proxies:
   type: socks5
   username: ''
   x-toolall-mihomo: true
+- name: '[ermaozi] 🏳[www.v2nodes.com] vless- #2 | 3115ms'
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -23,14 +45,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[freeSub] U⚪🏳️ukn[🤖📺🎵]_dokng.com_e6634bb5 | 963ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 985ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 717ms'
+  - '[NoMoreWalls] 🇰🇷KR_1|3.1MB/s | 963ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 971ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #2 | 3115ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[freeSub] U⚪🏳️ukn[🤖📺🎵]_dokng.com_e6634bb5 | 963ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 985ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 717ms'
+  - '[NoMoreWalls] 🇰🇷KR_1|3.1MB/s | 963ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_f7be86c8 | 971ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] vless- #2 | 3115ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

@@ -4,20 +4,26 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-0259 | 75.455MB | 460ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0339 | 79.854MB | 459ms'
+  server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0275 | 107.423MB | 460ms'
   server: 136.176.200.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 965ms'
+- name: '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 962ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1031ms'
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 2725ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
@@ -31,16 +37,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0259 | 75.455MB | 460ms'
-  - '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 965ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1031ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0339 | 79.854MB | 459ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0275 | 107.423MB | 460ms'
+  - '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 962ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 2725ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0259 | 75.455MB | 460ms'
-  - '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 965ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 1031ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0339 | 79.854MB | 459ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0275 | 107.423MB | 460ms'
+  - '[freeSub] A🟢🇹🇼res[📺]_dokng.com_842d1751 | 962ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🎵🎞️]_dokng.com_afa9ea3b | 2725ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
