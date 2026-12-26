@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 755ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,27 +13,22 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[ermaozi] 🇰🇷KR_1|1.5MB/s | 839ms'
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
   port: 1080
   server: 183.106.215.208
   type: socks5
-- name: '[ermaozi] 🇰🇷 韩国 | KOR | 1804ms'
-  server: 5852aax.pl7.fernpath.top
-  port: 443
+- name: '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
   type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  server: 89.19.49.175
+  port: 443
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  flow: xtls-rprx-vision
   tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-    mode: auto
-  udp: true
+    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
+    short-id: f0b83ca39040cf62
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -41,16 +36,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 755ms'
-  - '[ermaozi] 🇰🇷KR_1|1.5MB/s | 839ms'
-  - '[ermaozi] 🇰🇷 韩国 | KOR | 1804ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 755ms'
-  - '[ermaozi] 🇰🇷KR_1|1.5MB/s | 839ms'
-  - '[ermaozi] 🇰🇷 韩国 | KOR | 1804ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
