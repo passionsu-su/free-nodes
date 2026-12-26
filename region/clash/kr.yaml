@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 670ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,22 +13,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
-  type: vless
-  server: 89.19.49.175
-  port: 443
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: f0b83ca39040cf62
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -36,16 +20,12 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 670ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 891ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 967ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1021ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 670ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
