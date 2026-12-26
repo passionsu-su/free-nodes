@@ -4,23 +4,22 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 272ms'
-  server: 136.176.200.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 274ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 395ms'
   server: 136.176.200.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[ermaozi] 🇹🇼TW_2|1.3MB/s | 840ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 396ms'
+  server: 136.176.200.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 807ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
   sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   type: http
@@ -32,16 +31,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 272ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 274ms'
-  - '[ermaozi] 🇹🇼TW_2|1.3MB/s | 840ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 395ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 396ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 807ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 272ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 274ms'
-  - '[ermaozi] 🇹🇼TW_2|1.3MB/s | 840ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0240 | 56.963MB | 395ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0211 | 57.687MB | 396ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 807ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
