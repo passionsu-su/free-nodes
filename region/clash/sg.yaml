@@ -4,40 +4,93 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 398ms'
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #1 | 502ms'
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 548ms'
+  name: '[ermaozi] 🇸🇬 新加坡2|@ripaojiedian | 537ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 575ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
-- name: '[roosterkid] 🇸🇬[openproxylist.com] ss-SG | 552ms'
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 581ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 592ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 641ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
+- name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (3) | 735ms'
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 736ms'
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[ermaozi] 🇸🇬 新加坡 | SGP | 846ms'
+  server: 217.142.185.237
+  port: 2053
+  type: vless
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #4 | 648ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 925ms'
   network: ws
   port: 443
   server: 104.18.37.154
@@ -49,13 +102,21 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- name: '[ermaozi] 🇸🇬SG_4|2.3MB/s | 990ms'
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 656ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 1012ms'
   network: ws
   port: 443
-  server: 172.66.0.172
+  server: 172.64.150.17
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -64,148 +125,10 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP #2 | 725ms'
-  network: ws
-  port: 443
-  server: 158.178.233.216
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
-  ws-opts:
-    headers:
-      Host: 158.178.233.216
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 762ms'
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[ermaozi] SG_speednode_0125 | 947ms'
-  port: 443
-  server: 185.250.38.137
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb | 984ms'
-  password: ''
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[ermaozi] SG_speednode_0129 | 1026ms'
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0143 | 1112ms'
-  port: 443
-  server: 154.26.138.246
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0132 | 1124ms'
-  port: 443
-  server: 154.26.138.248
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0127 | 1136ms'
-  port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0147 | 1144ms'
-  port: 443
-  server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0149 | 1167ms'
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0128 | 1168ms'
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0139 | 1177ms'
-  port: 443
-  server: 154.26.138.186
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[zhuhaiuk] SG - zhuhai.uk | 1179ms'
-  type: http
-  server: 154.26.138.166
-  port: 443
-  tls: true
-  sni: 154.26.138.166
-  skip-cert-verify: true
-- name: '[ermaozi] SG_speednode_0126 | 1182ms'
-  port: 443
-  server: 154.26.139.29
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0131 | 1187ms'
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0140 | 1204ms'
-  port: 443
-  server: 154.26.139.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0142 | 1205ms'
-  port: 443
-  server: 154.26.138.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0135 | 1208ms'
-  port: 443
-  server: 154.26.138.244
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 1215ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #8 | 1012ms'
   network: ws
   port: 443
   server: 162.159.153.209
@@ -217,58 +140,205 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '[ermaozi] SG_speednode_0144 | 1232ms'
+- name: '[ermaozi] 🇸🇬SG_3|1.5MB/s | 1082ms'
+  password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  type: socks5
+  username: usereb7d
+- name: '[ermaozi] SG_speednode_0138 | 1119ms'
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0144 | 1125ms'
   port: 443
   server: 154.26.138.229
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3 | 1248ms'
+- name: '[ermaozi] SG_speednode_0133 | 1132ms'
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0136 | 1154ms'
   port: 443
   server: 154.26.139.14
   skip-cert-verify: true
-  sni: 154.26.139.14
   tls: true
   type: http
-- name: '[ermaozi] SG_speednode_0146 | 1253ms'
+  udp: true
+- name: '[ermaozi] SG_speednode_0127 | 1157ms'
+  port: 443
+  server: 154.26.138.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0128 | 1164ms'
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0149 | 1165ms'
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0129 | 1166ms'
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0146 | 1172ms'
   port: 443
   server: 154.26.138.233
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1253ms'
-  password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  type: socks5
-  username: usereb7d
-- name: '[ermaozi] SG_speednode_0130 | 1256ms'
+- name: '[ermaozi] SG_speednode_0142 | 1176ms'
   port: 443
-  server: 154.26.139.24
+  server: 154.26.138.78
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[ermaozi] SG_speednode_0134 | 1288ms'
+- name: '[ermaozi] SG_speednode_0135 | 1180ms'
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0125 | 1184ms'
+  port: 443
+  server: 185.250.38.137
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0134 | 1184ms'
   port: 443
   server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[ermaozi] SG_speednode_0141 | 1328ms'
+- name: '[ermaozi] SG_speednode_0132 | 1196ms'
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0140 | 1198ms'
+  port: 443
+  server: 154.26.139.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0141 | 1207ms'
   port: 443
   server: 154.26.138.240
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: '[ermaozi] SG_speednode_0131 | 1208ms'
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0137 | 1213ms'
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1222ms'
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[ermaozi] SG_speednode_0143 | 1238ms'
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0139 | 1252ms'
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0147 | 1285ms'
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0126 | 1353ms'
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0145 | 1419ms'
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #6 | 1613ms'
+  network: ws
+  port: 443
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (2) | 2140ms'
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  encryption: none
+  tls: true
+  servername: m.zoom.us
+  skip-cert-verify: true
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 1355ms'
+  name: '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 2268ms'
   network: ws
   port: 2096
   server: news.zoom.us
@@ -281,75 +351,6 @@ proxies:
       Host: specialforces.asia
     path: /
   x-toolall-mihomo: true
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP #1 | 1451ms'
-  network: ws
-  port: 8443
-  server: 138.2.100.146
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
-  ws-opts:
-    headers:
-      Host: 138.2.100.146
-    path: /
-- name: '[ermaozi] SG_speednode_0138 | 1504ms'
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] SG_speednode_0145 | 1513ms'
-  port: 443
-  server: 154.26.139.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 1652ms'
-  network: ws
-  port: 443
-  server: www.garmin.com
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 2725ms'
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #3 | 3802ms'
-  network: ws
-  port: 443
-  server: icook.hk
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -357,90 +358,90 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 548ms'
-  - '[roosterkid] 🇸🇬[openproxylist.com] ss-SG | 552ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 581ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 641ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #4 | 648ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 656ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #2 | 725ms'
-  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 762ms'
-  - '[ermaozi] SG_speednode_0125 | 947ms'
-  - '[freeSub] U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb | 984ms'
-  - '[ermaozi] SG_speednode_0129 | 1026ms'
-  - '[ermaozi] SG_speednode_0143 | 1112ms'
-  - '[ermaozi] SG_speednode_0132 | 1124ms'
-  - '[ermaozi] SG_speednode_0127 | 1136ms'
-  - '[ermaozi] SG_speednode_0147 | 1144ms'
-  - '[ermaozi] SG_speednode_0149 | 1167ms'
-  - '[ermaozi] SG_speednode_0128 | 1168ms'
-  - '[ermaozi] SG_speednode_0139 | 1177ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1179ms'
-  - '[ermaozi] SG_speednode_0126 | 1182ms'
-  - '[ermaozi] SG_speednode_0131 | 1187ms'
-  - '[ermaozi] SG_speednode_0140 | 1204ms'
-  - '[ermaozi] SG_speednode_0142 | 1205ms'
-  - '[ermaozi] SG_speednode_0135 | 1208ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 1215ms'
-  - '[ermaozi] SG_speednode_0144 | 1232ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3 | 1248ms'
-  - '[ermaozi] SG_speednode_0146 | 1253ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1253ms'
-  - '[ermaozi] SG_speednode_0130 | 1256ms'
-  - '[ermaozi] SG_speednode_0134 | 1288ms'
-  - '[ermaozi] SG_speednode_0141 | 1328ms'
-  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 1355ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #1 | 1451ms'
-  - '[ermaozi] SG_speednode_0138 | 1504ms'
-  - '[ermaozi] SG_speednode_0145 | 1513ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 1652ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 2725ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #3 | 3802ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 398ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #1 | 502ms'
+  - '[ermaozi] 🇸🇬 新加坡2|@ripaojiedian | 537ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 575ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 592ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (3) | 735ms'
+  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 736ms'
+  - '[ermaozi] 🇸🇬 新加坡 | SGP | 846ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 925ms'
+  - '[ermaozi] 🇸🇬SG_4|2.3MB/s | 990ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 1012ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #8 | 1012ms'
+  - '[ermaozi] 🇸🇬SG_3|1.5MB/s | 1082ms'
+  - '[ermaozi] SG_speednode_0138 | 1119ms'
+  - '[ermaozi] SG_speednode_0144 | 1125ms'
+  - '[ermaozi] SG_speednode_0133 | 1132ms'
+  - '[ermaozi] SG_speednode_0136 | 1154ms'
+  - '[ermaozi] SG_speednode_0127 | 1157ms'
+  - '[ermaozi] SG_speednode_0128 | 1164ms'
+  - '[ermaozi] SG_speednode_0149 | 1165ms'
+  - '[ermaozi] SG_speednode_0129 | 1166ms'
+  - '[ermaozi] SG_speednode_0146 | 1172ms'
+  - '[ermaozi] SG_speednode_0142 | 1176ms'
+  - '[ermaozi] SG_speednode_0135 | 1180ms'
+  - '[ermaozi] SG_speednode_0125 | 1184ms'
+  - '[ermaozi] SG_speednode_0134 | 1184ms'
+  - '[ermaozi] SG_speednode_0132 | 1196ms'
+  - '[ermaozi] SG_speednode_0140 | 1198ms'
+  - '[ermaozi] SG_speednode_0141 | 1207ms'
+  - '[ermaozi] SG_speednode_0131 | 1208ms'
+  - '[ermaozi] SG_speednode_0137 | 1213ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1222ms'
+  - '[ermaozi] SG_speednode_0143 | 1238ms'
+  - '[ermaozi] SG_speednode_0139 | 1252ms'
+  - '[ermaozi] SG_speednode_0147 | 1285ms'
+  - '[ermaozi] SG_speednode_0126 | 1353ms'
+  - '[ermaozi] SG_speednode_0145 | 1419ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #6 | 1613ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (2) | 2140ms'
+  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 2268ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 548ms'
-  - '[roosterkid] 🇸🇬[openproxylist.com] ss-SG | 552ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 581ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 641ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #4 | 648ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 656ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #2 | 725ms'
-  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 762ms'
-  - '[ermaozi] SG_speednode_0125 | 947ms'
-  - '[freeSub] U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb | 984ms'
-  - '[ermaozi] SG_speednode_0129 | 1026ms'
-  - '[ermaozi] SG_speednode_0143 | 1112ms'
-  - '[ermaozi] SG_speednode_0132 | 1124ms'
-  - '[ermaozi] SG_speednode_0127 | 1136ms'
-  - '[ermaozi] SG_speednode_0147 | 1144ms'
-  - '[ermaozi] SG_speednode_0149 | 1167ms'
-  - '[ermaozi] SG_speednode_0128 | 1168ms'
-  - '[ermaozi] SG_speednode_0139 | 1177ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 1179ms'
-  - '[ermaozi] SG_speednode_0126 | 1182ms'
-  - '[ermaozi] SG_speednode_0131 | 1187ms'
-  - '[ermaozi] SG_speednode_0140 | 1204ms'
-  - '[ermaozi] SG_speednode_0142 | 1205ms'
-  - '[ermaozi] SG_speednode_0135 | 1208ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 1215ms'
-  - '[ermaozi] SG_speednode_0144 | 1232ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3 | 1248ms'
-  - '[ermaozi] SG_speednode_0146 | 1253ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1253ms'
-  - '[ermaozi] SG_speednode_0130 | 1256ms'
-  - '[ermaozi] SG_speednode_0134 | 1288ms'
-  - '[ermaozi] SG_speednode_0141 | 1328ms'
-  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 1355ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #1 | 1451ms'
-  - '[ermaozi] SG_speednode_0138 | 1504ms'
-  - '[ermaozi] SG_speednode_0145 | 1513ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 1652ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 2725ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #3 | 3802ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 398ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #1 | 502ms'
+  - '[ermaozi] 🇸🇬 新加坡2|@ripaojiedian | 537ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 575ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 592ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (3) | 735ms'
+  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 736ms'
+  - '[ermaozi] 🇸🇬 新加坡 | SGP | 846ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 925ms'
+  - '[ermaozi] 🇸🇬SG_4|2.3MB/s | 990ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 1012ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #8 | 1012ms'
+  - '[ermaozi] 🇸🇬SG_3|1.5MB/s | 1082ms'
+  - '[ermaozi] SG_speednode_0138 | 1119ms'
+  - '[ermaozi] SG_speednode_0144 | 1125ms'
+  - '[ermaozi] SG_speednode_0133 | 1132ms'
+  - '[ermaozi] SG_speednode_0136 | 1154ms'
+  - '[ermaozi] SG_speednode_0127 | 1157ms'
+  - '[ermaozi] SG_speednode_0128 | 1164ms'
+  - '[ermaozi] SG_speednode_0149 | 1165ms'
+  - '[ermaozi] SG_speednode_0129 | 1166ms'
+  - '[ermaozi] SG_speednode_0146 | 1172ms'
+  - '[ermaozi] SG_speednode_0142 | 1176ms'
+  - '[ermaozi] SG_speednode_0135 | 1180ms'
+  - '[ermaozi] SG_speednode_0125 | 1184ms'
+  - '[ermaozi] SG_speednode_0134 | 1184ms'
+  - '[ermaozi] SG_speednode_0132 | 1196ms'
+  - '[ermaozi] SG_speednode_0140 | 1198ms'
+  - '[ermaozi] SG_speednode_0141 | 1207ms'
+  - '[ermaozi] SG_speednode_0131 | 1208ms'
+  - '[ermaozi] SG_speednode_0137 | 1213ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1222ms'
+  - '[ermaozi] SG_speednode_0143 | 1238ms'
+  - '[ermaozi] SG_speednode_0139 | 1252ms'
+  - '[ermaozi] SG_speednode_0147 | 1285ms'
+  - '[ermaozi] SG_speednode_0126 | 1353ms'
+  - '[ermaozi] SG_speednode_0145 | 1419ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #6 | 1613ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (2) | 2140ms'
+  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 2268ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
