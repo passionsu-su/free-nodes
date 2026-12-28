@@ -4,65 +4,41 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 321ms'
-  port: 1270
-  server: 157.254.25.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[Eternity] 🇺🇸US-157.254.25.9-1292 | 111.511MB | 218ms'
+  server: 157.254.25.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 446ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 516ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 464ms'
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
-- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 862ms'
-  password: null
-  port: 443
-  server: fan.240104.xyz
-  tls: true
+- name: '[AutoMerge] 🇭🇰HK_2|5.0MB/s | 648ms'
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
   type: http
-  username: null
-- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 944ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: '[ermaozi] 🇭🇰 香港 | HKG 3 | 1060ms'
-  server: 103.238.227.211
-  port: 21002
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
-  servername: www.cloudflare.com
-  client-fingerprint: random
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[freeSub] A🟢🇭🇰res[🔮🧩🎵🎞️]_dokng.com_7c3a69de | 1098ms'
   network: tcp
-  udp: true
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1211ms'
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  x-toolall-mihomo: true
+- name: '[zhuhaiuk] HK - zhuhai.uk | 2444ms'
   type: socks5
-  username: '6666'
-- name: '[zhuhaiuk] HK - zhuhai.uk | 1588ms'
-  type: socks5
-  server: 47.243.225.10
-  port: 8888
+  server: 8.217.208.190
+  port: 3060
   username: '123'
   password: '123'
 proxy-groups:
@@ -72,26 +48,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 321ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 446ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 464ms'
-  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 862ms'
-  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 944ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1060ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1211ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1588ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-1292 | 111.511MB | 218ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 516ms'
+  - '[AutoMerge] 🇭🇰HK_2|5.0MB/s | 648ms'
+  - '[freeSub] A🟢🇭🇰res[🔮🧩🎵🎞️]_dokng.com_7c3a69de | 1098ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 2444ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 321ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 446ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 464ms'
-  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 862ms'
-  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 944ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 3 | 1060ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 1211ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 1588ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-1292 | 111.511MB | 218ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 516ms'
+  - '[AutoMerge] 🇭🇰HK_2|5.0MB/s | 648ms'
+  - '[freeSub] A🟢🇭🇰res[🔮🧩🎵🎞️]_dokng.com_7c3a69de | 1098ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 2444ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
