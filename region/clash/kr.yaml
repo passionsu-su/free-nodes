@@ -4,18 +4,13 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇰🇷KR-43.200.1.210-0406 | 93.459MB | 657ms'
-  server: 43.200.1.210
-  port: 443
-  type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  sni: 43.200.1.210
-  skip-cert-verify: false
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1133ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 2872ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk | 565ms'
+  type: ss
+  server: 177.2.185.199
+  port: 2056
+  cipher: chacha20-ietf-poly1305
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+- name: '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... | 662ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -24,6 +19,22 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
+- down: ''
+  fingerprint: ''
+  name: '[ermaozi] 🇰🇷KR_1|3.1MB/s | 717ms'
+  obfs: ''
+  obfs-password: ''
+  password: f6207505171a5f7e7cb36ae9
+  port: 443
+  server: 158.180.78.108
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  up: ''
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 850ms'
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -31,16 +42,18 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇰🇷KR-43.200.1.210-0406 | 93.459MB | 657ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1133ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 2872ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 565ms'
+  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... | 662ms'
+  - '[ermaozi] 🇰🇷KR_1|3.1MB/s | 717ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 850ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇰🇷KR-43.200.1.210-0406 | 93.459MB | 657ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1133ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 2872ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 565ms'
+  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... | 662ms'
+  - '[ermaozi] 🇰🇷KR_1|3.1MB/s | 717ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 850ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

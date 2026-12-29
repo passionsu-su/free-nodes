@@ -4,18 +4,30 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-3775 | 146.425MB | 395ms'
-  server: 136.176.200.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇨🇳TW-136.176.200.9-3774 | 146.332MB | 395ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0197 | 57.99MB | 270ms'
   server: 136.176.200.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0196 | 55.849MB | 271ms'
+  server: 136.176.200.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[NoMoreWalls] 台湾2|@ripaojiedian | 842ms'
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: '%2Fimages'
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -23,14 +35,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-3775 | 146.425MB | 395ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-3774 | 146.332MB | 395ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0197 | 57.99MB | 270ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0196 | 55.849MB | 271ms'
+  - '[NoMoreWalls] 台湾2|@ripaojiedian | 842ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-3775 | 146.425MB | 395ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-3774 | 146.332MB | 395ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0197 | 57.99MB | 270ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0196 | 55.849MB | 271ms'
+  - '[NoMoreWalls] 台湾2|@ripaojiedian | 842ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
