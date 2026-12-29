@@ -5,55 +5,24 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 453ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- client-fingerprint: chrome
-  name: '[ermaozi] 🇭🇰 香港 | HKG #1 | 518ms'
-  network: ws
-  port: 48826
-  server: 202.85.53.7
-  servername: 202.85.53.7
-  tls: false
-  type: vless
-  udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  ws-opts:
-    headers:
-      Host: 202.85.53.7
-    path: /?ed=2560
-- name: '[NoMoreWalls] 🇭🇰HK_2|2.1MB/s | 944ms'
+- name: '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   skip-cert-verify: true
   type: socks5
   username: socks
-- name: '[zhuhaiuk] HK - zhuhai.uk | 2924ms'
+- name: '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
+  password: '6666'
+  port: 6666
+  server: 8.210.157.145
   type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
-- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 3842ms'
-  server: 47.86.198.75
-  port: 80
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-  udp: true
+  username: '6666'
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -61,20 +30,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 453ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 518ms'
-  - '[NoMoreWalls] 🇭🇰HK_2|2.1MB/s | 944ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2924ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 3842ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
+  - '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 453ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG #1 | 518ms'
-  - '[NoMoreWalls] 🇭🇰HK_2|2.1MB/s | 944ms'
-  - '[zhuhaiuk] HK - zhuhai.uk | 2924ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 3842ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
+  - '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
