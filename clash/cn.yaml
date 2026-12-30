@@ -4,34 +4,55 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[NoMoreWalls] 🇯🇵JP_1|5.0MB/s | 825ms'
+- name: '[ermaozi] 🇸🇪 瑞典 | SWE | 1152ms'
+  server: 82.41.162.192
+  port: 443
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[ermaozi] 🇩🇪 德国 | DEU 5 | 806ms'
+  server: 84.21.189.167
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  tls: true
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: '[freeSub] A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_238b42f1 | 1670ms'
+  network: grpc
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 79.182.39.16
+  servername: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  x-toolall-mihomo: true
+- name: '[AutoMerge] 🇯🇵JP_1|4.9MB/s | 504ms'
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[zhuhaiuk] KR - zhuhai.uk | 363ms'
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_2b9d85bc | 730ms'
-  port: 443
-  server: fan.240104.xyz
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇮🇹 意大利 | ITA 3 | 778ms'
-  port: 11371
-  server: 185.164.175.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -40,7 +61,7 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 1254ms'
+  name: '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 776ms'
   network: http
   port: 80
   server: grs2.camellora1.ir
@@ -49,14 +70,93 @@ proxies:
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   x-toolall-mihomo: true
-- name: '[ermaozi] NL_speednode_0068 | 1756ms'
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 875ms'
   port: 9002
-  server: 84.17.47.126
+  server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[ermaozi] NL_speednode_0064 | 1028ms'
+  x-toolall-mihomo: true
+- name: '[ermaozi] DK_speednode_0011 | 891ms'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  name: '[ermaozi] 🇳🇱NL_1|1.2MB/s | 1017ms'
+  network: xhttp
+  port: 443
+  server: 196.240.4.36
+  servername: 267ace9f.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  xhttp-opts:
+    path: /
+- name: '[ermaozi] DE_speednode_0005 | 1045ms'
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇮🇹IT_6|3.2MB/s | 1027ms'
+  port: 11371
+  server: 202.50.253.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 878ms'
+  password: null
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[ermaozi] DK_speednode_0010 | 883ms'
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇯🇵hos_dokng.com_08b43c94 | 819ms'
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  type: socks5
+  username: x0dM1dTw
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - ir.sanich.loc.cc
+    method: GET
+    path:
+    - /google.com
+  name: '[ermaozi] 🇩🇪 德国 | DEU #8 | 1145ms'
+  network: http
+  port: 25833
+  server: ir.sanich.loc.cc
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
+- name: '[ermaozi] NL_speednode_0064 | 875ms'
   password: None
   port: 9002
   server: 84.17.47.146
@@ -64,7 +164,53 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 1223ms'
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906 | 877ms'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[NoMoreWalls] 🇯🇵JP_1|1.2MB/s | 1363ms'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- alterId: 0
+  cipher: auto
+  country: 🇳🇿NZ
+  delay: 1991
+  h2-opts: {}
+  http-opts: {}
+  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 918ms'
+  network: tcp
+  port: 11371
+  server: 202.50.253.60
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '[NoMoreWalls] 🇫🇷 法国 | FRA #1 | 733ms'
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  xhttp-opts:
+    host: drdrqex.omegagr.online
+    mode: stream-up
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+- name: '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 2343ms'
   server: 50.7.41.78
   port: 443
   type: vless
@@ -80,764 +226,7 @@ proxies:
     path: /account/verify
     host: cloudflarestatus.com
   udp: true
-- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_3de64c9c | 1390ms'
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 1641ms'
-  password: null
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[ermaozi] 🇪🇪 爱沙尼亚 | EST 2 | 2180ms'
-  server: 132.243.65.220
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: '[ermaozi] NL_speednode_0052 | 1128ms'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] 🇵🇱 波兰 | POL 3 | 2375ms'
-  server: 177.202.71.170
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[Pawdroid] 新西兰 V2CROSS.COM (2) | 1086ms'
-  type: vmess
-  server: 202.50.253.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  name: '[freeSub] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_debe8b5f | 2124ms'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  server: 79.182.39.16
-  servername: 15b171g.nl7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '[ermaozi] 🇩🇪 德国 | DEU #12 | 1067ms'
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: '[ermaozi] 🇩🇪DE_4|3.2MB/s | 1080ms'
-  password: null
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 3098ms'
-  server: 31.77.30.239
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee1.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: '[ermaozi] 🇸🇪 瑞典 | SWE | 3470ms'
-  server: 82.41.162.192
-  port: 443
-  type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
-  servername: ad3b88t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636 | 891ms'
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 1428ms'
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[ermaozi] FR_speednode_0018 | 1011ms'
-  password: null
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: '[ermaozi] 🇩🇪 德国 | DEU 5 | 1071ms'
-  server: 84.21.189.167
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  servername: de3.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: '[ermaozi] RO_speednode_0106 | 1289ms'
-  password: None
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] NL_speednode_0061 | 1304ms'
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a64e2ecd | 1410ms'
-  port: 9002
-  server: 193.176.84.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  country: 🇳🇿NZ
-  delay: 1991
-  h2-opts: {}
-  http-opts: {}
-  name: '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 1138ms'
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: '[ermaozi] 🇪🇪EE_1|3.0MB/s | 2538ms'
-  network: xhttp
-  port: 443
-  server: brba.onlinevsegda.com
-  servername: brba.onlinevsegda.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
-  xhttp-opts:
-    host: brba.onlinevsegda.com
-    mode: packet-up
-    path: /assets/transport/
-    sc-max-each-post-bytes: 8192
-    seq-key: seq
-    seq-placement: query
-    session-key: session_id
-    session-placement: cookie
-    uplink-chunk-size: 2048
-    uplink-data-key: X-Data
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_3897e32e | 2174ms'
-  port: 443
-  server: 185.250.38.137
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1168ms'
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  type: http
-  username: qT46DZLv
-- name: '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1494ms'
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.8
-  type: socks5
-  username: Tek2x6av
-- name: '[ermaozi] RO_speednode_0092 | 1292ms'
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] NL_speednode_0056 | 1053ms'
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917 | 1366ms'
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef36ab90 | 1973ms'
-  password: None
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[AutoMerge] 🇳🇱NL_1|1.4MB/s | 3193ms'
-  password: null
-  port: 443
-  server: 5.255.118.82
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2252ms'
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  username: tB4vN7qP
-- name: '[ermaozi] US_speednode_0186 | 1570ms'
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[zhuhaiuk] RO - zhuhai.uk 07 | 1048ms'
-  type: http
-  server: 193.176.84.17
-  port: 9002
-  username: null
-  password: null
-  tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_1df21eb8 | 2156ms'
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_91fb4e5d | 1552ms'
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_723e6bc8 | 950ms'
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  skip-cert-verify: true
-  sni: 162.243.146.243
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-  x-toolall-mihomo: true
-- name: '[ermaozi] 🇩🇪 德国 | DEU 12 | 2262ms'
-  server: 144.31.150.19
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[ermaozi] SG_speednode_0130 | 2509ms'
-  port: 443
-  server: 154.26.139.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1796ms'
-  port: 7173
-  server: 06h5j1dp1r0fut5csato7vtsfa1i21qvepb58bbuomp1pb8thdkdpmkjuo.by-us-fmt-5-edge-4.bringyour.com
-  tls: true
-  type: http
-- name: '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1446ms'
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 206.189.118.214
-  sni: cebd76d6.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
-- name: '[ermaozi] 🇩🇪 德国 | DEU | 1744ms'
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
-- name: '[ermaozi] US_speednode_0253 | 1441ms'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6f30940a | 1320ms'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[ermaozi] SE_speednode_0124 | 1826ms'
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] RO_speednode_0112 | 1298ms'
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi] NL_speednode_0051 | 829ms'
-  password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_af5b483a | 1631ms'
-  password: null
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c5d95c60 | 1133ms'
-  password: None
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[ermaozi] US_speednode_0259 | 1489ms'
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 3361ms'
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1370ms'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1492ms'
-  password: null
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  sni: 193.176.84.33
-  tls: true
-  type: http
-  username: null
-- name: '[freeSub] U⚪🇲🇽ukn_dokng.com_671daf54 | 1453ms'
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  type: socks5
-  username: UBXich0K
-- name: '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2433ms'
-  port: 7149
-  server: 06h5j3dbmoe80gsq68nepackfuas58luss33v0dr0puj5o67qbvlgbdf10.by-us-fmt-5-edge-3.bringyour.com
-  tls: true
-  type: http
-- name: '[zhuhaiuk] SG - zhuhai.uk | 3083ms'
-  type: http
-  server: 154.26.139.7
-  port: 443
-  tls: true
-  sni: 154.26.139.7
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 1689ms'
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  sni: 52c40907.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
-- name: '[ermaozi] DE_speednode_0008 | 2073ms'
-  port: 443
-  server: 176.94.74.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c625d6b8 | 1115ms'
-  password: null
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2 | 1270ms'
-  password: null
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1409ms'
-  port: 9002
-  server: 193.176.84.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1417ms'
-  password: null
-  port: 443
-  server: 151.115.54.133
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 1310ms'
-  password: null
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  sni: 193.176.84.35
-  tls: true
-  type: http
-  username: null
-- name: '[ermaozi] US_speednode_0289 | 1261ms'
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d37e7806 | 2387ms'
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 2072ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: '[ermaozi] US_speednode_0283 | 2236ms'
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sni: 138.199.35.206
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: '[ermaozi] US_speednode_0179 | 877ms'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 850ms'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: '[ermaozi] 🇳🇱NL_1|1.2MB/s | 3642ms'
-  network: xhttp
-  port: 443
-  server: 196.240.4.36
-  servername: 267ace9f.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  xhttp-opts:
-    path: /
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_3c00f63b | 1250ms'
-  password: None
-  port: 9002
-  server: 193.176.84.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[ermaozi] US_speednode_0229 | 1849ms'
-  password: null
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: '[zhuhaiuk] US - zhuhai.uk 06 | 1458ms'
-  type: http
-  server: 138.199.35.205
-  port: 9002
-  username: null
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇹🇭hos_dokng.com_4bf27ab1 | 2292ms'
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.99
-  type: socks5
-  username: h87527jJ
-- name: '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2144ms'
-  password: RRWtX6XP
-  port: 62000
-  server: 203.84.138.59
-  type: socks5
-  username: 9tcjLp2W
-- name: '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2632ms'
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.69
-  type: socks5
-  username: h87527jJ
-- name: '[zhuhaiuk] TH - zhuhai.uk | 3275ms'
-  type: socks5
-  server: 151.246.90.253
-  port: 42000
-  username: q0LB0jjF
-  password: zku3Z7LD
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b | 1174ms'
-  password: null
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: null
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cd5c1241 | 1379ms'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2502ms'
-  password: wJEDdr08
-  port: 42000
-  server: 102.129.139.224
-  type: socks5
-  username: 6ymFhLgB
-- name: '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 3276ms'
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
-  type: socks5
-  username: UBXich0K
-- name: '[ermaozi] US_speednode_0257 | 1213ms'
-  password: None
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_89c03d18 | 1190ms'
-  password: None
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_4e369d8f | 1034ms'
-  password: ''
-  port: 443
-  server: 64.98.50.100
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 2473ms'
-  server: 95.181.173.109
-  port: 443
-  type: vless
-  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
-  tls: true
-  reality-opts:
-    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
-    short-id: 32393ff7e17c071e
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /manifest/app
-    host: cloudflare.com
-  udp: true
-- name: '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎮]_dokng.com_8c6edd43 | 1673ms'
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-  x-toolall-mihomo: true
-- name: '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1019ms'
+- name: '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1008ms'
   server: 31.77.30.236
   port: 8443
   type: vless
@@ -853,38 +242,428 @@ proxies:
     path: /connect
     mode: packet-up
   udp: true
-- name: '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 3198ms'
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.68
-  type: socks5
-  username: DJy1T0dt
-- name: '[freeSub] U⚪🇹🇭ukn_dokng.com_b21eb59b | 3981ms'
-  password: Ksnervw2
-  port: 42000
-  server: 87.81.70.254
-  type: socks5
-  username: user2523
-- name: '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 3294ms'
-  password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.161
-  type: socks5
-  username: Tek2x6av
-- name: '[ermaozi] SG_speednode_0142 | 3052ms'
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_a0e6c845 | 786ms'
   port: 443
-  server: 154.26.138.78
+  server: 5.255.118.82
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a830c1aa | 857ms'
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[freeSub] A🟢🇹🇭res_dokng.com_d2238698 | 2700ms'
-  password: Ksnervw2
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640 | 841ms'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd | 974ms'
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d | 1042ms'
+  password: null
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1113ms'
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.236
+  type: http
+  username: qT46DZLv
+- name: '[freeSub] D🔴🇯🇵hos_dokng.com_736d60c9 | 922ms'
+  password: EGJDy5Kg
   port: 42000
-  server: 87.81.70.250
+  server: 103.248.150.66
   type: socks5
-  username: user2523
-- name: '[ermaozi] US_speednode_0287 | 1258ms'
+  username: paZFN3JA
+- name: '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 1003ms'
+  server: 31.77.30.239
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: ee1.relayhub.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  udp: true
+- name: '[ermaozi] 🇷🇺 俄罗斯 | RUS 3 | 995ms'
+  server: brba.onlinevsegda.com
+  port: 443
+  type: vless
+  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: brba.onlinevsegda.com
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /assets/transport/
+    host: brba.onlinevsegda.com
+    mode: packet-up
+    sc-max-each-post-bytes: 8192
+    seq-key: seq
+    seq-placement: query
+    session-key: session_id
+    session-placement: cookie
+    uplink-chunk-size: 2048
+    uplink-data-key: X-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec | 806ms'
+  password: null
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 858ms'
+  password: null
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[NoMoreWalls] 🇫🇷FR_5|1.5MB/s | 1191ms'
+  password: null
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_420809fe | 1039ms'
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_47dbdd00 | 865ms'
+  password: null
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  tls: true
+  type: http
+  username: null
+- name: '[ermaozi] NL_speednode_0051 | 832ms'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0104 | 1249ms'
+  password: None
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0114 | 1148ms'
+  password: null
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[ermaozi] NL_speednode_0056 | 818ms'
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1148ms'
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: '[ermaozi] RO_speednode_0089 | 1118ms'
+  password: None
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0092 | 1103ms'
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] FR_speednode_0020 | 1094ms'
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0097 | 1155ms'
+  password: None
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_81a99a54 | 1125ms'
+  password: null
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_ff7a856c | 1201ms'
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5db9da42 | 1067ms'
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2252ms'
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  type: socks5
+  username: tB4vN7qP
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_ba075fd3 | 1386ms'
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9986f45d | 856ms'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  sni: 84.17.47.148
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1166ms'
+  password: ''
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[zhuhaiuk] SE - zhuhai.uk | 1160ms'
+  type: http
+  server: 146.70.242.130
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[ermaozi] RO_speednode_0091 | 1112ms'
+  password: null
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[ermaozi] RO_speednode_0119 | 1063ms'
+  password: None
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0088 | 1216ms'
+  password: null
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a18937fd | 1128ms'
+  password: ''
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[ermaozi] RO_speednode_0111 | 1049ms'
+  port: 9002
+  server: 193.176.84.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] US_speednode_0256 | 1154ms'
+  password: null
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[ermaozi] RO_speednode_0117 | 1174ms'
+  password: null
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[NoMoreWalls] RO_speednode_0075 | 1286ms'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_3e5d5495 | 1123ms'
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[ermaozi] RO_speednode_0093 | 1200ms'
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_38cc86cb | 1116ms'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sni: 138.199.35.215
+  tls: true
+  type: http
+- name: '[ermaozi] US_speednode_0253 | 1115ms'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[NoMoreWalls] US_speednode_0235 | 1183ms'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_375b40a9 | 1185ms'
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c4a93193 | 1204ms'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[NoMoreWalls] 🇲🇽MX_1|1.3MB/s | 2581ms'
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.106
+  skip-cert-verify: true
+  type: socks5
+  username: DJy1T0dt
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_bc49bb68 | 1266ms'
+  port: 443
+  server: 154.26.138.157
+  skip-cert-verify: true
+  sni: 154.26.138.157
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ed3c14fa | 1206ms'
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615 | 1208ms'
   password: None
   port: 9002
   server: 138.199.35.211
@@ -893,20 +672,635 @@ proxies:
   type: http
   udp: true
   username: null
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_087f38fd | 1343ms'
+  x-toolall-mihomo: true
+- name: '[ermaozi] SG_speednode_0149 | 1266ms'
   port: 443
-  server: 154.26.138.157
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] US_speednode_0263 | 1204ms'
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] SG_speednode_0146 | 1260ms'
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0081 | 1045ms'
+  password: null
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1269ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[NoMoreWalls] 🇷🇴RO_11|1.6MB/s | 1194ms'
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1285ms'
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  sni: 154.26.138.78
+  tls: true
+  type: http
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_dad48d96 | 1285ms'
+  port: 443
+  server: 154.26.138.240
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: '[freeSub] U⚪🇹🇭ukn_dokng.com_b1a55893 | 1749ms'
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5 | 1221ms'
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_63a6dfd1 | 1275ms'
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] SG_speednode_0128 | 1265ms'
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_fd84cd85 | 907ms'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  sni: a2f392f3.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1358ms'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.161
+  type: socks5
+  username: Tek2x6av
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_39bd15bb | 1207ms'
+  password: None
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] SG_speednode_0143 | 1302ms'
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] US_speednode_0290 | 1131ms'
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] RO_speednode_0115 | 1174ms'
+  password: None
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[zhuhaiuk] SG - zhuhai.uk | 1216ms'
+  type: http
+  server: 66.42.49.247
+  port: 8443
+  tls: true
+  sni: 66.42.49.247
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1312ms'
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1218ms'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
+- name: '[ermaozi] US_speednode_0281 | 1228ms'
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_d941df97 | 1499ms'
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a01c17c | 1358ms'
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] SG_speednode_0136 | 1384ms'
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_a574a80e | 1390ms'
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] GB_speednode_0028 | 1885ms'
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  port: 62000
+  server: 87.83.236.186
+  tls: false
+  type: socks5
+  udp: true
+  username: ks8783236c597
+- name: '[ermaozi] SG_speednode_0139 | 1393ms'
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_c6c00e35 | 1263ms'
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 1111ms'
+  server: 95.181.173.109
+  port: 443
+  type: vless
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  tls: true
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /manifest/app
+    host: cloudflare.com
+  udp: true
+- name: '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1404ms'
+  password: null
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[zhuhaiuk] NL - zhuhai.uk | 1286ms'
+  type: http
+  server: 82.196.9.7
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: 52c40907.acsnet.co
+  skip-cert-verify: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6418a5b7 | 1210ms'
+  password: null
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_865f703b | 1431ms'
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 1342ms'
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.68
+  type: socks5
+  username: DJy1T0dt
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482 | 1128ms'
+  password: null
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[ermaozi] SG_speednode_0138 | 1390ms'
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi] US_speednode_0266 | 1117ms'
+  password: None
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1497ms'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 206.189.118.214
+  sni: cebd76d6.acsnet.co
+  tls: true
+  type: http
+  username: testuser1
+- name: '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_0e083ab9 | 1124ms'
+  password: freeuser1
+  port: 9251
+  server: dl1-us.freeconnect.link
+  tls: true
+  type: http
+  username: freeuser1
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_955fdc9a | 1504ms'
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1493ms'
+  port: 7173
+  server: 06h5j1dp1r0fut5csato7vtsfa1i21qvepb58bbuomp1pb8thdkdpmkjuo.by-us-fmt-5-edge-4.bringyour.com
+  tls: true
+  type: http
+- name: '[freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 853ms'
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: uqywawrz
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 1251ms'
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_44b965bd | 1111ms'
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_87adfdd0 | 1094ms'
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_be99cefe | 1318ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: UBXich0K
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_758c9a6d | 2618ms'
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] US_speednode_0298 | 1028ms'
+  port: 443
+  server: 64.98.50.100
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2062ms'
+  port: 7149
+  server: 06h5j3dbmoe80gsq68nepackfuas58luss33v0dr0puj5o67qbvlgbdf10.by-us-fmt-5-edge-3.bringyour.com
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1594ms'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  type: socks5
+  username: UBXich0K
+- name: '[ermaozi] US_speednode_0283 | 1304ms'
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sni: 138.199.35.206
+  tls: true
+  type: http
+  udp: true
+  username: null
+- name: '[ermaozi] 🇵🇱 波兰 | POL 3 | 816ms'
+  server: 177.202.71.170
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_2434229a | 906ms'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] B🟡🇻🇳bus[🔮]_dokng.com_c5a6feb6 | 1715ms'
+  password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.195
+  type: socks5
+  username: KUs4xRXd
+- name: '[freeSub] D🔴🇹🇭hos[🤖]_dokng.com_a8a9e262 | 2975ms'
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
-  server: 103.14.164.126
+  server: 103.14.164.30
   type: socks5
   username: route164JIa2CBPxfy
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎞️]_dokng.com_94d92afe | 1100ms'
+  password: null
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_acf95248 | 1311ms'
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[NoMoreWalls] 🇩🇪 德国 | DEU #13 | 1270ms'
+  network: xhttp
+  port: 8443
+  server: 31.77.248.237
+  servername: fi1.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- name: '[freeSub] D🔴🇻🇳hos_dokng.com_11eacb89 | 1778ms'
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
+- name: '[zhuhaiuk] US - zhuhai.uk 02 | 1153ms'
+  type: http
+  server: 192.34.83.226
+  port: 443
+  tls: true
+  sni: 192.34.83.226
+  skip-cert-verify: true
+- name: '[zhuhaiuk] VN - zhuhai.uk | 1643ms'
+  type: socks5
+  server: 103.184.113.84
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7ebbee76 | 1104ms'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 1363ms'
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+- name: '[ermaozi] DE_speednode_0007 | 1420ms'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 167.172.172.190
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: '[zhuhaiuk] US - zhuhai.uk 06 | 1317ms'
+  type: http
+  server: 193.239.236.134
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[ermaozi] SG_speednode_0133 | 1401ms'
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ab9c266c | 1192ms'
+  password: null
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sni: 138.199.35.197
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: null
+  x-toolall-mihomo: true
+- name: '[zhuhaiuk] KR - zhuhai.uk | 380ms'
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: '[NoMoreWalls] 🇹🇭TH_1|1.7MB/s | 2059ms'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '[ermaozi] US_speednode_0264 | 1103ms'
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1104ms'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] D🔴🇨🇦hos[🤖💬🔮🎵]_dokng.com_52259ba5 | 1784ms'
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] DE_speednode_0008 | 1664ms'
+  port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2028ms'
+  password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  type: socks5
+  username: usereb7d
+- name: '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2068ms'
+  password: RRWtX6XP
+  port: 62000
+  server: 203.84.138.59
+  type: socks5
+  username: 9tcjLp2W
+- name: '[freeSub] D🔴🇮🇩hos_dokng.com_a8c10964 | 2184ms'
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.222
+  type: socks5
+  username: gebHTLF6
+- name: '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1094ms'
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2062ms'
+  password: wJEDdr08
+  port: 42000
+  server: 102.129.139.224
+  type: socks5
+  username: 6ymFhLgB
+- name: '[freeSub] D🔴🇮🇩hos_dokng.com_438f0e04 | 3069ms'
+  password: KzL82W3E
+  port: 62000
+  server: 198.87.102.86
+  type: socks5
+  username: Q7rN4d2S
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -914,210 +1308,310 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[NoMoreWalls] 🇯🇵JP_1|5.0MB/s | 825ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 363ms'
-  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_2b9d85bc | 730ms'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 3 | 778ms'
-  - '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 1254ms'
-  - '[ermaozi] NL_speednode_0068 | 1756ms'
-  - '[ermaozi] NL_speednode_0064 | 1028ms'
-  - '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 1223ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_3de64c9c | 1390ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 1641ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 2 | 2180ms'
-  - '[ermaozi] NL_speednode_0052 | 1128ms'
-  - '[ermaozi] 🇵🇱 波兰 | POL 3 | 2375ms'
-  - '[Pawdroid] 新西兰 V2CROSS.COM (2) | 1086ms'
-  - '[freeSub] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_debe8b5f | 2124ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU #12 | 1067ms'
-  - '[ermaozi] 🇩🇪DE_4|3.2MB/s | 1080ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 3098ms'
-  - '[ermaozi] 🇸🇪 瑞典 | SWE | 3470ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636 | 891ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 1428ms'
-  - '[ermaozi] FR_speednode_0018 | 1011ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU 5 | 1071ms'
-  - '[ermaozi] RO_speednode_0106 | 1289ms'
-  - '[ermaozi] NL_speednode_0061 | 1304ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a64e2ecd | 1410ms'
-  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 1138ms'
-  - '[ermaozi] 🇪🇪EE_1|3.0MB/s | 2538ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_3897e32e | 2174ms'
-  - '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1168ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1494ms'
-  - '[ermaozi] RO_speednode_0092 | 1292ms'
-  - '[ermaozi] NL_speednode_0056 | 1053ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917 | 1366ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef36ab90 | 1973ms'
-  - '[AutoMerge] 🇳🇱NL_1|1.4MB/s | 3193ms'
+  - '[ermaozi] 🇸🇪 瑞典 | SWE | 1152ms'
+  - '[ermaozi] 🇩🇪 德国 | DEU 5 | 806ms'
+  - '[freeSub] A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_238b42f1 | 1670ms'
+  - '[AutoMerge] 🇯🇵JP_1|4.9MB/s | 504ms'
+  - '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 776ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 875ms'
+  - '[ermaozi] DK_speednode_0011 | 891ms'
+  - '[ermaozi] 🇳🇱NL_1|1.2MB/s | 1017ms'
+  - '[ermaozi] DE_speednode_0005 | 1045ms'
+  - '[ermaozi] 🇮🇹IT_6|3.2MB/s | 1027ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 878ms'
+  - '[ermaozi] DK_speednode_0010 | 883ms'
+  - '[freeSub] D🔴🇯🇵hos_dokng.com_08b43c94 | 819ms'
+  - '[ermaozi] 🇩🇪 德国 | DEU #8 | 1145ms'
+  - '[ermaozi] NL_speednode_0064 | 875ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906 | 877ms'
+  - '[NoMoreWalls] 🇯🇵JP_1|1.2MB/s | 1363ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 918ms'
+  - '[NoMoreWalls] 🇫🇷 法国 | FRA #1 | 733ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 2343ms'
+  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1008ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_a0e6c845 | 786ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a830c1aa | 857ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640 | 841ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd | 974ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d | 1042ms'
+  - '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1113ms'
+  - '[freeSub] D🔴🇯🇵hos_dokng.com_736d60c9 | 922ms'
+  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 1003ms'
+  - '[ermaozi] 🇷🇺 俄罗斯 | RUS 3 | 995ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec | 806ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 858ms'
+  - '[NoMoreWalls] 🇫🇷FR_5|1.5MB/s | 1191ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_420809fe | 1039ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_47dbdd00 | 865ms'
+  - '[ermaozi] NL_speednode_0051 | 832ms'
+  - '[ermaozi] RO_speednode_0104 | 1249ms'
+  - '[ermaozi] RO_speednode_0114 | 1148ms'
+  - '[ermaozi] NL_speednode_0056 | 818ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1148ms'
+  - '[ermaozi] RO_speednode_0089 | 1118ms'
+  - '[ermaozi] RO_speednode_0092 | 1103ms'
+  - '[ermaozi] FR_speednode_0020 | 1094ms'
+  - '[ermaozi] RO_speednode_0097 | 1155ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_81a99a54 | 1125ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_ff7a856c | 1201ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5db9da42 | 1067ms'
   - '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2252ms'
-  - '[ermaozi] US_speednode_0186 | 1570ms'
-  - '[zhuhaiuk] RO - zhuhai.uk 07 | 1048ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_1df21eb8 | 2156ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_91fb4e5d | 1552ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_723e6bc8 | 950ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU 12 | 2262ms'
-  - '[ermaozi] SG_speednode_0130 | 2509ms'
-  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1796ms'
-  - '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1446ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU | 1744ms'
-  - '[ermaozi] US_speednode_0253 | 1441ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6f30940a | 1320ms'
-  - '[ermaozi] SE_speednode_0124 | 1826ms'
-  - '[ermaozi] RO_speednode_0112 | 1298ms'
-  - '[ermaozi] NL_speednode_0051 | 829ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_af5b483a | 1631ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c5d95c60 | 1133ms'
-  - '[ermaozi] US_speednode_0259 | 1489ms'
-  - '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 3361ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1370ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1492ms'
-  - '[freeSub] U⚪🇲🇽ukn_dokng.com_671daf54 | 1453ms'
-  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2433ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 3083ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 1689ms'
-  - '[ermaozi] DE_speednode_0008 | 2073ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c625d6b8 | 1115ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2 | 1270ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1409ms'
-  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1417ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 1310ms'
-  - '[ermaozi] US_speednode_0289 | 1261ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d37e7806 | 2387ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 2072ms'
-  - '[ermaozi] US_speednode_0283 | 2236ms'
-  - '[ermaozi] US_speednode_0179 | 877ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 850ms'
-  - '[ermaozi] 🇳🇱NL_1|1.2MB/s | 3642ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_3c00f63b | 1250ms'
-  - '[ermaozi] US_speednode_0229 | 1849ms'
-  - '[zhuhaiuk] US - zhuhai.uk 06 | 1458ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_4bf27ab1 | 2292ms'
-  - '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2144ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2632ms'
-  - '[zhuhaiuk] TH - zhuhai.uk | 3275ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b | 1174ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cd5c1241 | 1379ms'
-  - '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2502ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 3276ms'
-  - '[ermaozi] US_speednode_0257 | 1213ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_89c03d18 | 1190ms'
-  - '[freeSub] A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_4e369d8f | 1034ms'
-  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 2473ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎮]_dokng.com_8c6edd43 | 1673ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1019ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 3198ms'
-  - '[freeSub] U⚪🇹🇭ukn_dokng.com_b21eb59b | 3981ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 3294ms'
-  - '[ermaozi] SG_speednode_0142 | 3052ms'
-  - '[freeSub] A🟢🇹🇭res_dokng.com_d2238698 | 2700ms'
-  - '[ermaozi] US_speednode_0287 | 1258ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_087f38fd | 1343ms'
-  - '[freeSub] U⚪🇹🇭ukn_dokng.com_b1a55893 | 1749ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_ba075fd3 | 1386ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9986f45d | 856ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1166ms'
+  - '[zhuhaiuk] SE - zhuhai.uk | 1160ms'
+  - '[ermaozi] RO_speednode_0091 | 1112ms'
+  - '[ermaozi] RO_speednode_0119 | 1063ms'
+  - '[ermaozi] RO_speednode_0088 | 1216ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a18937fd | 1128ms'
+  - '[ermaozi] RO_speednode_0111 | 1049ms'
+  - '[ermaozi] US_speednode_0256 | 1154ms'
+  - '[ermaozi] RO_speednode_0117 | 1174ms'
+  - '[NoMoreWalls] RO_speednode_0075 | 1286ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_3e5d5495 | 1123ms'
+  - '[ermaozi] RO_speednode_0093 | 1200ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_38cc86cb | 1116ms'
+  - '[ermaozi] US_speednode_0253 | 1115ms'
+  - '[NoMoreWalls] US_speednode_0235 | 1183ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_375b40a9 | 1185ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c4a93193 | 1204ms'
+  - '[NoMoreWalls] 🇲🇽MX_1|1.3MB/s | 2581ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_bc49bb68 | 1266ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ed3c14fa | 1206ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615 | 1208ms'
+  - '[ermaozi] SG_speednode_0149 | 1266ms'
+  - '[ermaozi] US_speednode_0263 | 1204ms'
+  - '[ermaozi] SG_speednode_0146 | 1260ms'
+  - '[ermaozi] RO_speednode_0081 | 1045ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1269ms'
+  - '[NoMoreWalls] 🇷🇴RO_11|1.6MB/s | 1194ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1285ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_dad48d96 | 1285ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5 | 1221ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_63a6dfd1 | 1275ms'
+  - '[ermaozi] SG_speednode_0128 | 1265ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_fd84cd85 | 907ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1358ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_39bd15bb | 1207ms'
+  - '[ermaozi] SG_speednode_0143 | 1302ms'
+  - '[ermaozi] US_speednode_0290 | 1131ms'
+  - '[ermaozi] RO_speednode_0115 | 1174ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1216ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1312ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1218ms'
+  - '[ermaozi] US_speednode_0281 | 1228ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_d941df97 | 1499ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a01c17c | 1358ms'
+  - '[ermaozi] SG_speednode_0136 | 1384ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_a574a80e | 1390ms'
+  - '[ermaozi] GB_speednode_0028 | 1885ms'
+  - '[ermaozi] SG_speednode_0139 | 1393ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_c6c00e35 | 1263ms'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 1111ms'
+  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1404ms'
+  - '[zhuhaiuk] NL - zhuhai.uk | 1286ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6418a5b7 | 1210ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_865f703b | 1431ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 1342ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482 | 1128ms'
+  - '[ermaozi] SG_speednode_0138 | 1390ms'
+  - '[ermaozi] US_speednode_0266 | 1117ms'
+  - '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1497ms'
+  - '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_0e083ab9 | 1124ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_955fdc9a | 1504ms'
+  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1493ms'
+  - '[freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 853ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 1251ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_44b965bd | 1111ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_87adfdd0 | 1094ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_be99cefe | 1318ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_758c9a6d | 2618ms'
+  - '[ermaozi] US_speednode_0298 | 1028ms'
+  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2062ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1594ms'
+  - '[ermaozi] US_speednode_0283 | 1304ms'
+  - '[ermaozi] 🇵🇱 波兰 | POL 3 | 816ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_2434229a | 906ms'
+  - '[freeSub] B🟡🇻🇳bus[🔮]_dokng.com_c5a6feb6 | 1715ms'
+  - '[freeSub] D🔴🇹🇭hos[🤖]_dokng.com_a8a9e262 | 2975ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎞️]_dokng.com_94d92afe | 1100ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_acf95248 | 1311ms'
+  - '[NoMoreWalls] 🇩🇪 德国 | DEU #13 | 1270ms'
+  - '[freeSub] D🔴🇻🇳hos_dokng.com_11eacb89 | 1778ms'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | 1153ms'
+  - '[zhuhaiuk] VN - zhuhai.uk | 1643ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7ebbee76 | 1104ms'
+  - '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 1363ms'
+  - '[ermaozi] DE_speednode_0007 | 1420ms'
+  - '[zhuhaiuk] US - zhuhai.uk 06 | 1317ms'
+  - '[ermaozi] SG_speednode_0133 | 1401ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ab9c266c | 1192ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 380ms'
+  - '[NoMoreWalls] 🇹🇭TH_1|1.7MB/s | 2059ms'
+  - '[ermaozi] US_speednode_0264 | 1103ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1104ms'
+  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🎵]_dokng.com_52259ba5 | 1784ms'
+  - '[ermaozi] DE_speednode_0008 | 1664ms'
+  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2028ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2068ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_a8c10964 | 2184ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1094ms'
+  - '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2062ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_438f0e04 | 3069ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[NoMoreWalls] 🇯🇵JP_1|5.0MB/s | 825ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 363ms'
-  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_2b9d85bc | 730ms'
-  - '[ermaozi] 🇮🇹 意大利 | ITA 3 | 778ms'
-  - '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 1254ms'
-  - '[ermaozi] NL_speednode_0068 | 1756ms'
-  - '[ermaozi] NL_speednode_0064 | 1028ms'
-  - '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 1223ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_3de64c9c | 1390ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 1641ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 2 | 2180ms'
-  - '[ermaozi] NL_speednode_0052 | 1128ms'
-  - '[ermaozi] 🇵🇱 波兰 | POL 3 | 2375ms'
-  - '[Pawdroid] 新西兰 V2CROSS.COM (2) | 1086ms'
-  - '[freeSub] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_debe8b5f | 2124ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU #12 | 1067ms'
-  - '[ermaozi] 🇩🇪DE_4|3.2MB/s | 1080ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 3098ms'
-  - '[ermaozi] 🇸🇪 瑞典 | SWE | 3470ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636 | 891ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 | 1428ms'
-  - '[ermaozi] FR_speednode_0018 | 1011ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU 5 | 1071ms'
-  - '[ermaozi] RO_speednode_0106 | 1289ms'
-  - '[ermaozi] NL_speednode_0061 | 1304ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a64e2ecd | 1410ms'
-  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 1138ms'
-  - '[ermaozi] 🇪🇪EE_1|3.0MB/s | 2538ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_3897e32e | 2174ms'
-  - '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1168ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1494ms'
-  - '[ermaozi] RO_speednode_0092 | 1292ms'
-  - '[ermaozi] NL_speednode_0056 | 1053ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917 | 1366ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef36ab90 | 1973ms'
-  - '[AutoMerge] 🇳🇱NL_1|1.4MB/s | 3193ms'
+  - '[ermaozi] 🇸🇪 瑞典 | SWE | 1152ms'
+  - '[ermaozi] 🇩🇪 德国 | DEU 5 | 806ms'
+  - '[freeSub] A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_238b42f1 | 1670ms'
+  - '[AutoMerge] 🇯🇵JP_1|4.9MB/s | 504ms'
+  - '[freeSub] C🟠🇩🇪hos[🤖💬🧩🎵]_dokng.com_0fd72ef7 | 776ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 875ms'
+  - '[ermaozi] DK_speednode_0011 | 891ms'
+  - '[ermaozi] 🇳🇱NL_1|1.2MB/s | 1017ms'
+  - '[ermaozi] DE_speednode_0005 | 1045ms'
+  - '[ermaozi] 🇮🇹IT_6|3.2MB/s | 1027ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0993e46b | 878ms'
+  - '[ermaozi] DK_speednode_0010 | 883ms'
+  - '[freeSub] D🔴🇯🇵hos_dokng.com_08b43c94 | 819ms'
+  - '[ermaozi] 🇩🇪 德国 | DEU #8 | 1145ms'
+  - '[ermaozi] NL_speednode_0064 | 875ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906 | 877ms'
+  - '[NoMoreWalls] 🇯🇵JP_1|1.2MB/s | 1363ms'
+  - '[freeSub] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_37ec591f | 918ms'
+  - '[NoMoreWalls] 🇫🇷 法国 | FRA #1 | 733ms'
+  - '[ermaozi] 🇳🇱 荷兰 | NLD 3 | 2343ms'
+  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1008ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_a0e6c845 | 786ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a830c1aa | 857ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640 | 841ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd | 974ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d | 1042ms'
+  - '[freeSub] U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04 | 1113ms'
+  - '[freeSub] D🔴🇯🇵hos_dokng.com_736d60c9 | 922ms'
+  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST | 1003ms'
+  - '[ermaozi] 🇷🇺 俄罗斯 | RUS 3 | 995ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec | 806ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f | 858ms'
+  - '[NoMoreWalls] 🇫🇷FR_5|1.5MB/s | 1191ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_420809fe | 1039ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_47dbdd00 | 865ms'
+  - '[ermaozi] NL_speednode_0051 | 832ms'
+  - '[ermaozi] RO_speednode_0104 | 1249ms'
+  - '[ermaozi] RO_speednode_0114 | 1148ms'
+  - '[ermaozi] NL_speednode_0056 | 818ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703 | 1148ms'
+  - '[ermaozi] RO_speednode_0089 | 1118ms'
+  - '[ermaozi] RO_speednode_0092 | 1103ms'
+  - '[ermaozi] FR_speednode_0020 | 1094ms'
+  - '[ermaozi] RO_speednode_0097 | 1155ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_81a99a54 | 1125ms'
+  - '[freeSub] D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_ff7a856c | 1201ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5db9da42 | 1067ms'
   - '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2252ms'
-  - '[ermaozi] US_speednode_0186 | 1570ms'
-  - '[zhuhaiuk] RO - zhuhai.uk 07 | 1048ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_1df21eb8 | 2156ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_91fb4e5d | 1552ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_723e6bc8 | 950ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU 12 | 2262ms'
-  - '[ermaozi] SG_speednode_0130 | 2509ms'
-  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1796ms'
-  - '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1446ms'
-  - '[ermaozi] 🇩🇪 德国 | DEU | 1744ms'
-  - '[ermaozi] US_speednode_0253 | 1441ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6f30940a | 1320ms'
-  - '[ermaozi] SE_speednode_0124 | 1826ms'
-  - '[ermaozi] RO_speednode_0112 | 1298ms'
-  - '[ermaozi] NL_speednode_0051 | 829ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_af5b483a | 1631ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c5d95c60 | 1133ms'
-  - '[ermaozi] US_speednode_0259 | 1489ms'
-  - '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 3361ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1370ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261 | 1492ms'
-  - '[freeSub] U⚪🇲🇽ukn_dokng.com_671daf54 | 1453ms'
-  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2433ms'
-  - '[zhuhaiuk] SG - zhuhai.uk | 3083ms'
-  - '[freeSub] D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5 | 1689ms'
-  - '[ermaozi] DE_speednode_0008 | 2073ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c625d6b8 | 1115ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2 | 1270ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1409ms'
-  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1417ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6 | 1310ms'
-  - '[ermaozi] US_speednode_0289 | 1261ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d37e7806 | 2387ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 2072ms'
-  - '[ermaozi] US_speednode_0283 | 2236ms'
-  - '[ermaozi] US_speednode_0179 | 877ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74 | 850ms'
-  - '[ermaozi] 🇳🇱NL_1|1.2MB/s | 3642ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_3c00f63b | 1250ms'
-  - '[ermaozi] US_speednode_0229 | 1849ms'
-  - '[zhuhaiuk] US - zhuhai.uk 06 | 1458ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_4bf27ab1 | 2292ms'
-  - '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2144ms'
-  - '[freeSub] D🔴🇹🇭hos_dokng.com_441fecdf | 2632ms'
-  - '[zhuhaiuk] TH - zhuhai.uk | 3275ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b | 1174ms'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cd5c1241 | 1379ms'
-  - '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2502ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 3276ms'
-  - '[ermaozi] US_speednode_0257 | 1213ms'
-  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_89c03d18 | 1190ms'
-  - '[freeSub] A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_4e369d8f | 1034ms'
-  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 2473ms'
-  - '[freeSub] D🔴🇩🇪hos[🤖💬🧩🎮]_dokng.com_8c6edd43 | 1673ms'
-  - '[ermaozi] 🇪🇪 爱沙尼亚 | EST 3 | 1019ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 3198ms'
-  - '[freeSub] U⚪🇹🇭ukn_dokng.com_b21eb59b | 3981ms'
-  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 3294ms'
-  - '[ermaozi] SG_speednode_0142 | 3052ms'
-  - '[freeSub] A🟢🇹🇭res_dokng.com_d2238698 | 2700ms'
-  - '[ermaozi] US_speednode_0287 | 1258ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_087f38fd | 1343ms'
-  - '[freeSub] U⚪🇹🇭ukn_dokng.com_b1a55893 | 1749ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_ba075fd3 | 1386ms'
+  - '[freeSub] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9986f45d | 856ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d | 1166ms'
+  - '[zhuhaiuk] SE - zhuhai.uk | 1160ms'
+  - '[ermaozi] RO_speednode_0091 | 1112ms'
+  - '[ermaozi] RO_speednode_0119 | 1063ms'
+  - '[ermaozi] RO_speednode_0088 | 1216ms'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a18937fd | 1128ms'
+  - '[ermaozi] RO_speednode_0111 | 1049ms'
+  - '[ermaozi] US_speednode_0256 | 1154ms'
+  - '[ermaozi] RO_speednode_0117 | 1174ms'
+  - '[NoMoreWalls] RO_speednode_0075 | 1286ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_3e5d5495 | 1123ms'
+  - '[ermaozi] RO_speednode_0093 | 1200ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_38cc86cb | 1116ms'
+  - '[ermaozi] US_speednode_0253 | 1115ms'
+  - '[NoMoreWalls] US_speednode_0235 | 1183ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_375b40a9 | 1185ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c4a93193 | 1204ms'
+  - '[NoMoreWalls] 🇲🇽MX_1|1.3MB/s | 2581ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_bc49bb68 | 1266ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ed3c14fa | 1206ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615 | 1208ms'
+  - '[ermaozi] SG_speednode_0149 | 1266ms'
+  - '[ermaozi] US_speednode_0263 | 1204ms'
+  - '[ermaozi] SG_speednode_0146 | 1260ms'
+  - '[ermaozi] RO_speednode_0081 | 1045ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1269ms'
+  - '[NoMoreWalls] 🇷🇴RO_11|1.6MB/s | 1194ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9c1cc6a7 | 1285ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_dad48d96 | 1285ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5 | 1221ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_63a6dfd1 | 1275ms'
+  - '[ermaozi] SG_speednode_0128 | 1265ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_fd84cd85 | 907ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_a749b37b | 1358ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_39bd15bb | 1207ms'
+  - '[ermaozi] SG_speednode_0143 | 1302ms'
+  - '[ermaozi] US_speednode_0290 | 1131ms'
+  - '[ermaozi] RO_speednode_0115 | 1174ms'
+  - '[zhuhaiuk] SG - zhuhai.uk | 1216ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1312ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_445b01af | 1218ms'
+  - '[ermaozi] US_speednode_0281 | 1228ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_d941df97 | 1499ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a01c17c | 1358ms'
+  - '[ermaozi] SG_speednode_0136 | 1384ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_a574a80e | 1390ms'
+  - '[ermaozi] GB_speednode_0028 | 1885ms'
+  - '[ermaozi] SG_speednode_0139 | 1393ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_c6c00e35 | 1263ms'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 1111ms'
+  - '[freeSub] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_423c403c | 1404ms'
+  - '[zhuhaiuk] NL - zhuhai.uk | 1286ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6418a5b7 | 1210ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_865f703b | 1431ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_aff11c5d | 1342ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482 | 1128ms'
+  - '[ermaozi] SG_speednode_0138 | 1390ms'
+  - '[ermaozi] US_speednode_0266 | 1117ms'
+  - '[freeSub] D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_c64a9310 | 1497ms'
+  - '[freeSub] U⚪🇺🇸ukn[🤖💬🔮🧩]_dokng.com_0e083ab9 | 1124ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_955fdc9a | 1504ms'
+  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_c0cf3b8c | 1493ms'
+  - '[freeSub] A+🟢🇺🇸mob[📺]_dokng.com_a81b464f | 853ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 1251ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_44b965bd | 1111ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_87adfdd0 | 1094ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_be99cefe | 1318ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_758c9a6d | 2618ms'
+  - '[ermaozi] US_speednode_0298 | 1028ms'
+  - '[freeSub] A🟢🇲🇰res[🤖💬🔮🧩]_dokng.com_e4628c6b | 2062ms'
+  - '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 1594ms'
+  - '[ermaozi] US_speednode_0283 | 1304ms'
+  - '[ermaozi] 🇵🇱 波兰 | POL 3 | 816ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_2434229a | 906ms'
+  - '[freeSub] B🟡🇻🇳bus[🔮]_dokng.com_c5a6feb6 | 1715ms'
+  - '[freeSub] D🔴🇹🇭hos[🤖]_dokng.com_a8a9e262 | 2975ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎞️]_dokng.com_94d92afe | 1100ms'
+  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_acf95248 | 1311ms'
+  - '[NoMoreWalls] 🇩🇪 德国 | DEU #13 | 1270ms'
+  - '[freeSub] D🔴🇻🇳hos_dokng.com_11eacb89 | 1778ms'
+  - '[zhuhaiuk] US - zhuhai.uk 02 | 1153ms'
+  - '[zhuhaiuk] VN - zhuhai.uk | 1643ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7ebbee76 | 1104ms'
+  - '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 1363ms'
+  - '[ermaozi] DE_speednode_0007 | 1420ms'
+  - '[zhuhaiuk] US - zhuhai.uk 06 | 1317ms'
+  - '[ermaozi] SG_speednode_0133 | 1401ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ab9c266c | 1192ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 380ms'
+  - '[NoMoreWalls] 🇹🇭TH_1|1.7MB/s | 2059ms'
+  - '[ermaozi] US_speednode_0264 | 1103ms'
+  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_138cfaff | 1104ms'
+  - '[freeSub] D🔴🇨🇦hos[🤖💬🔮🎵]_dokng.com_52259ba5 | 1784ms'
+  - '[ermaozi] DE_speednode_0008 | 1664ms'
+  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 2028ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_85aa1e0b | 2068ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_a8c10964 | 2184ms'
+  - '[freeSub] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c03c50cb | 1094ms'
+  - '[freeSub] C🟠🇹🇭hos_dokng.com_b691b0e7 | 2062ms'
+  - '[freeSub] D🔴🇮🇩hos_dokng.com_438f0e04 | 3069ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
