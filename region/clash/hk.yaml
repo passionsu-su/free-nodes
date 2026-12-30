@@ -5,24 +5,42 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 442ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- name: '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
+- name: '[NoMoreWalls] 🇭🇰HK_1|3.1MB/s | 623ms'
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_bf859625 | 852ms'
+  password: null
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 953ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
-  skip-cert-verify: true
   type: socks5
   username: socks
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 2668ms'
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -30,16 +48,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
-  - '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 442ms'
+  - '[NoMoreWalls] 🇭🇰HK_1|3.1MB/s | 623ms'
+  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_bf859625 | 852ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 953ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 2668ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 558ms'
-  - '[ermaozi] 🇭🇰HK_2|2.1MB/s | 1159ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_5800c22b | 1334ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 442ms'
+  - '[NoMoreWalls] 🇭🇰HK_1|3.1MB/s | 623ms'
+  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_bf859625 | 852ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 953ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 2668ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 756ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 608ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,10 +13,19 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 860ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 879ms'
+  type: vless
+  server: 104.21.72.148
+  port: 443
+  uuid: f975886f-e0e5-4b19-8c2d-e837be502d1a
+  tls: true
+  servername: app1.xive.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-d3612bae
+    headers:
+      Host: app1.xive.org
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,14 +33,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 756ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 860ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 608ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 879ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 756ms'
-  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 860ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 608ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 879ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

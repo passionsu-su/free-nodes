@@ -4,14 +4,14 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-5471 | 112.432MB | 400ms'
-  server: 136.176.200.18
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0333 | 58.89MB | 273ms'
+  server: 136.176.200.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇨🇳TW-136.176.200.9-5470 | 110.764MB | 409ms'
-  server: 136.176.200.9
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0352 | 57.773MB | 275ms'
+  server: 136.176.200.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -23,14 +23,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5471 | 112.432MB | 400ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-5470 | 110.764MB | 409ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0333 | 58.89MB | 273ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0352 | 57.773MB | 275ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5471 | 112.432MB | 400ms'
-  - '[Eternity] 🇨🇳TW-136.176.200.9-5470 | 110.764MB | 409ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0333 | 58.89MB | 273ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0352 | 57.773MB | 275ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
