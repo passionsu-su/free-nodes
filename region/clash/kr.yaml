@@ -4,7 +4,18 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 900ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
+  type: vless
+  server: 152.70.237.123
+  port: 2083
+  uuid: bb102209-6292-9dd3-573c-c32970a3a585
+  flow: xtls-rprx-vision
+  tls: true
+  servername: download.oracle.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: colQlZcxxwvm0NUbvOfqw_Gi6Cw6xwjnvtdlyZwuQSc
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -14,7 +25,7 @@ proxies:
   ws-opts:
     path: /
     headers: {}
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1018ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
   type: socks5
   server: 183.106.215.208
   port: 1080
@@ -25,14 +36,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 900ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1018ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 900ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1018ms'
+  - '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
+  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

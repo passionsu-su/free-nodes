@@ -4,13 +4,61 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 39ms'
+  server: 157.254.25.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 633ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 627ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- name: '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 823ms'
+- cipher: chacha20-ietf-poly1305
+  name: '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_c21ae276 | 868ms'
+  password: lengyue!
+  port: 8313
+  server: vpn.ruby-chatgpt.cn
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_410576ff | 884ms'
+  password: FZh5icSzB5JbuesNccpBP7LL
+  port: 8388
+  server: vpn.ruby-chatgpt.cn
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 1257ms'
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1293ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: '[zhuhaiuk] HK - zhuhai.uk | 1528ms'
+  type: socks5
+  server: 8.210.157.145
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 1952ms'
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -20,12 +68,12 @@ proxies:
   sni: 152.32.254.68
   tls: false
   type: hysteria2
-- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
+- name: '[freeSub] C🟠🇭🇰hos_dokng.com_ea9b4f4c | 2525ms'
+  password: admin
+  port: 8899
+  server: 47.242.19.215
   type: socks5
-  username: socks
+  username: admin
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -33,16 +81,28 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 633ms'
-  - '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 823ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 39ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 627ms'
+  - '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_c21ae276 | 868ms'
+  - '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_410576ff | 884ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 1257ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1293ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1528ms'
+  - '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 1952ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_ea9b4f4c | 2525ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 633ms'
-  - '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 823ms'
-  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1319ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 39ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 627ms'
+  - '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_c21ae276 | 868ms'
+  - '[freeSub] C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_410576ff | 884ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 1257ms'
+  - '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1293ms'
+  - '[zhuhaiuk] HK - zhuhai.uk | 1528ms'
+  - '[ermaozi] ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇 | 1952ms'
+  - '[freeSub] C🟠🇭🇰hos_dokng.com_ea9b4f4c | 2525ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
