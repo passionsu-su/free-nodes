@@ -4,56 +4,13 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 59ms'
-  server: 157.254.25.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #10 | 650ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- alterId: '0'
-  cipher: auto
-  name: '[AutoMerge] 🇭🇰HK_1|1.1MB/s | 1251ms'
-  network: ws
-  port: 443
-  server: copies-prevent-corporate-matt.trycloudflare.com
-  servername: copies-prevent-corporate-matt.trycloudflare.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: copies-prevent-corporate-matt.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-  xudp: true
-- name: '[NoMoreWalls] 🇭🇰HK_1|1.3MB/s | 1327ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 1964ms'
-  server: 8.217.1.203
-  port: 8443
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 2316ms'
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
   server: 8.210.92.38
   port: 443
   type: vless
@@ -67,20 +24,25 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: '[zhuhaiuk] HK - zhuhai.uk 03 | 3655ms'
-  type: vmess
-  server: ven.spread-dev.com
-  port: 8566
-  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ven.spread-dev.com
-  network: ws
-  ws-opts:
-    path: /b27d73a/
-    headers:
-      Host: ven.spread-dev.com
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
+  type: socks5
+  server: 8.210.157.145
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -88,24 +50,20 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 59ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #10 | 650ms'
-  - '[AutoMerge] 🇭🇰HK_1|1.1MB/s | 1251ms'
-  - '[NoMoreWalls] 🇭🇰HK_1|1.3MB/s | 1327ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 1964ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 2316ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 03 | 3655ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
+  - '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
+  - '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇺🇸US-157.254.25.9-0215 | 122.941MB | 59ms'
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #10 | 650ms'
-  - '[AutoMerge] 🇭🇰HK_1|1.1MB/s | 1251ms'
-  - '[NoMoreWalls] 🇭🇰HK_1|1.3MB/s | 1327ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 1964ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 2316ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 03 | 3655ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
+  - '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
+  - '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
