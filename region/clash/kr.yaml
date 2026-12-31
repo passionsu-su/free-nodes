@@ -4,28 +4,16 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
-  type: vless
-  server: 152.70.237.123
-  port: 2083
-  uuid: bb102209-6292-9dd3-573c-c32970a3a585
-  flow: xtls-rprx-vision
-  tls: true
-  servername: download.oracle.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: colQlZcxxwvm0NUbvOfqw_Gi6Cw6xwjnvtdlyZwuQSc
-- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  encryption: none
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 889ms'
   network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-    headers: {}
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
+- name: '[zhuhaiuk] KR - zhuhai.uk | 1312ms'
   type: socks5
   server: 183.106.215.208
   port: 1080
@@ -36,16 +24,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 889ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1312ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] KR - zhuhai.uk 02 | 809ms'
-  - '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 859ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1032ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 889ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1312ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
