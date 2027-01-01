@@ -4,13 +4,14 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[NoMoreWalls] 🇹🇼TW_1|1.2MB/s | 1008ms'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
+- name: '[zhuhaiuk] TW - zhuhai.uk | 3664ms'
   type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: tw4-cdn-route.couldflare-cdn.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -18,12 +19,12 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[NoMoreWalls] 🇹🇼TW_1|1.2MB/s | 1008ms'
+  - '[zhuhaiuk] TW - zhuhai.uk | 3664ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[NoMoreWalls] 🇹🇼TW_1|1.2MB/s | 1008ms'
+  - '[zhuhaiuk] TW - zhuhai.uk | 3664ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

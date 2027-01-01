@@ -5,44 +5,29 @@ log-level: info
 ipv6: false
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
+  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #5 | 729ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
-  server: 8.210.92.38
-  port: 443
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1673ms'
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 2075ms'
   type: socks5
-  server: 8.210.157.145
-  port: 6666
-  username: '6666'
-  password: '6666'
-- name: '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
-  password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -50,20 +35,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
-  - '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
-  - '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #5 | 729ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1673ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 2075ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 647ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 1071ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 1275ms'
-  - '[ermaozi] 🇭🇰HK_1|1.3MB/s | 1329ms'
-  - '[NoMoreWalls] 🇳🇴[www.v2nodes.com] trojan-NO-... | 2342ms'
+  - '[ermaozi] 🏳[www.v2nodes.com] ss- #5 | 729ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1673ms'
+  - '[zhuhaiuk] HK - zhuhai.uk 02 | 2075ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
