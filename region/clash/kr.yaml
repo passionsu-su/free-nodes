@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 878ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -13,10 +13,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,14 +20,12 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 878ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
-  - '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 878ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

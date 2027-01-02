@@ -4,38 +4,32 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇺🇸US-157.254.25.9-0187 | 281.97MB | 46ms'
+- name: '[Eternity] 🇺🇸US-157.254.25.9-0187 | 221.106MB | 45ms'
   server: 157.254.25.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[ermaozi] 🇭🇰 香港 | HKG | 859ms'
-  server: 39.109.101.59
-  port: 8443
-  type: vless
-  uuid: 938463b7-7a71-4d2a-872b-9db71009f440
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg
-    short-id: b23efa60
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 950ms'
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 644ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 3645ms'
-  type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 1332ms'
+  type: vless
+  server: nova28.cf.090227.xyz
+  port: 443
+  uuid: 89bc4e42-fd8f-48f4-8e7d-d449f1e44f57
+  encryption: none
+  tls: true
+  servername: tabs-monkey-lone-extract.trycloudflare.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /58606909191f2088
+    headers:
+      Host: tabs-monkey-lone-extract.trycloudflare.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -43,18 +37,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇺🇸US-157.254.25.9-0187 | 281.97MB | 46ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 859ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 950ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 3645ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-0187 | 221.106MB | 45ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 644ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 1332ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇺🇸US-157.254.25.9-0187 | 281.97MB | 46ms'
-  - '[ermaozi] 🇭🇰 香港 | HKG | 859ms'
-  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 950ms'
-  - '[zhuhaiuk] HK - zhuhai.uk 02 | 3645ms'
+  - '[Eternity] 🇺🇸US-157.254.25.9-0187 | 221.106MB | 45ms'
+  - '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... | 644ms'
+  - '[roosterkid] 🇭🇰[openproxylist.com] vless-HK | 1332ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
