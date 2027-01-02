@@ -4,16 +4,7 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[zhuhaiuk] KR - zhuhai.uk | 854ms'
-  type: hysteria2
-  server: 151.245.106.49
-  port: 8444
-  password: capadm82c81367:a6RtzN3JClM6BaqzRTqO7etq
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: Hpp7fuZbpiaWTVGR
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 2941ms'
+- name: '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -22,6 +13,10 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
+- name: '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -29,14 +24,14 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[zhuhaiuk] KR - zhuhai.uk | 854ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 2941ms'
+  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[zhuhaiuk] KR - zhuhai.uk | 854ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 2941ms'
+  - '[NoMoreWalls] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 870ms'
+  - '[zhuhaiuk] KR - zhuhai.uk | 1017ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

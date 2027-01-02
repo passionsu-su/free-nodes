@@ -4,22 +4,28 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: '[Eternity] 🇨🇳TW-136.176.200.18-5739 | 85.994MB | 454ms'
+- name: '[Eternity] 🇨🇳TW-136.176.200.18-0341 | 68.918MB | 456ms'
   server: 136.176.200.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[NoMoreWalls] 🇹🇼TW_2|1.3MB/s | 1023ms'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+- name: '[Eternity] 🇨🇳TW-136.176.200.9-0303 | 73.538MB | 469ms'
+  server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 608ms'
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -27,14 +33,16 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5739 | 85.994MB | 454ms'
-  - '[NoMoreWalls] 🇹🇼TW_2|1.3MB/s | 1023ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0341 | 68.918MB | 456ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0303 | 73.538MB | 469ms'
+  - '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 608ms'
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - '[Eternity] 🇨🇳TW-136.176.200.18-5739 | 85.994MB | 454ms'
-  - '[NoMoreWalls] 🇹🇼TW_2|1.3MB/s | 1023ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.18-0341 | 68.918MB | 456ms'
+  - '[Eternity] 🇨🇳TW-136.176.200.9-0303 | 73.538MB | 469ms'
+  - '[roosterkid] 🇹🇼[openproxylist.com] vmess-TW | 608ms'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
